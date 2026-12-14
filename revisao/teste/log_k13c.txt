@@ -1,0 +1,13 @@
+  f931 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 800, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== area 18 f 931 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 800, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== phase None -> 1 f 931 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 800, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f1531 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 8128, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 396, 'checkpoint': 0}
+  f2131 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 15584, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 860, 'checkpoint': 0}
+  f2731 {'phase': 1, 'cur_stage': 6, 'cur_area': 18, 'px': 23792, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1375, 'checkpoint': 0}
+== area 19 f 3140 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 27856, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+  f3331 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 2992, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 75, 'checkpoint': 0}
+  f3931 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 10384, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 537, 'checkpoint': 0}
+  f4531 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 17776, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 999, 'checkpoint': 0}
+  f5131 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 24656, 'py': 1784, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1429, 'checkpoint': 0}
+stage_done=1 (fase encerrada) em 5382
+fim 5622 {'phase': 1, 'cur_stage': 6, 'cur_area': 19, 'px': 27840, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 48, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0} freezes []

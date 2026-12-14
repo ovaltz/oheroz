@@ -1,0 +1,56 @@
+== area 27 phase 3 f 0 b96 0 vir_cp 0
+== area 27 phase 14 f 2243 b96 0 vir_cp 0
+fala 0 area 27 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala00_a27_002308.png
+fala 1 area 27 phase 14 dlg_pp 10 shots/fix/fx8/fx8_fala01_a27_002581.png
+== area 28 phase 14 f 3009 b96 0 vir_cp 0
+== area 28 phase 1 f 3074 b96 0 vir_cp 0
+== area 28 phase 2 f 4784 b96 0 vir_cp 0
+== area 28 phase 3 f 4856 b96 0 vir_cp 0
+fala 2 area 28 phase 3 dlg_pp 0 shots/fix/fx8/fx8_fala02_a28_004920.png
+== area 28 phase 14 f 7625 b96 0 vir_cp 0
+fala 3 area 28 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala03_a28_007690.png
+fala 4 area 28 phase 14 dlg_pp 10 shots/fix/fx8/fx8_fala04_a28_007962.png
+== area 29 phase 14 f 8390 b96 0 vir_cp 0
+== area 29 phase 1 f 8455 b96 0 vir_cp 0
+== area 29 phase 2 f 10305 b96 0 vir_cp 0
+== area 29 phase 3 f 10378 b96 0 vir_cp 0
+fala 5 area 29 phase 3 dlg_pp 0 shots/fix/fx8/fx8_fala05_a29_010442.png
+== area 29 phase 14 f 13272 b96 0 vir_cp 0
+fala 6 area 29 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala06_a29_013337.png
+fala 7 area 29 phase 14 dlg_pp 10 shots/fix/fx8/fx8_fala07_a29_013601.png
+== area 30 phase 14 f 14029 b96 0 vir_cp 0
+== area 30 phase 1 f 14094 b96 0 vir_cp 0
+== area 30 phase 2 f 16059 b96 0 vir_cp 0
+== area 30 phase 3 f 16132 b96 0 vir_cp 0
+fala 8 area 30 phase 3 dlg_pp 0 shots/fix/fx8/fx8_fala08_a30_016196.png
+== area 30 phase 14 f 19720 b96 0 vir_cp 0
+fala 9 area 30 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala09_a30_019785.png
+fala 10 area 30 phase 14 dlg_pp 10 shots/fix/fx8/fx8_fala10_a30_020058.png
+== area 31 phase 14 f 20501 b96 0 vir_cp 0
+== area 31 phase 1 f 20511 b96 0 vir_cp 0
+== area 31 phase 2 f 20530 b96 0 vir_cp 0
+== area 31 phase 3 f 20618 b96 0 vir_cp 0
+fala 11 area 31 phase 3 dlg_pp 19 shots/fix/fx8/fx8_fala11_a31_020682.png
+fala 12 area 31 phase 3 dlg_pp 9 shots/fix/fx8/fx8_fala12_a31_024046.png
+== area 31 phase 14 f 24296 b96 0 vir_cp 0
+fala 13 area 31 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala13_a31_024360.png
+fala 14 area 31 phase 14 dlg_pp 10 shots/fix/fx8/fx8_fala14_a31_024622.png
+fala 15 area 31 phase 14 dlg_pp 11 shots/fix/fx8/fx8_fala15_a31_024957.png
+== area 32 phase 14 f 25138 b96 0 vir_cp 0
+== area 32 phase 1 f 25148 b96 0 vir_cp 0
+== area 32 phase 2 f 25167 b96 0 vir_cp 0
+== area 32 phase 3 f 25239 b96 0 vir_cp 0
+fala 16 area 32 phase 3 dlg_pp 11 shots/fix/fx8/fx8_fala16_a32_025303.png
+== area 32 phase 14 f 31073 b96 0 vir_cp 0
+fala 17 area 32 phase 14 dlg_pp 11 shots/fix/fx8/fx8_fala17_a32_031202.png
+== area 32 phase 2 f 31227 b96 1 vir_cp 1
+== area 32 phase 3 f 31586 b96 1 vir_cp 1
+fala 18 area 32 phase 3 dlg_pp 11 shots/fix/fx8/fx8_fala18_a32_031650.png
+== area 32 phase 14 f 38222 b96 1 vir_cp 1
+fala 19 area 32 phase 14 dlg_pp 1 shots/fix/fx8/fx8_fala19_a32_038287.png
+fala 20 area 32 phase 14 dlg_pp 14 shots/fix/fx8/fx8_fala20_a32_038548.png
+fala 21 area 32 phase 14 dlg_pp 14 shots/fix/fx8/fx8_fala21_a32_038721.png
+fala 22 area 32 phase 14 dlg_pp 9 shots/fix/fx8/fx8_fala22_a32_039108.png
+fin_end/fin_done! 39461
+fim 39461 {'phase': 14, 'cur_stage': 8, 'cur_area': 32, 'px': 28160, 'py': 1844, 'p_hp': 26, 'p_lives': 4, 'et_hp': 0, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+Map_LoROMMap

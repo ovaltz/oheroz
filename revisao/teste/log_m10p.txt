@@ -1,0 +1,12 @@
+  f973 {'phase': 1, 'cur_stage': 3, 'cur_area': 6, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== area 6 f 973 {'phase': 1, 'cur_stage': 3, 'cur_area': 6, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== phase None -> 1 f 973 {'phase': 1, 'cur_stage': 3, 'cur_area': 6, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f1573 {'phase': 1, 'cur_stage': 3, 'cur_area': 6, 'px': 10176, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 524, 'checkpoint': 0}
+  f2173 {'phase': 1, 'cur_stage': 3, 'cur_area': 6, 'px': 19552, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1110, 'checkpoint': 0}
+== area 7 f 2729 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 27840, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+  f2773 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 1056, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f3373 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 8480, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 418, 'checkpoint': 0}
+  f3973 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 15968, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 886, 'checkpoint': 0}
+  f4573 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 23744, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1372, 'checkpoint': 0}
+stage_done=1 (fase encerrada) em 4893
+fim 5133 {'phase': 1, 'cur_stage': 3, 'cur_area': 7, 'px': 27840, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 28, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0} freezes []

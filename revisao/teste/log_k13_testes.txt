@@ -1,0 +1,45 @@
+## k1_fluxo.py
+morreu em 5864
+fala aberta em +115 (timer 48)
+fala aberta em +619 (timer 264)
+fala aberta em +818 (timer 323)
+depois: kid_mode 0 fin_unl 0 beaten 63
+## k2_retrato.py
+c_antes area 25
+c_antes kid_mode 0 fin_unl 0 cur_area 24
+c_depois area 25
+c_depois kid_mode 0 fin_unl 1 cur_area 26
+## k3_sombra.py st_k13m_a26.bin st_k13m_a27.bin
+st_k13m_a26.bin area 26 -> falas (phase,timer): [(3, 0), (3, 0), (3, 0), (3, 0), (14, 85), (14, 85), (14, 85), (14, 86)]
+st_k13m_a27.bin area 27 -> falas (phase,timer): [(3, 0), (3, 0), (3, 0), (3, 0)]
+## k4_fx.py escola
+in_room 1
+acertos em inimigos (quadro, dano por inimigo): [(412, [1, 0, 0, 0, 0, 0, 0, 0]), (479, [1, 0, 0, 0, 0, 0, 0, 0]), (508, [1, 0, 0, 0, 0, 0, 0, 0]), (604, [0, 2, 0, 0, 0, 0, 0, 0]), (652, [0, 1, 0, 0, 0, 0, 0, 0]), (726, [0, 0, 2, 0, 0, 0, 0, 0]), (808, [0, 0, 1, 0, 0, 0, 0, 0]), (892, [0, 0, 0, 2, 0, 0, 0, 0]), (1004, [0, 0, 0, 1, 0, 0, 0, 0]), (1136, [0, 0, 0, 0, 0, 2, 0, 0]), (1365, [0, 0, 0, 0, 0, 1, 0, 0]), (1467, [0, 0, 0, 0, 0, 0, 2, 0]), (1575, [0, 0, 0, 0, 0, 0, 1, 0])]
+## k4_fx.py chefe
+acertos no chefe (quadro, dano, roupa): [(92, 1, 0), (114, 2, 0), (137, 2, 0), (318, 2, 0), (341, 2, 0), (364, 2, 0), (506, 4, 5), (540, 4, 5), (658, 4, 5), (1068, 4, 5), (1092, 4, 5), (1116, 4, 5), (1346, 1, 5)]
+intervalos entre acertos (quadros do emulador, 2 por quadro do jogo): [22, 23, 181, 23, 23, 142, 34, 118, 410, 24, 24, 230]
+## k4_fx.py bloco
+anda contra o bloco
+px 137 (bloco em 160)
+bk_st 0
+bk_st 2 itens [1, 21845, 21845, 21845] [590, 0, 0, 0]
+## k4_fx.py carga
+p_charge ao longo do tempo (a cada 10 quadros do emulador): [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50] p_lvl 2 pj_lvl 2
+## k4_fx.py roupa
+vestida 5
+depois de morrer: vidas 2 outfit 5
+## k5_portao.py
+cam 707 phase 1
+quadros com brilho: 8
+## k6_excl.py
+514 hitstop 0 fb_flash 1
+515 hitstop 0 fb_flash 1
+516 hitstop 0 fb_flash 0
+517 hitstop 0 fb_flash 0
+518 hitstop 0 fb_flash 0
+519 hitstop 0 fb_flash 0
+## k7_continuar.py
+antes: area 27 vidas 3
+morreu, quadro 4060 phase 3
+depois do CONTINUAR: area 27 vidas 1 cur_stage 3
+FIM

@@ -1,0 +1,7 @@
+sala 25
+ph_seen 1
+voltou 23
+fase acabou {'beaten': 63, 'ph_seen': 1, 'fin_unl': 0}
+sequestro comecou em +776
+viu fim: {'kid_mode': 0, 'fin_unl': 1, 'beaten': 63, 'ph_seen': 1} viu sequestro 1
+Map_LoROMMap

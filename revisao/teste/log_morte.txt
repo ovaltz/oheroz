@@ -1,0 +1,6 @@
+antes {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 15232, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 840, 'checkpoint': 1}
+perdeu vida em 2408 {'phase': 12, 'cur_stage': 1, 'cur_area': 1, 'px': 27264, 'py': 3840, 'p_hp': 0, 'p_lives': 2, 'et_hp': 12, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+respawn {'phase': 2, 'cur_stage': 1, 'cur_area': 1, 'px': 26368, 'py': 2048, 'p_hp': 16, 'p_lives': 2, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+tela game over? {'phase': 12, 'cur_stage': 1, 'cur_area': 1, 'px': 27232, 'py': 3840, 'p_hp': 0, 'p_lives': 1, 'et_hp': 13, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+apos CONTINUAR {'phase': 0, 'cur_stage': 1, 'cur_area': 1, 'px': 768, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 1, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+{'phase': 0, 'cur_stage': 1, 'cur_area': 1, 'px': 768, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 1, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}

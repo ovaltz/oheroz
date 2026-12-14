@@ -1,0 +1,4 @@
+codigo 2268252156 beaten 0xb outfits 0x17 fin_done 0
+na fase: True stage 2 phase 1
+stage_done 1 vbl_on 0
+Map_LoROMMap

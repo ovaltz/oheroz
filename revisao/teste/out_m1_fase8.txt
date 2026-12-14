@@ -1,0 +1,11 @@
+codigo 2357420488 beaten 0x3f outfits 0x3f fin_done 0
+na fase: True stage 2 phase 1
+fase8: pixels diferentes antes x depois: 0
+   VRAM OBJ 1a    bytes diferentes: 0
+   VRAM OBJ 2a    bytes diferentes: 0
+   VRAM HUD       bytes diferentes: 0
+   VRAM fase      bytes diferentes: 0
+   VRAM mapa BG1  bytes diferentes: 952
+   VRAM mapa BG2  bytes diferentes: 0
+   VRAM mapa BG3  bytes diferentes: 0
+Map_LoROMMap

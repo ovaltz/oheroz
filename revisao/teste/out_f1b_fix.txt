@@ -1,0 +1,12 @@
+  f1 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 672, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== fase mudou para 1 em 1 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 672, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f601 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 10080, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 518, 'checkpoint': 0}
+  f1201 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 19488, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1106, 'checkpoint': 1}
+== fase mudou para 2 em 1688 {'phase': 2, 'cur_stage': 1, 'cur_area': 1, 'px': 26336, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1534, 'checkpoint': 2}
+  f1801 {'phase': 2, 'cur_stage': 1, 'cur_area': 1, 'px': 26336, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== fase mudou para 3 em 1883 {'phase': 3, 'cur_stage': 1, 'cur_area': 1, 'px': 26336, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f2401 {'phase': 3, 'cur_stage': 1, 'cur_area': 1, 'px': 28160, 'py': 1258, 'p_hp': 10, 'p_lives': 3, 'et_hp': 7, 'et_state': 2, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f3001 {'phase': 3, 'cur_stage': 1, 'cur_area': 1, 'px': 28160, 'py': 2048, 'p_hp': 4, 'p_lives': 3, 'et_hp': 5, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== fase mudou para 12 em 3440 {'phase': 12, 'cur_stage': 1, 'cur_area': 1, 'px': 28160, 'py': 1654, 'p_hp': 0, 'p_lives': 3, 'et_hp': 1, 'et_state': 2, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+fim 3440 {'phase': 12, 'cur_stage': 1, 'cur_area': 1, 'px': 28160, 'py': 1654, 'p_hp': 0, 'p_lives': 3, 'et_hp': 1, 'et_state': 2, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2} freezes []
+Map_LoROMMap

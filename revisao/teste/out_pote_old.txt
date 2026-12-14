@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Valter Kobayashi\Downloads\oHeroz\oheroz-claude-code\revisao\teste\v6_pote_sahur.py", line 8, in <module>
+    e=Emu(); e.load_file(ST)
+             ~~~~~~~~~~~^^^^
+  File "C:\Users\Valter Kobayashi\Downloads\oHeroz\oheroz-claude-code\revisao\teste\harness.py", line 249, in load_file
+    self.load(open(path, 'rb').read())
+              ~~~~^^^^^^^^^^^^
+TypeError: expected str, bytes or os.PathLike object, not tuple
+Map_LoROMMap

@@ -1,0 +1,7217 @@
+{
+ "et": {
+  "title": "ET (fase 1)",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    232,
+    240
+   ],
+   [
+    224,
+    208,
+    184
+   ],
+   [
+    176,
+    208,
+    240
+   ],
+   [
+    168,
+    112,
+    224
+   ],
+   [
+    152,
+    144,
+    208
+   ],
+   [
+    152,
+    168,
+    176
+   ],
+   [
+    96,
+    192,
+    88
+   ],
+   [
+    232,
+    120,
+    32
+   ],
+   [
+    104,
+    112,
+    128
+   ],
+   [
+    160,
+    64,
+    32
+   ],
+   [
+    56,
+    136,
+    72
+   ],
+   [
+    72,
+    72,
+    96
+   ],
+   [
+    88,
+    16,
+    72
+   ],
+   [
+    32,
+    64,
+    56
+   ],
+   [
+    24,
+    16,
+    40
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    7,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "ET_IDLE": {
+    "bbox": [
+     22,
+     4,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 11
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 47,
+    "foot_cx": 32.0,
+    "h": 44,
+    "w": 23
+   },
+   "ET_W0": {
+    "bbox": [
+     20,
+     4,
+     42,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 47,
+    "foot_cx": 31.0,
+    "h": 44,
+    "w": 23
+   },
+   "ET_W1": {
+    "bbox": [
+     20,
+     4,
+     42,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 30.5,
+    "h": 44,
+    "w": 23
+   },
+   "ET_SHOOT": {
+    "bbox": [
+     22,
+     4,
+     49,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 47,
+    "foot_cx": 31.5,
+    "h": 44,
+    "w": 28
+   },
+   "ET_HURT": {
+    "bbox": [
+     17,
+     4,
+     43,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 47,
+    "foot_cx": 25.5,
+    "h": 44,
+    "w": 27
+   },
+   "ET_DEAD": {
+    "bbox": [
+     13,
+     12,
+     49,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 3,
+    "loose": 3,
+    "smallcomp": [
+     12,
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 35.5,
+    "h": 36,
+    "w": 37
+   },
+   "ET_JUMP": {
+    "bbox": [
+     18,
+     1,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 6,
+    "foot_y": 47,
+    "foot_cx": 30.5,
+    "h": 47,
+    "w": 29
+   },
+   "ET_LAND": {
+    "bbox": [
+     19,
+     11,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 3,
+    "foot_y": 47,
+    "foot_cx": 29.5,
+    "h": 37,
+    "w": 26
+   },
+   "ET_PUNCH": {
+    "bbox": [
+     17,
+     4,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 28.0,
+    "h": 44,
+    "w": 30
+   },
+   "ET_GRAB": {
+    "bbox": [
+     17,
+     4,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 26.5,
+    "h": 44,
+    "w": 29
+   },
+   "ET_RUN0": {
+    "bbox": [
+     18,
+     5,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 39.5,
+    "h": 43,
+    "w": 27
+   },
+   "ET_RUN1": {
+    "bbox": [
+     18,
+     5,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 39.5,
+    "h": 43,
+    "w": 27
+   }
+  }
+ },
+ "et_2": {
+  "title": "Menino 67",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    248,
+    248,
+    248
+   ],
+   [
+    192,
+    200,
+    208
+   ],
+   [
+    248,
+    184,
+    144
+   ],
+   [
+    248,
+    216,
+    96
+   ],
+   [
+    152,
+    168,
+    176
+   ],
+   [
+    128,
+    144,
+    160
+   ],
+   [
+    208,
+    152,
+    64
+   ],
+   [
+    200,
+    120,
+    96
+   ],
+   [
+    88,
+    96,
+    104
+   ],
+   [
+    152,
+    88,
+    56
+   ],
+   [
+    112,
+    48,
+    64
+   ],
+   [
+    56,
+    56,
+    80
+   ],
+   [
+    80,
+    32,
+    32
+   ],
+   [
+    40,
+    24,
+    56
+   ],
+   [
+    16,
+    8,
+    24
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "ET_IDLE": {
+    "bbox": [
+     20,
+     2,
+     42,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 32.0,
+    "h": 46,
+    "w": 23
+   },
+   "ET_W0": {
+    "bbox": [
+     18,
+     2,
+     48,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 33.0,
+    "h": 46,
+    "w": 31
+   },
+   "ET_W1": {
+    "bbox": [
+     18,
+     2,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 47,
+    "foot_cx": 30.5,
+    "h": 46,
+    "w": 27
+   },
+   "ET_SHOOT": {
+    "bbox": [
+     16,
+     5,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 12
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 27.0,
+    "h": 43,
+    "w": 30
+   },
+   "ET_HURT": {
+    "bbox": [
+     16,
+     3,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 3,
+    "loose": 1,
+    "smallcomp": [
+     4,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 36.5,
+    "h": 45,
+    "w": 31
+   },
+   "ET_DEAD": {
+    "bbox": [
+     19,
+     15,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 31.5,
+    "h": 33,
+    "w": 26
+   },
+   "B_DANCE0": {
+    "bbox": [
+     17,
+     1,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 33.5,
+    "h": 47,
+    "w": 29
+   },
+   "B_DANCE1": {
+    "bbox": [
+     16,
+     1,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     7
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 31.0,
+    "h": 47,
+    "w": 31
+   },
+   "B_DRIB0": {
+    "bbox": [
+     18,
+     2,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 32,
+    "foot_y": 47,
+    "foot_cx": 34.5,
+    "h": 46,
+    "w": 28
+   },
+   "B_DRIB1": {
+    "bbox": [
+     16,
+     4,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 33.5,
+    "h": 44,
+    "w": 31
+   },
+   "B_THROW": {
+    "bbox": [
+     15,
+     2,
+     48,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 23.0,
+    "h": 46,
+    "w": 34
+   }
+  }
+ },
+ "et_2p": {
+  "title": "67 possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    240,
+    240,
+    248
+   ],
+   [
+    192,
+    192,
+    200
+   ],
+   [
+    232,
+    176,
+    136
+   ],
+   [
+    248,
+    208,
+    96
+   ],
+   [
+    176,
+    200,
+    112
+   ],
+   [
+    136,
+    144,
+    160
+   ],
+   [
+    200,
+    144,
+    72
+   ],
+   [
+    112,
+    184,
+    80
+   ],
+   [
+    160,
+    104,
+    80
+   ],
+   [
+    80,
+    216,
+    32
+   ],
+   [
+    96,
+    96,
+    104
+   ],
+   [
+    96,
+    72,
+    40
+   ],
+   [
+    56,
+    56,
+    72
+   ],
+   [
+    40,
+    24,
+    40
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    8,
+    "verde"
+   ],
+   [
+    10,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "ET_IDLE": {
+    "bbox": [
+     21,
+     2,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 47,
+    "foot_cx": 34.5,
+    "h": 46,
+    "w": 24
+   },
+   "ET_W0": {
+    "bbox": [
+     19,
+     2,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 6,
+    "foot_y": 47,
+    "foot_cx": 32.0,
+    "h": 46,
+    "w": 27
+   },
+   "ET_W1": {
+    "bbox": [
+     19,
+     2,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 47,
+    "foot_cx": 32.0,
+    "h": 46,
+    "w": 26
+   },
+   "ET_SHOOT": {
+    "bbox": [
+     18,
+     8,
+     43,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 3,
+    "foot_y": 47,
+    "foot_cx": 28.5,
+    "h": 40,
+    "w": 26
+   },
+   "ET_HURT": {
+    "bbox": [
+     18,
+     8,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 3,
+    "foot_y": 47,
+    "foot_cx": 31.5,
+    "h": 40,
+    "w": 27
+   },
+   "ET_DEAD": {
+    "bbox": [
+     18,
+     11,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 47,
+    "foot_cx": 31.5,
+    "h": 37,
+    "w": 27
+   },
+   "B_DANCE0": {
+    "bbox": [
+     18,
+     1,
+     45,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 47,
+    "foot_cx": 34.0,
+    "h": 47,
+    "w": 28
+   },
+   "B_DANCE1": {
+    "bbox": [
+     17,
+     1,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 47,
+    "foot_cx": 32.5,
+    "h": 47,
+    "w": 30
+   },
+   "B_DRIB0": {
+    "bbox": [
+     15,
+     2,
+     46,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 4,
+    "loose": 3,
+    "smallcomp": [
+     2,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 6,
+    "foot_y": 47,
+    "foot_cx": 35.0,
+    "h": 46,
+    "w": 32
+   },
+   "B_DRIB1": {
+    "bbox": [
+     19,
+     5,
+     44,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 24,
+    "foot_y": 47,
+    "foot_cx": 29.5,
+    "h": 43,
+    "w": 26
+   },
+   "B_THROW": {
+    "bbox": [
+     14,
+     2,
+     50,
+     47
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 47,
+    "foot_cx": 28.5,
+    "h": 46,
+    "w": 37
+   }
+  }
+ },
+ "et_3n": {
+  "title": "Bluey normal",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    232,
+    248
+   ],
+   [
+    224,
+    208,
+    168
+   ],
+   [
+    232,
+    200,
+    120
+   ],
+   [
+    128,
+    192,
+    232
+   ],
+   [
+    104,
+    144,
+    184
+   ],
+   [
+    168,
+    144,
+    104
+   ],
+   [
+    240,
+    104,
+    16
+   ],
+   [
+    80,
+    104,
+    128
+   ],
+   [
+    112,
+    88,
+    72
+   ],
+   [
+    168,
+    56,
+    24
+   ],
+   [
+    56,
+    64,
+    88
+   ],
+   [
+    120,
+    40,
+    16
+   ],
+   [
+    32,
+    24,
+    32
+   ],
+   [
+    0,
+    48,
+    0
+   ],
+   [
+    0,
+    8,
+    16
+   ]
+  ],
+  "unused": [
+   2
+  ],
+  "bg": [],
+  "near": [],
+  "dup": [
+   [
+    "BL_IDLE",
+    "BL_LAUGH"
+   ],
+   [
+    "BL_IDLE",
+    "BL_POUNCE"
+   ],
+   [
+    "BL_IDLE",
+    "BL_DIG"
+   ],
+   [
+    "BL_IDLE",
+    "BL_MOUND"
+   ],
+   [
+    "BL_IDLE",
+    "BL_BURST"
+   ],
+   [
+    "BL_LAUGH",
+    "BL_POUNCE"
+   ],
+   [
+    "BL_LAUGH",
+    "BL_DIG"
+   ],
+   [
+    "BL_LAUGH",
+    "BL_MOUND"
+   ],
+   [
+    "BL_LAUGH",
+    "BL_BURST"
+   ],
+   [
+    "BL_POUNCE",
+    "BL_DIG"
+   ],
+   [
+    "BL_POUNCE",
+    "BL_MOUND"
+   ],
+   [
+    "BL_POUNCE",
+    "BL_BURST"
+   ],
+   [
+    "BL_DIG",
+    "BL_MOUND"
+   ],
+   [
+    "BL_DIG",
+    "BL_BURST"
+   ],
+   [
+    "BL_MOUND",
+    "BL_BURST"
+   ]
+  ],
+  "frames": {
+   "BL_IDLE": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_W0": {
+    "bbox": [
+     17,
+     4,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 15,
+    "foot_y": 63,
+    "foot_cx": 33.5,
+    "h": 60,
+    "w": 30
+   },
+   "BL_W1": {
+    "bbox": [
+     20,
+     5,
+     43,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 59,
+    "w": 24
+   },
+   "BL_ATK": {
+    "bbox": [
+     7,
+     9,
+     56,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 14
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 18,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 55,
+    "w": 50
+   },
+   "BL_HURT": {
+    "bbox": [
+     16,
+     4,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 26.5,
+    "h": 60,
+    "w": 32
+   },
+   "BL_DEAD": {
+    "bbox": [
+     5,
+     43,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 21,
+    "w": 53
+   },
+   "BL_LAUGH": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_POUNCE": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_DIG": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_MOUND": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_BURST": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_TF": {
+    "bbox": [
+     5,
+     12,
+     58,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 12,
+    "loose": 7,
+    "smallcomp": [
+     9,
+     4,
+     6,
+     5,
+     3,
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 63,
+    "foot_cx": 27.0,
+    "h": 52,
+    "w": 54
+   }
+  }
+ },
+ "et_3r": {
+  "title": "Bluey raiva",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    232,
+    248
+   ],
+   [
+    224,
+    208,
+    168
+   ],
+   [
+    232,
+    200,
+    120
+   ],
+   [
+    128,
+    192,
+    232
+   ],
+   [
+    104,
+    144,
+    184
+   ],
+   [
+    168,
+    144,
+    104
+   ],
+   [
+    240,
+    104,
+    16
+   ],
+   [
+    80,
+    104,
+    128
+   ],
+   [
+    112,
+    88,
+    72
+   ],
+   [
+    168,
+    56,
+    24
+   ],
+   [
+    56,
+    64,
+    88
+   ],
+   [
+    120,
+    40,
+    16
+   ],
+   [
+    32,
+    24,
+    32
+   ],
+   [
+    0,
+    48,
+    0
+   ],
+   [
+    0,
+    8,
+    16
+   ]
+  ],
+  "unused": [
+   4
+  ],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "BL_IDLE": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_W0": {
+    "bbox": [
+     17,
+     4,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 14,
+    "foot_y": 63,
+    "foot_cx": 33.5,
+    "h": 60,
+    "w": 30
+   },
+   "BL_W1": {
+    "bbox": [
+     20,
+     5,
+     43,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 59,
+    "w": 24
+   },
+   "BL_ATK": {
+    "bbox": [
+     7,
+     9,
+     56,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 14
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 17,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 55,
+    "w": 50
+   },
+   "BL_HURT": {
+    "bbox": [
+     17,
+     4,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 30.5,
+    "h": 60,
+    "w": 30
+   },
+   "BL_DEAD": {
+    "bbox": [
+     5,
+     43,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 21,
+    "w": 53
+   },
+   "BL_LAUGH": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 25,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_POUNCE": {
+    "bbox": [
+     8,
+     8,
+     55,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 2,
+    "loose": 3,
+    "smallcomp": [
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 13,
+    "foot_y": 63,
+    "foot_cx": 14.0,
+    "h": 56,
+    "w": 48
+   },
+   "BL_DIG": {
+    "bbox": [
+     10,
+     23,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 26
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 33,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 41,
+    "w": 43
+   },
+   "BL_MOUND": {
+    "bbox": [
+     18,
+     47,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 2,
+    "loose": 3,
+    "smallcomp": [
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 17,
+    "w": 28
+   },
+   "BL_BURST": {
+    "bbox": [
+     8,
+     9,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 18
+    },
+    "ncomp": 8,
+    "loose": 15,
+    "smallcomp": [
+     6,
+     3,
+     3,
+     5,
+     3,
+     3,
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 27.5,
+    "h": 55,
+    "w": 47
+   },
+   "BL_TF": {
+    "bbox": [
+     10,
+     11,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 5,
+    "loose": 2,
+    "smallcomp": [
+     5,
+     7,
+     4,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 25,
+    "foot_y": 63,
+    "foot_cx": 28.5,
+    "h": 53,
+    "w": 43
+   }
+  }
+ },
+ "et_3p": {
+  "title": "Bluey possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    224,
+    240
+   ],
+   [
+    216,
+    200,
+    168
+   ],
+   [
+    232,
+    192,
+    120
+   ],
+   [
+    128,
+    184,
+    216
+   ],
+   [
+    160,
+    152,
+    136
+   ],
+   [
+    104,
+    152,
+    168
+   ],
+   [
+    88,
+    200,
+    96
+   ],
+   [
+    168,
+    128,
+    80
+   ],
+   [
+    224,
+    96,
+    24
+   ],
+   [
+    64,
+    232,
+    24
+   ],
+   [
+    80,
+    104,
+    120
+   ],
+   [
+    144,
+    56,
+    16
+   ],
+   [
+    56,
+    56,
+    80
+   ],
+   [
+    24,
+    16,
+    32
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    7,
+    "verde"
+   ],
+   [
+    10,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "BL_LAUGH",
+    "BL_TF"
+   ]
+  ],
+  "frames": {
+   "BL_IDLE": {
+    "bbox": [
+     18,
+     4,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 4,
+    "loose": 5,
+    "smallcomp": [
+     2,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 29,
+    "foot_y": 63,
+    "foot_cx": 35.0,
+    "h": 60,
+    "w": 29
+   },
+   "BL_W0": {
+    "bbox": [
+     17,
+     5,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 4,
+    "loose": 4,
+    "smallcomp": [
+     2,
+     1,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 25,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 59,
+    "w": 29
+   },
+   "BL_W1": {
+    "bbox": [
+     18,
+     5,
+     44,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 59,
+    "w": 27
+   },
+   "BL_ATK": {
+    "bbox": [
+     7,
+     8,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 21,
+    "foot_y": 63,
+    "foot_cx": 9.5,
+    "h": 56,
+    "w": 48
+   },
+   "BL_HURT": {
+    "bbox": [
+     7,
+     8,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 11
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 63,
+    "foot_cx": 18.5,
+    "h": 56,
+    "w": 51
+   },
+   "BL_DEAD": {
+    "bbox": [
+     5,
+     42,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 2,
+    "loose": 1,
+    "smallcomp": [
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 7,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 22,
+    "w": 53
+   },
+   "BL_LAUGH": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 7,
+    "loose": 10,
+    "smallcomp": [
+     2,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 31,
+    "foot_y": 63,
+    "foot_cx": 36.5,
+    "h": 60,
+    "w": 28
+   },
+   "BL_POUNCE": {
+    "bbox": [
+     8,
+     7,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 1
+    },
+    "ncomp": 9,
+    "loose": 8,
+    "smallcomp": [
+     4,
+     7,
+     3,
+     1,
+     2,
+     1,
+     6,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 63,
+    "foot_cx": 13.0,
+    "h": 57,
+    "w": 46
+   },
+   "BL_DIG": {
+    "bbox": [
+     11,
+     24,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 21
+    },
+    "ncomp": 6,
+    "loose": 9,
+    "smallcomp": [
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 34,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 40,
+    "w": 42
+   },
+   "BL_MOUND": {
+    "bbox": [
+     19,
+     44,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 20,
+    "w": 27
+   },
+   "BL_BURST": {
+    "bbox": [
+     11,
+     9,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 17
+    },
+    "ncomp": 9,
+    "loose": 15,
+    "smallcomp": [
+     3,
+     3,
+     1,
+     1,
+     1,
+     2,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 12,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 55,
+    "w": 42
+   },
+   "BL_TF": {
+    "bbox": [
+     18,
+     4,
+     45,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 7,
+    "loose": 10,
+    "smallcomp": [
+     2,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 31,
+    "foot_y": 63,
+    "foot_cx": 36.5,
+    "h": 60,
+    "w": 28
+   }
+  }
+ },
+ "et_4": {
+  "title": "Shin Sonic",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    232,
+    224,
+    240
+   ],
+   [
+    200,
+    184,
+    192
+   ],
+   [
+    224,
+    168,
+    120
+   ],
+   [
+    160,
+    144,
+    152
+   ],
+   [
+    240,
+    136,
+    56
+   ],
+   [
+    72,
+    120,
+    208
+   ],
+   [
+    184,
+    32,
+    176
+   ],
+   [
+    176,
+    120,
+    88
+   ],
+   [
+    128,
+    96,
+    72
+   ],
+   [
+    40,
+    64,
+    160
+   ],
+   [
+    152,
+    16,
+    16
+   ],
+   [
+    88,
+    16,
+    80
+   ],
+   [
+    16,
+    24,
+    88
+   ],
+   [
+    40,
+    8,
+    32
+   ],
+   [
+    8,
+    0,
+    24
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    7,
+    "magenta"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "SN_IDLE",
+    "SN_W1"
+   ]
+  ],
+  "frames": {
+   "SN_IDLE": {
+    "bbox": [
+     15,
+     6,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 67,
+    "foot_y": 63,
+    "foot_cx": 28.0,
+    "h": 58,
+    "w": 33
+   },
+   "SN_W0": {
+    "bbox": [
+     7,
+     17,
+     56,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 24,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 47,
+    "w": 50
+   },
+   "SN_W1": {
+    "bbox": [
+     15,
+     6,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 67,
+    "foot_y": 63,
+    "foot_cx": 28.0,
+    "h": 58,
+    "w": 33
+   },
+   "SN_RUN": {
+    "bbox": [
+     2,
+     9,
+     61,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 53.5,
+    "h": 55,
+    "w": 60
+   },
+   "SN_LUNGE": {
+    "bbox": [
+     0,
+     15,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 6,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 10,
+    "foot_y": 63,
+    "foot_cx": 2.5,
+    "h": 49,
+    "w": 63
+   },
+   "SN_SPIN": {
+    "bbox": [
+     9,
+     18,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 65,
+    "foot_y": 63,
+    "foot_cx": 33.5,
+    "h": 46,
+    "w": 46
+   },
+   "SN_LAUGH": {
+    "bbox": [
+     9,
+     2,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 31.5,
+    "h": 62,
+    "w": 46
+   },
+   "SN_HURT": {
+    "bbox": [
+     3,
+     7,
+     59,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     10
+    ],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 40.0,
+    "h": 57,
+    "w": 57
+   },
+   "SN_DEAD": {
+    "bbox": [
+     0,
+     46,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 4,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [
+     6,
+     7
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 18,
+    "w": 63
+   }
+  }
+ },
+ "et_4p": {
+  "title": "Shin possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    232,
+    224,
+    240
+   ],
+   [
+    192,
+    184,
+    192
+   ],
+   [
+    208,
+    168,
+    120
+   ],
+   [
+    152,
+    144,
+    152
+   ],
+   [
+    64,
+    112,
+    176
+   ],
+   [
+    72,
+    192,
+    80
+   ],
+   [
+    136,
+    104,
+    80
+   ],
+   [
+    40,
+    64,
+    144
+   ],
+   [
+    176,
+    16,
+    16
+   ],
+   [
+    24,
+    40,
+    104
+   ],
+   [
+    48,
+    40,
+    48
+   ],
+   [
+    96,
+    16,
+    16
+   ],
+   [
+    16,
+    24,
+    72
+   ],
+   [
+    16,
+    8,
+    32
+   ],
+   [
+    0,
+    0,
+    8
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    6,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "SN_IDLE",
+    "SN_W1"
+   ]
+  ],
+  "frames": {
+   "SN_IDLE": {
+    "bbox": [
+     15,
+     7,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 64,
+    "foot_y": 63,
+    "foot_cx": 29.5,
+    "h": 57,
+    "w": 33
+   },
+   "SN_W0": {
+    "bbox": [
+     7,
+     10,
+     54,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 27,
+    "foot_y": 62,
+    "foot_cx": 31.0,
+    "h": 53,
+    "w": 48
+   },
+   "SN_W1": {
+    "bbox": [
+     15,
+     7,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 64,
+    "foot_y": 63,
+    "foot_cx": 29.5,
+    "h": 57,
+    "w": 33
+   },
+   "SN_RUN": {
+    "bbox": [
+     2,
+     9,
+     59,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 5,
+    "loose": 6,
+    "smallcomp": [
+     2,
+     10,
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 52.5,
+    "h": 54,
+    "w": 58
+   },
+   "SN_LUNGE": {
+    "bbox": [
+     2,
+     16,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 4,
+    "loose": 5,
+    "smallcomp": [
+     2,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 17,
+    "foot_y": 63,
+    "foot_cx": 4.0,
+    "h": 48,
+    "w": 61
+   },
+   "SN_SPIN": {
+    "bbox": [
+     9,
+     18,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 6,
+    "loose": 5,
+    "smallcomp": [
+     1,
+     1,
+     2,
+     1,
+     4
+    ],
+    "outline_miss": 0,
+    "holes": 85,
+    "foot_y": 63,
+    "foot_cx": 29.5,
+    "h": 46,
+    "w": 45
+   },
+   "SN_LAUGH": {
+    "bbox": [
+     7,
+     2,
+     57,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 3,
+    "loose": 4,
+    "smallcomp": [
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 15,
+    "foot_y": 62,
+    "foot_cx": 36.0,
+    "h": 61,
+    "w": 51
+   },
+   "SN_HURT": {
+    "bbox": [
+     4,
+     7,
+     59,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 7,
+    "loose": 9,
+    "smallcomp": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 12,
+    "foot_y": 63,
+    "foot_cx": 26.0,
+    "h": 57,
+    "w": 56
+   },
+   "SN_DEAD": {
+    "bbox": [
+     3,
+     40,
+     62,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [
+     6,
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 31.5,
+    "h": 23,
+    "w": 60
+   }
+  }
+ },
+ "et_5": {
+  "title": "T-Rex",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    248,
+    248,
+    232
+   ],
+   [
+    216,
+    208,
+    184
+   ],
+   [
+    240,
+    224,
+    112
+   ],
+   [
+    208,
+    184,
+    80
+   ],
+   [
+    176,
+    168,
+    104
+   ],
+   [
+    184,
+    168,
+    64
+   ],
+   [
+    144,
+    136,
+    48
+   ],
+   [
+    160,
+    72,
+    72
+   ],
+   [
+    120,
+    112,
+    48
+   ],
+   [
+    96,
+    96,
+    32
+   ],
+   [
+    72,
+    72,
+    32
+   ],
+   [
+    48,
+    88,
+    32
+   ],
+   [
+    56,
+    48,
+    24
+   ],
+   [
+    16,
+    8,
+    8
+   ],
+   [
+    8,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [
+   [
+    14,
+    15,
+    24
+   ]
+  ],
+  "dup": [],
+  "frames": {
+   "TR_IDLE": {
+    "bbox": [
+     8,
+     4,
+     55,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 60,
+    "w": 48
+   },
+   "TR_W0": {
+    "bbox": [
+     6,
+     14,
+     56,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 63,
+    "foot_cx": 30.5,
+    "h": 50,
+    "w": 51
+   },
+   "TR_W1": {
+    "bbox": [
+     7,
+     14,
+     55,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 62,
+    "foot_cx": 27.5,
+    "h": 49,
+    "w": 49
+   },
+   "TR_ROAR": {
+    "bbox": [
+     14,
+     1,
+     49,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 34.5,
+    "h": 63,
+    "w": 36
+   },
+   "TR_RUN": {
+    "bbox": [
+     3,
+     16,
+     60,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 24.0,
+    "h": 47,
+    "w": 58
+   },
+   "TR_TAIL": {
+    "bbox": [
+     8,
+     6,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     6
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 58,
+    "w": 47
+   },
+   "TR_JUMP": {
+    "bbox": [
+     3,
+     6,
+     60,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 22.5,
+    "h": 58,
+    "w": 58
+   },
+   "TR_BITE": {
+    "bbox": [
+     8,
+     4,
+     55,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 4,
+    "loose": 5,
+    "smallcomp": [
+     2,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 60,
+    "w": 48
+   },
+   "TR_HURT": {
+    "bbox": [
+     10,
+     1,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 63,
+    "w": 44
+   },
+   "TR_DEAD": {
+    "bbox": [
+     3,
+     38,
+     60,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 5
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 26,
+    "w": 58
+   }
+  }
+ },
+ "et_5p": {
+  "title": "T-Rex possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    240,
+    232,
+    216
+   ],
+   [
+    232,
+    224,
+    112
+   ],
+   [
+    184,
+    176,
+    96
+   ],
+   [
+    160,
+    152,
+    72
+   ],
+   [
+    88,
+    216,
+    40
+   ],
+   [
+    128,
+    128,
+    48
+   ],
+   [
+    88,
+    160,
+    32
+   ],
+   [
+    160,
+    56,
+    40
+   ],
+   [
+    80,
+    80,
+    32
+   ],
+   [
+    80,
+    8,
+    96
+   ],
+   [
+    48,
+    88,
+    32
+   ],
+   [
+    64,
+    8,
+    64
+   ],
+   [
+    48,
+    40,
+    40
+   ],
+   [
+    24,
+    16,
+    24
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    5,
+    "verde"
+   ],
+   [
+    7,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "TR_RUN",
+    "TR_BITE"
+   ]
+  ],
+  "frames": {
+   "TR_IDLE": {
+    "bbox": [
+     10,
+     4,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 33,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 60,
+    "w": 44
+   },
+   "TR_W0": {
+    "bbox": [
+     3,
+     7,
+     60,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 26,
+    "foot_y": 63,
+    "foot_cx": 23.5,
+    "h": 57,
+    "w": 58
+   },
+   "TR_W1": {
+    "bbox": [
+     2,
+     5,
+     61,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 12,
+    "foot_y": 63,
+    "foot_cx": 23.0,
+    "h": 59,
+    "w": 60
+   },
+   "TR_ROAR": {
+    "bbox": [
+     8,
+     4,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 34,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 60,
+    "w": 47
+   },
+   "TR_RUN": {
+    "bbox": [
+     6,
+     19,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 45,
+    "w": 52
+   },
+   "TR_TAIL": {
+    "bbox": [
+     8,
+     2,
+     54,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 11,
+    "foot_y": 63,
+    "foot_cx": 33.5,
+    "h": 62,
+    "w": 47
+   },
+   "TR_JUMP": {
+    "bbox": [
+     10,
+     6,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 25,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 58,
+    "w": 44
+   },
+   "TR_BITE": {
+    "bbox": [
+     6,
+     19,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 36.0,
+    "h": 45,
+    "w": 52
+   },
+   "TR_HURT": {
+    "bbox": [
+     6,
+     15,
+     57,
+     58
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 23,
+    "foot_y": 58,
+    "foot_cx": 22.0,
+    "h": 44,
+    "w": 52
+   },
+   "TR_DEAD": {
+    "bbox": [
+     9,
+     14,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 3,
+    "loose": 3,
+    "smallcomp": [
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 9,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 50,
+    "w": 45
+   }
+  }
+ },
+ "et_5t": {
+  "title": "Triciclo",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    224,
+    232,
+    232
+   ],
+   [
+    72,
+    192,
+    224
+   ],
+   [
+    168,
+    160,
+    160
+   ],
+   [
+    224,
+    144,
+    104
+   ],
+   [
+    128,
+    120,
+    128
+   ],
+   [
+    160,
+    104,
+    88
+   ],
+   [
+    104,
+    96,
+    96
+   ],
+   [
+    120,
+    72,
+    64
+   ],
+   [
+    72,
+    64,
+    72
+   ],
+   [
+    104,
+    56,
+    48
+   ],
+   [
+    40,
+    48,
+    56
+   ],
+   [
+    72,
+    32,
+    32
+   ],
+   [
+    32,
+    32,
+    40
+   ],
+   [
+    24,
+    16,
+    24
+   ],
+   [
+    8,
+    0,
+    8
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "TK_R0": {
+    "bbox": [
+     9,
+     4,
+     54,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     4
+    ],
+    "outline_miss": 0,
+    "holes": 20,
+    "foot_y": 62,
+    "foot_cx": 31.0,
+    "h": 59,
+    "w": 46
+   },
+   "TK_R1": {
+    "bbox": [
+     10,
+     3,
+     54,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 62,
+    "foot_cx": 35.0,
+    "h": 60,
+    "w": 45
+   },
+   "TK_R2": {
+    "bbox": [
+     9,
+     3,
+     52,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     4
+    ],
+    "outline_miss": 0,
+    "holes": 13,
+    "foot_y": 62,
+    "foot_cx": 29.0,
+    "h": 60,
+    "w": 44
+   },
+   "TK_JUMP": {
+    "bbox": [
+     9,
+     1,
+     56,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 22,
+    "foot_y": 62,
+    "foot_cx": 23.0,
+    "h": 62,
+    "w": 48
+   },
+   "TK_SHOOT": {
+    "bbox": [
+     10,
+     5,
+     53,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     12
+    ],
+    "outline_miss": 0,
+    "holes": 15,
+    "foot_y": 62,
+    "foot_cx": 29.0,
+    "h": 58,
+    "w": 44
+   },
+   "TK_HURT": {
+    "bbox": [
+     12,
+     1,
+     54,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 7,
+    "loose": 4,
+    "smallcomp": [
+     9,
+     3,
+     9,
+     1,
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 18,
+    "foot_y": 62,
+    "foot_cx": 25.5,
+    "h": 62,
+    "w": 43
+   }
+  }
+ },
+ "et_6": {
+  "title": "Skibidi",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    224,
+    248,
+    248
+   ],
+   [
+    248,
+    232,
+    160
+   ],
+   [
+    240,
+    176,
+    128
+   ],
+   [
+    160,
+    176,
+    192
+   ],
+   [
+    240,
+    184,
+    64
+   ],
+   [
+    216,
+    144,
+    112
+   ],
+   [
+    64,
+    152,
+    208
+   ],
+   [
+    128,
+    144,
+    152
+   ],
+   [
+    184,
+    112,
+    96
+   ],
+   [
+    192,
+    136,
+    48
+   ],
+   [
+    88,
+    96,
+    120
+   ],
+   [
+    160,
+    96,
+    40
+   ],
+   [
+    136,
+    72,
+    64
+   ],
+   [
+    64,
+    48,
+    56
+   ],
+   [
+    24,
+    8,
+    40
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "SK_IDLE": {
+    "bbox": [
+     24,
+     16,
+     70,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 9
+    },
+    "ncomp": 5,
+    "loose": 4,
+    "smallcomp": [
+     7,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 9,
+    "foot_y": 95,
+    "foot_cx": 50.5,
+    "h": 80,
+    "w": 47
+   },
+   "SK_W0": {
+    "bbox": [
+     25,
+     25,
+     68,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 3,
+    "loose": 1,
+    "smallcomp": [
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 46.0,
+    "h": 71,
+    "w": 44
+   },
+   "SK_TONGUE": {
+    "bbox": [
+     25,
+     31,
+     70,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 15
+    },
+    "ncomp": 2,
+    "loose": 3,
+    "smallcomp": [
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 95,
+    "foot_cx": 48.5,
+    "h": 65,
+    "w": 46
+   },
+   "SK_LID": {
+    "bbox": [
+     25,
+     31,
+     70,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 16
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 44.5,
+    "h": 65,
+    "w": 46
+   },
+   "SK_JUMP": {
+    "bbox": [
+     27,
+     21,
+     67,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 52.5,
+    "h": 75,
+    "w": 41
+   },
+   "SK_DEAD": {
+    "bbox": [
+     20,
+     41,
+     74,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 15
+    },
+    "ncomp": 6,
+    "loose": 6,
+    "smallcomp": [
+     1,
+     3,
+     4,
+     5,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 41.0,
+    "h": 55,
+    "w": 55
+   }
+  }
+ },
+ "et_6p": {
+  "title": "Skibidi possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    224,
+    248,
+    248
+   ],
+   [
+    240,
+    224,
+    168
+   ],
+   [
+    176,
+    184,
+    192
+   ],
+   [
+    216,
+    176,
+    120
+   ],
+   [
+    224,
+    184,
+    72
+   ],
+   [
+    144,
+    160,
+    160
+   ],
+   [
+    136,
+    184,
+    96
+   ],
+   [
+    176,
+    128,
+    88
+   ],
+   [
+    112,
+    120,
+    144
+   ],
+   [
+    96,
+    184,
+    56
+   ],
+   [
+    136,
+    88,
+    56
+   ],
+   [
+    80,
+    80,
+    88
+   ],
+   [
+    40,
+    32,
+    40
+   ],
+   [
+    24,
+    8,
+    24
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    10,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "SK_IDLE": {
+    "bbox": [
+     23,
+     16,
+     72,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 7,
+    "loose": 7,
+    "smallcomp": [
+     1,
+     1,
+     2,
+     3,
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 14,
+    "foot_y": 94,
+    "foot_cx": 52.0,
+    "h": 79,
+    "w": 50
+   },
+   "SK_W0": {
+    "bbox": [
+     25,
+     16,
+     70,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 49.0,
+    "h": 80,
+    "w": 46
+   },
+   "SK_TONGUE": {
+    "bbox": [
+     23,
+     10,
+     71,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     7
+    ],
+    "outline_miss": 0,
+    "holes": 6,
+    "foot_y": 94,
+    "foot_cx": 48.5,
+    "h": 85,
+    "w": 49
+   },
+   "SK_LID": {
+    "bbox": [
+     25,
+     22,
+     69,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 4,
+    "loose": 5,
+    "smallcomp": [
+     2,
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 34,
+    "foot_y": 94,
+    "foot_cx": 50.0,
+    "h": 73,
+    "w": 45
+   },
+   "SK_JUMP": {
+    "bbox": [
+     24,
+     7,
+     71,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 3,
+    "loose": 4,
+    "smallcomp": [
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 58,
+    "foot_y": 94,
+    "foot_cx": 50.5,
+    "h": 88,
+    "w": 48
+   },
+   "SK_DEAD": {
+    "bbox": [
+     19,
+     31,
+     76,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 7,
+    "loose": 7,
+    "smallcomp": [
+     2,
+     3,
+     4,
+     4,
+     2,
+     4
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 94,
+    "foot_cx": 54.0,
+    "h": 64,
+    "w": 58
+   }
+  }
+ },
+ "et_7a": {
+  "title": "Sahur no aviao",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    216,
+    208,
+    200
+   ],
+   [
+    208,
+    200,
+    136
+   ],
+   [
+    168,
+    168,
+    128
+   ],
+   [
+    208,
+    144,
+    88
+   ],
+   [
+    144,
+    152,
+    104
+   ],
+   [
+    128,
+    128,
+    96
+   ],
+   [
+    160,
+    96,
+    64
+   ],
+   [
+    112,
+    128,
+    72
+   ],
+   [
+    104,
+    104,
+    80
+   ],
+   [
+    80,
+    88,
+    64
+   ],
+   [
+    112,
+    64,
+    48
+   ],
+   [
+    64,
+    72,
+    56
+   ],
+   [
+    56,
+    48,
+    48
+   ],
+   [
+    32,
+    16,
+    24
+   ],
+   [
+    8,
+    0,
+    8
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [],
+  "dup": [
+   [
+    "S7_IDLE",
+    "S7_JUMP"
+   ],
+   [
+    "S7_W0",
+    "S7_X"
+   ]
+  ],
+  "frames": {
+   "S7_IDLE": {
+    "bbox": [
+     1,
+     2,
+     125,
+     60
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 60,
+    "foot_cx": 59.5,
+    "h": 59,
+    "w": 125
+   },
+   "S7_W0": {
+    "bbox": [
+     4,
+     2,
+     122,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 11,
+    "foot_y": 61,
+    "foot_cx": 64.0,
+    "h": 60,
+    "w": 119
+   },
+   "S7_W1": {
+    "bbox": [
+     15,
+     2,
+     112,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 61,
+    "foot_cx": 63.5,
+    "h": 60,
+    "w": 98
+   },
+   "S7_ATK": {
+    "bbox": [
+     22,
+     1,
+     103,
+     60
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 9,
+    "foot_y": 60,
+    "foot_cx": 93.0,
+    "h": 60,
+    "w": 82
+   },
+   "S7_JUMP": {
+    "bbox": [
+     1,
+     2,
+     125,
+     60
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 60,
+    "foot_cx": 59.5,
+    "h": 59,
+    "w": 125
+   },
+   "S7_HURT": {
+    "bbox": [
+     24,
+     2,
+     103,
+     54
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 54,
+    "foot_cx": 85.0,
+    "h": 53,
+    "w": 80
+   },
+   "S7_DEAD": {
+    "bbox": [
+     28,
+     2,
+     98,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 37,
+    "foot_y": 61,
+    "foot_cx": 89.0,
+    "h": 60,
+    "w": 71
+   },
+   "S7_X": {
+    "bbox": [
+     4,
+     2,
+     122,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 11,
+    "foot_y": 61,
+    "foot_cx": 64.0,
+    "h": 60,
+    "w": 119
+   }
+  }
+ },
+ "et_7b": {
+  "title": "Sahur a pe",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    240,
+    240,
+    240
+   ],
+   [
+    216,
+    168,
+    112
+   ],
+   [
+    152,
+    144,
+    152
+   ],
+   [
+    208,
+    152,
+    88
+   ],
+   [
+    176,
+    112,
+    72
+   ],
+   [
+    144,
+    88,
+    64
+   ],
+   [
+    152,
+    88,
+    48
+   ],
+   [
+    128,
+    72,
+    48
+   ],
+   [
+    96,
+    56,
+    48
+   ],
+   [
+    104,
+    48,
+    40
+   ],
+   [
+    72,
+    40,
+    40
+   ],
+   [
+    48,
+    24,
+    16
+   ],
+   [
+    24,
+    8,
+    16
+   ],
+   [
+    16,
+    8,
+    0
+   ],
+   [
+    0,
+    24,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [
+   [
+    6,
+    7,
+    24
+   ],
+   [
+    9,
+    10,
+    24
+   ],
+   [
+    13,
+    14,
+    24
+   ]
+  ],
+  "dup": [],
+  "frames": {
+   "S7_IDLE": {
+    "bbox": [
+     10,
+     4,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 205,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 40.5,
+    "h": 60,
+    "w": 43
+   },
+   "S7_W0": {
+    "bbox": [
+     0,
+     12,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 3,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 227,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 29.5,
+    "h": 52,
+    "w": 63
+   },
+   "S7_W1": {
+    "bbox": [
+     0,
+     8,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 3,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 239,
+    "holes": 6,
+    "foot_y": 63,
+    "foot_cx": 28.5,
+    "h": 56,
+    "w": 63
+   },
+   "S7_ATK": {
+    "bbox": [
+     0,
+     13,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 4,
+     "R": 0,
+     "T": 0,
+     "B": 12
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 203,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 48.5,
+    "h": 51,
+    "w": 63
+   },
+   "S7_JUMP": {
+    "bbox": [
+     10,
+     1,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 1
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 192,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 28.5,
+    "h": 63,
+    "w": 43
+   },
+   "S7_HURT": {
+    "bbox": [
+     10,
+     4,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 209,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 40.5,
+    "h": 60,
+    "w": 43
+   },
+   "S7_DEAD": {
+    "bbox": [
+     0,
+     40,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 5,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 203,
+    "holes": 18,
+    "foot_y": 63,
+    "foot_cx": 39.5,
+    "h": 24,
+    "w": 63
+   },
+   "S7_X": {
+    "bbox": [
+     3,
+     3,
+     59,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 14
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 217,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 48.5,
+    "h": 61,
+    "w": 57
+   }
+  }
+ },
+ "et_7ap": {
+  "title": "Sahur aviao possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    224,
+    216,
+    216
+   ],
+   [
+    208,
+    192,
+    136
+   ],
+   [
+    160,
+    168,
+    128
+   ],
+   [
+    200,
+    136,
+    96
+   ],
+   [
+    104,
+    216,
+    72
+   ],
+   [
+    136,
+    136,
+    104
+   ],
+   [
+    104,
+    120,
+    80
+   ],
+   [
+    144,
+    80,
+    64
+   ],
+   [
+    88,
+    88,
+    72
+   ],
+   [
+    72,
+    80,
+    56
+   ],
+   [
+    96,
+    48,
+    48
+   ],
+   [
+    64,
+    32,
+    72
+   ],
+   [
+    56,
+    56,
+    48
+   ],
+   [
+    32,
+    16,
+    32
+   ],
+   [
+    8,
+    0,
+    8
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    5,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "S7_IDLE",
+    "S7_JUMP"
+   ],
+   [
+    "S7_W0",
+    "S7_X"
+   ]
+  ],
+  "frames": {
+   "S7_IDLE": {
+    "bbox": [
+     2,
+     2,
+     125,
+     60
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 42,
+    "foot_y": 60,
+    "foot_cx": 59.5,
+    "h": 59,
+    "w": 124
+   },
+   "S7_W0": {
+    "bbox": [
+     9,
+     2,
+     117,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 56,
+    "foot_y": 61,
+    "foot_cx": 49.5,
+    "h": 60,
+    "w": 109
+   },
+   "S7_W1": {
+    "bbox": [
+     2,
+     3,
+     125,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 4,
+    "loose": 4,
+    "smallcomp": [
+     2,
+     2,
+     7
+    ],
+    "outline_miss": 0,
+    "holes": 105,
+    "foot_y": 62,
+    "foot_cx": 46.5,
+    "h": 60,
+    "w": 124
+   },
+   "S7_ATK": {
+    "bbox": [
+     22,
+     2,
+     104,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 18,
+    "foot_y": 61,
+    "foot_cx": 94.0,
+    "h": 60,
+    "w": 83
+   },
+   "S7_JUMP": {
+    "bbox": [
+     2,
+     2,
+     125,
+     60
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 42,
+    "foot_y": 60,
+    "foot_cx": 59.5,
+    "h": 59,
+    "w": 124
+   },
+   "S7_HURT": {
+    "bbox": [
+     20,
+     1,
+     107,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 7,
+    "loose": 5,
+    "smallcomp": [
+     1,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 3,
+    "foot_y": 62,
+    "foot_cx": 78.5,
+    "h": 62,
+    "w": 88
+   },
+   "S7_DEAD": {
+    "bbox": [
+     28,
+     2,
+     98,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 3,
+    "loose": 2,
+    "smallcomp": [
+     2,
+     6
+    ],
+    "outline_miss": 0,
+    "holes": 41,
+    "foot_y": 61,
+    "foot_cx": 89.5,
+    "h": 60,
+    "w": 71
+   },
+   "S7_X": {
+    "bbox": [
+     9,
+     2,
+     117,
+     61
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 56,
+    "foot_y": 61,
+    "foot_cx": 49.5,
+    "h": 60,
+    "w": 109
+   }
+  }
+ },
+ "et_7bp": {
+  "title": "Sahur a pe possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    240,
+    240,
+    232
+   ],
+   [
+    176,
+    168,
+    160
+   ],
+   [
+    192,
+    144,
+    88
+   ],
+   [
+    112,
+    216,
+    64
+   ],
+   [
+    168,
+    120,
+    88
+   ],
+   [
+    80,
+    160,
+    64
+   ],
+   [
+    144,
+    88,
+    56
+   ],
+   [
+    120,
+    72,
+    56
+   ],
+   [
+    64,
+    104,
+    32
+   ],
+   [
+    104,
+    56,
+    40
+   ],
+   [
+    72,
+    48,
+    40
+   ],
+   [
+    56,
+    16,
+    48
+   ],
+   [
+    40,
+    32,
+    32
+   ],
+   [
+    24,
+    16,
+    16
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    4,
+    "verde"
+   ],
+   [
+    6,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [
+   [
+    "S7_IDLE",
+    "S7_W0"
+   ],
+   [
+    "S7_W1",
+    "S7_HURT"
+   ],
+   [
+    "S7_W1",
+    "S7_X"
+   ],
+   [
+    "S7_HURT",
+    "S7_X"
+   ]
+  ],
+  "frames": {
+   "S7_IDLE": {
+    "bbox": [
+     6,
+     4,
+     56,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 32.5,
+    "h": 59,
+    "w": 51
+   },
+   "S7_W0": {
+    "bbox": [
+     6,
+     4,
+     56,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 32.5,
+    "h": 59,
+    "w": 51
+   },
+   "S7_W1": {
+    "bbox": [
+     2,
+     2,
+     59,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 2,
+    "smallcomp": [
+     4,
+     8,
+     4,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 27.0,
+    "h": 61,
+    "w": 58
+   },
+   "S7_ATK": {
+    "bbox": [
+     2,
+     11,
+     61,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 4,
+    "loose": 3,
+    "smallcomp": [
+     4,
+     4,
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 53,
+    "foot_y": 62,
+    "foot_cx": 35.0,
+    "h": 52,
+    "w": 60
+   },
+   "S7_JUMP": {
+    "bbox": [
+     9,
+     2,
+     52,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 5,
+    "loose": 0,
+    "smallcomp": [
+     5,
+     6,
+     6,
+     9
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 32.0,
+    "h": 61,
+    "w": 44
+   },
+   "S7_HURT": {
+    "bbox": [
+     2,
+     2,
+     59,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 2,
+    "smallcomp": [
+     4,
+     8,
+     4,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 27.0,
+    "h": 61,
+    "w": 58
+   },
+   "S7_DEAD": {
+    "bbox": [
+     4,
+     14,
+     57,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 1
+    },
+    "ncomp": 2,
+    "loose": 3,
+    "smallcomp": [
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 33.5,
+    "h": 50,
+    "w": 54
+   },
+   "S7_X": {
+    "bbox": [
+     2,
+     2,
+     59,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 2,
+    "smallcomp": [
+     4,
+     8,
+     4,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 27.0,
+    "h": 61,
+    "w": 58
+   }
+  }
+ },
+ "et_8v": {
+  "title": "oValtz possuido",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    232,
+    232,
+    232
+   ],
+   [
+    192,
+    160,
+    128
+   ],
+   [
+    128,
+    208,
+    112
+   ],
+   [
+    160,
+    144,
+    96
+   ],
+   [
+    88,
+    224,
+    64
+   ],
+   [
+    88,
+    160,
+    56
+   ],
+   [
+    120,
+    96,
+    72
+   ],
+   [
+    80,
+    48,
+    112
+   ],
+   [
+    88,
+    72,
+    56
+   ],
+   [
+    48,
+    24,
+    64
+   ],
+   [
+    40,
+    40,
+    40
+   ],
+   [
+    24,
+    24,
+    32
+   ],
+   [
+    8,
+    48,
+    8
+   ],
+   [
+    16,
+    8,
+    16
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "unused": [],
+  "bg": [
+   [
+    3,
+    "verde"
+   ],
+   [
+    5,
+    "verde"
+   ],
+   [
+    6,
+    "verde"
+   ]
+  ],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "VP_IDLE": {
+    "bbox": [
+     10,
+     5,
+     52,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 4,
+    "loose": 3,
+    "smallcomp": [
+     1,
+     4,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 33.0,
+    "h": 58,
+    "w": 43
+   },
+   "VP_RUN": {
+    "bbox": [
+     4,
+     8,
+     57,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     5
+    ],
+    "outline_miss": 0,
+    "holes": 68,
+    "foot_y": 62,
+    "foot_cx": 27.5,
+    "h": 55,
+    "w": 54
+   },
+   "VP_JUMP": {
+    "bbox": [
+     9,
+     1,
+     53,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 10,
+    "loose": 11,
+    "smallcomp": [
+     2,
+     4,
+     1,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 10,
+    "foot_y": 62,
+    "foot_cx": 17.5,
+    "h": 62,
+    "w": 45
+   },
+   "VP_CROUCH": {
+    "bbox": [
+     8,
+     14,
+     55,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 30,
+    "foot_y": 62,
+    "foot_cx": 33.5,
+    "h": 49,
+    "w": 48
+   },
+   "VP_CHARGE": {
+    "bbox": [
+     10,
+     10,
+     52,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 2,
+    "smallcomp": [
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 16,
+    "foot_y": 62,
+    "foot_cx": 30.5,
+    "h": 53,
+    "w": 43
+   },
+   "VP_BLAST": {
+    "bbox": [
+     11,
+     9,
+     53,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 33.0,
+    "h": 54,
+    "w": 43
+   },
+   "VP_TALK": {
+    "bbox": [
+     7,
+     7,
+     54,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 62,
+    "foot_cx": 30.5,
+    "h": 56,
+    "w": 48
+   },
+   "VP_THUMB": {
+    "bbox": [
+     11,
+     7,
+     51,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 2,
+    "loose": 0,
+    "smallcomp": [
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 62,
+    "foot_cx": 29.5,
+    "h": 56,
+    "w": 41
+   },
+   "VP_HURT": {
+    "bbox": [
+     7,
+     6,
+     57,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 9,
+    "smallcomp": [
+     6,
+     2,
+     3,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 62,
+    "foot_cx": 34.5,
+    "h": 57,
+    "w": 51
+   },
+   "VP_FALL": {
+    "bbox": [
+     8,
+     14,
+     56,
+     62
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 3,
+    "loose": 5,
+    "smallcomp": [
+     3,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 41.0,
+    "h": 49,
+    "w": 49
+   },
+   "VP_DEAD": {
+    "bbox": [
+     0,
+     43,
+     61,
+     62
+    ],
+    "edge": {
+     "L": 1,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 62,
+    "foot_cx": 30.5,
+    "h": 20,
+    "w": 62
+   }
+  }
+ },
+ "et_8xa": {
+  "title": "Virus A",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    176,
+    168,
+    168
+   ],
+   [
+    136,
+    152,
+    136
+   ],
+   [
+    152,
+    112,
+    112
+   ],
+   [
+    120,
+    120,
+    128
+   ],
+   [
+    104,
+    88,
+    128
+   ],
+   [
+    96,
+    96,
+    112
+   ],
+   [
+    112,
+    96,
+    88
+   ],
+   [
+    88,
+    80,
+    112
+   ],
+   [
+    80,
+    72,
+    96
+   ],
+   [
+    72,
+    64,
+    88
+   ],
+   [
+    64,
+    56,
+    80
+   ],
+   [
+    72,
+    48,
+    80
+   ],
+   [
+    56,
+    48,
+    72
+   ],
+   [
+    48,
+    48,
+    64
+   ],
+   [
+    48,
+    48,
+    56
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [
+   [
+    6,
+    8,
+    24
+   ],
+   [
+    9,
+    10,
+    24
+   ],
+   [
+    10,
+    11,
+    24
+   ],
+   [
+    10,
+    12,
+    24
+   ],
+   [
+    11,
+    12,
+    16
+   ],
+   [
+    11,
+    13,
+    24
+   ],
+   [
+    12,
+    13,
+    24
+   ],
+   [
+    13,
+    14,
+    16
+   ],
+   [
+    13,
+    15,
+    24
+   ],
+   [
+    14,
+    15,
+    8
+   ]
+  ],
+  "dup": [],
+  "frames": {
+   "VX_IDLE": {
+    "bbox": [
+     29,
+     9,
+     65,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 5,
+    "smallcomp": [
+     4,
+     1,
+     3,
+     5,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 94,
+    "foot_cx": 46.0,
+    "h": 86,
+    "w": 37
+   },
+   "VX_FLY": {
+    "bbox": [
+     22,
+     33,
+     73,
+     81
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 5,
+    "loose": 4,
+    "smallcomp": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 34,
+    "foot_y": 81,
+    "foot_cx": 38.5,
+    "h": 49,
+    "w": 52
+   },
+   "VX_LUNGE": {
+    "bbox": [
+     7,
+     39,
+     94,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 10,
+    "loose": 13,
+    "smallcomp": [
+     4,
+     8,
+     1,
+     3,
+     3,
+     1,
+     1,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 205,
+    "foot_y": 95,
+    "foot_cx": 76.0,
+    "h": 57,
+    "w": 88
+   },
+   "VX_SUMMON": {
+    "bbox": [
+     29,
+     1,
+     64,
+     93
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 14,
+    "loose": 10,
+    "smallcomp": [
+     1,
+     1,
+     6,
+     3,
+     2,
+     2,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 1,
+    "foot_y": 93,
+    "foot_cx": 46.5,
+    "h": 93,
+    "w": 36
+   },
+   "VX_HURT": {
+    "bbox": [
+     24,
+     19,
+     71,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 6,
+    "loose": 1,
+    "smallcomp": [
+     7,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 95,
+    "foot_cx": 35.0,
+    "h": 77,
+    "w": 48
+   },
+   "VX_DEAD": {
+    "bbox": [
+     14,
+     20,
+     80,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 13,
+    "loose": 8,
+    "smallcomp": [
+     5,
+     1,
+     1,
+     3,
+     4,
+     3,
+     4,
+     8
+    ],
+    "outline_miss": 0,
+    "holes": 117,
+    "foot_y": 95,
+    "foot_cx": 47.5,
+    "h": 76,
+    "w": 67
+   }
+  }
+ },
+ "et_8xb": {
+  "title": "Virus B",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    224,
+    136,
+    104
+   ],
+   [
+    208,
+    80,
+    64
+   ],
+   [
+    168,
+    88,
+    88
+   ],
+   [
+    224,
+    32,
+    32
+   ],
+   [
+    160,
+    56,
+    56
+   ],
+   [
+    184,
+    32,
+    40
+   ],
+   [
+    120,
+    56,
+    64
+   ],
+   [
+    144,
+    32,
+    32
+   ],
+   [
+    64,
+    56,
+    64
+   ],
+   [
+    88,
+    32,
+    32
+   ],
+   [
+    48,
+    48,
+    48
+   ],
+   [
+    56,
+    24,
+    56
+   ],
+   [
+    56,
+    24,
+    24
+   ],
+   [
+    40,
+    24,
+    40
+   ],
+   [
+    24,
+    24,
+    24
+   ]
+  ],
+  "unused": [],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "VX_IDLE": {
+    "bbox": [
+     28,
+     9,
+     67,
+     94
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 6,
+    "loose": 7,
+    "smallcomp": [
+     1,
+     7,
+     2,
+     3,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 5,
+    "foot_y": 94,
+    "foot_cx": 47.0,
+    "h": 86,
+    "w": 40
+   },
+   "VX_FLY": {
+    "bbox": [
+     30,
+     22,
+     65,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 4,
+    "loose": 4,
+    "smallcomp": [
+     1,
+     2,
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 24,
+    "foot_y": 95,
+    "foot_cx": 46.5,
+    "h": 74,
+    "w": 36
+   },
+   "VX_LUNGE": {
+    "bbox": [
+     18,
+     23,
+     76,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 7,
+    "loose": 9,
+    "smallcomp": [
+     1,
+     1,
+     2,
+     1,
+     2,
+     2
+    ],
+    "outline_miss": 0,
+    "holes": 92,
+    "foot_y": 95,
+    "foot_cx": 35.0,
+    "h": 73,
+    "w": 59
+   },
+   "VX_SUMMON": {
+    "bbox": [
+     29,
+     1,
+     65,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 10
+    },
+    "ncomp": 12,
+    "loose": 14,
+    "smallcomp": [
+     3,
+     3,
+     8,
+     4,
+     1,
+     3,
+     1,
+     4,
+     4,
+     3
+    ],
+    "outline_miss": 0,
+    "holes": 11,
+    "foot_y": 95,
+    "foot_cx": 46.0,
+    "h": 95,
+    "w": 37
+   },
+   "VX_HURT": {
+    "bbox": [
+     31,
+     22,
+     66,
+     95
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 4
+    },
+    "ncomp": 2,
+    "loose": 1,
+    "smallcomp": [
+     1
+    ],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 95,
+    "foot_cx": 41.5,
+    "h": 74,
+    "w": 36
+   },
+   "VX_DEAD": {
+    "bbox": [
+     27,
+     43,
+     70,
+     93
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 0
+    },
+    "ncomp": 5,
+    "loose": 2,
+    "smallcomp": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "outline_miss": 0,
+    "holes": 49,
+    "foot_y": 93,
+    "foot_cx": 49.5,
+    "h": 51,
+    "w": 44
+   }
+  }
+ },
+ "valtz": {
+  "title": "oValtz",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    192,
+    152
+   ],
+   [
+    168,
+    160,
+    112
+   ],
+   [
+    120,
+    120,
+    80
+   ],
+   [
+    112,
+    16,
+    104
+   ],
+   [
+    88,
+    80,
+    64
+   ],
+   [
+    48,
+    48,
+    40
+   ],
+   [
+    24,
+    8,
+    24
+   ],
+   [
+    224,
+    224,
+    224
+   ],
+   [
+    96,
+    192,
+    224
+   ],
+   [
+    216,
+    152,
+    120
+   ],
+   [
+    160,
+    144,
+    104
+   ],
+   [
+    104,
+    88,
+    72
+   ],
+   [
+    112,
+    8,
+    112
+   ],
+   [
+    40,
+    32,
+    40
+   ],
+   [
+    16,
+    8,
+    16
+   ]
+  ],
+  "unused": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "VZ_IDLE": {
+    "bbox": [
+     16,
+     2,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 62,
+    "w": 31
+   },
+   "VZ_JUMP": {
+    "bbox": [
+     11,
+     0,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 6,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 13.5,
+    "h": 64,
+    "w": 36
+   },
+   "VZ_LAND": {
+    "bbox": [
+     6,
+     20,
+     50,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 12,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 44,
+    "w": 45
+   },
+   "VZ_CHARGE": {
+    "bbox": [
+     11,
+     9,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 31.0,
+    "h": 55,
+    "w": 43
+   },
+   "VZ_PUNCH": {
+    "bbox": [
+     7,
+     7,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 27.0,
+    "h": 57,
+    "w": 41
+   },
+   "VZ_TALK": {
+    "bbox": [
+     9,
+     4,
+     51,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 26.0,
+    "h": 60,
+    "w": 43
+   },
+   "VZ_THUMB": {
+    "bbox": [
+     16,
+     4,
+     56,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 60,
+    "w": 41
+   },
+   "VZ_SWEAT": {
+    "bbox": [
+     10,
+     2,
+     46,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 18,
+    "foot_y": 63,
+    "foot_cx": 28.0,
+    "h": 62,
+    "w": 37
+   },
+   "VZ_WAVE": {
+    "bbox": [
+     8,
+     2,
+     51,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 26.0,
+    "h": 62,
+    "w": 44
+   },
+   "VZ_RUN0": {
+    "bbox": [
+     11,
+     7,
+     51,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 8,
+    "foot_y": 63,
+    "foot_cx": 38.0,
+    "h": 57,
+    "w": 41
+   },
+   "VZ_RUN1": {
+    "bbox": [
+     8,
+     5,
+     49,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 27.0,
+    "h": 59,
+    "w": 42
+   },
+   "VZ_RUNWAVE": {
+    "bbox": [
+     6,
+     6,
+     48,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 32.5,
+    "h": 58,
+    "w": 43
+   }
+  }
+ },
+ "valtz_k": {
+  "title": "oValtz sequestro",
+  "pal": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    208,
+    192,
+    152
+   ],
+   [
+    168,
+    160,
+    112
+   ],
+   [
+    120,
+    120,
+    80
+   ],
+   [
+    112,
+    16,
+    104
+   ],
+   [
+    88,
+    80,
+    64
+   ],
+   [
+    48,
+    48,
+    40
+   ],
+   [
+    24,
+    8,
+    24
+   ],
+   [
+    224,
+    224,
+    224
+   ],
+   [
+    96,
+    192,
+    224
+   ],
+   [
+    216,
+    152,
+    120
+   ],
+   [
+    160,
+    144,
+    104
+   ],
+   [
+    104,
+    88,
+    72
+   ],
+   [
+    112,
+    8,
+    112
+   ],
+   [
+    40,
+    32,
+    40
+   ],
+   [
+    16,
+    8,
+    16
+   ]
+  ],
+  "unused": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "bg": [],
+  "near": [],
+  "dup": [],
+  "frames": {
+   "VZ_KW0": {
+    "bbox": [
+     14,
+     2,
+     48,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 2
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 2,
+    "foot_y": 63,
+    "foot_cx": 30.5,
+    "h": 62,
+    "w": 35
+   },
+   "VZ_KW1": {
+    "bbox": [
+     15,
+     3,
+     47,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 30.0,
+    "h": 61,
+    "w": 33
+   },
+   "VZ_KSUR": {
+    "bbox": [
+     13,
+     3,
+     50,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 7
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 28.0,
+    "h": 61,
+    "w": 38
+   },
+   "VZ_KSCARE": {
+    "bbox": [
+     10,
+     9,
+     53,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 0,
+    "foot_y": 63,
+    "foot_cx": 30.0,
+    "h": 55,
+    "w": 44
+   },
+   "VZ_KGRAB": {
+    "bbox": [
+     1,
+     6,
+     62,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 6
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 4,
+    "foot_y": 63,
+    "foot_cx": 24.5,
+    "h": 58,
+    "w": 62
+   },
+   "VZ_KWRAP": {
+    "bbox": [
+     11,
+     6,
+     52,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 3
+    },
+    "ncomp": 1,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 31,
+    "foot_y": 63,
+    "foot_cx": 45.5,
+    "h": 58,
+    "w": 42
+   },
+   "VZ_KPULL": {
+    "bbox": [
+     2,
+     9,
+     60,
+     63
+    ],
+    "edge": {
+     "L": 0,
+     "R": 0,
+     "T": 0,
+     "B": 8
+    },
+    "ncomp": 3,
+    "loose": 0,
+    "smallcomp": [],
+    "outline_miss": 0,
+    "holes": 7,
+    "foot_y": 63,
+    "foot_cx": 13.0,
+    "h": 55,
+    "w": 59
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+codigo 2268252156 beaten 0xb outfits 0x17 fin_done 0
+na fase: True stage 2 phase 1
+outfit antes 0
+outfit depois 1 (1 = treinador) sel_outfit 1
+Map_LoROMMap

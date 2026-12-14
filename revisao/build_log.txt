@@ -1,0 +1,68 @@
+fase1: tiles fase 820 | fundo 397
+  vram: bg1 ate 0x5540, bg2 em 0x5730
+fase_2: tiles fase 926 | fundo 316
+  vram: bg1 ate 0x5BE0, bg2 em 0x5C40
+fase_2b: tiles fase 827 | fundo 316
+  vram: bg1 ate 0x55B0, bg2 em 0x5C40
+fase_2c: tiles fase 881 | fundo 316
+  vram: bg1 ate 0x5910, bg2 em 0x5C40
+fase_2q: tiles fase 57 | fundo 602
+  vram: bg1 ate 0x2590, bg2 em 0x4A60
+fase_3: tiles fase 936 | fundo 271
+  vram: bg1 ate 0x5C80, bg2 em 0x5F10
+fase_3b: tiles fase 906 | fundo 271
+  vram: bg1 ate 0x5AA0, bg2 em 0x5F10
+fase_3q: tiles fase 257 | fundo 271
+  vram: bg1 ate 0x3210, bg2 em 0x5F10
+fase_3l: tiles fase 113 | fundo 623
+  vram: bg1 ate 0x2910, bg2 em 0x4910
+fase_4: tiles fase 671 | fundo 385
+  vram: bg1 ate 0x4BF0, bg2 em 0x57F0
+fase_4b: tiles fase 695 | fundo 385
+  vram: bg1 ate 0x4D70, bg2 em 0x57F0
+fase_4q: tiles fase 224 | fundo 641
+  vram: bg1 ate 0x3000, bg2 em 0x47F0
+fase_4l: tiles fase 168 | fundo 449
+  vram: bg1 ate 0x2C80, bg2 em 0x53F0
+fase_5: tiles fase 837 | fundo 390
+  vram: bg1 ate 0x5650, bg2 em 0x57A0
+fase_5b: tiles fase 448 | fundo 390
+  vram: bg1 ate 0x3E00, bg2 em 0x57A0
+fase_5q: tiles fase 276 | fundo 482
+  vram: bg1 ate 0x3340, bg2 em 0x51E0
+fase_5l: tiles fase 154 | fundo 32
+  vram: bg1 ate 0x2BA0, bg2 em 0x6E00
+fase_6: tiles fase 522 | fundo 353
+  vram: bg1 ate 0x42A0, bg2 em 0x59F0
+fase_6b: tiles fase 258 | fundo 444
+  vram: bg1 ate 0x3220, bg2 em 0x5440
+fase_6q: tiles fase 120 | fundo 513
+  vram: bg1 ate 0x2980, bg2 em 0x4FF0
+fase_6l: tiles fase 103 | fundo 382
+  vram: bg1 ate 0x2870, bg2 em 0x5820
+fase_7: tiles fase 540 | fundo 401
+  vram: bg1 ate 0x43C0, bg2 em 0x56F0
+fase_7b: tiles fase 821 | fundo 252
+  vram: bg1 ate 0x5550, bg2 em 0x6040
+fase_7q: tiles fase 130 | fundo 420
+  vram: bg1 ate 0x2A20, bg2 em 0x55C0
+fase_7l: tiles fase 350 | fundo 298
+  vram: bg1 ate 0x37E0, bg2 em 0x5D60
+fase_8a: tiles fase 461 | fundo 540
+  vram: bg1 ate 0x3ED0, bg2 em 0x4E40
+fase_8b: tiles fase 437 | fundo 559
+  vram: bg1 ate 0x3D50, bg2 em 0x4D10
+fase_8c: tiles fase 417 | fundo 558
+  vram: bg1 ate 0x3C10, bg2 em 0x4D20
+fase_8d: tiles fase 319 | fundo 555
+  vram: bg1 ate 0x35F0, bg2 em 0x4D50
+fase_8e: tiles fase 394 | fundo 560
+  vram: bg1 ate 0x3AA0, bg2 em 0x4D00
+fase_8s: tiles fase 220 | fundo 674
+  vram: bg1 ate 0x2FC0, bg2 em 0x45E0
+fase_8v: tiles fase 220 | fundo 673
+  vram: bg1 ate 0x2FC0, bg2 em 0x45F0
+  mae: pixels cortados fora da cabeca: 20
+  pai: pixels cortados fora da cabeca: 35
+  sel X: preto 1 (10, 10, 20)
+ok: 407 arquivos, 3398862 bytes

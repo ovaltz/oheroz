@@ -1,0 +1,521 @@
+{
+ "dante": {
+  "sus": [
+   [
+    6,
+    [
+     160,
+     16,
+     160
+    ],
+    2
+   ],
+   [
+    7,
+    [
+     64,
+     184,
+     64
+    ],
+    0
+   ],
+   [
+    10,
+    [
+     88,
+     8,
+     88
+    ],
+    11
+   ]
+  ],
+  "per": {
+   "6": {
+    "SIT1": 1,
+    "SITUP": 1
+   },
+   "7": {},
+   "10": {
+    "PHONE": 1,
+    "SIT0": 2,
+    "SIT1": 2,
+    "SITUP": 2,
+    "SITFEAR": 4
+   }
+  }
+ },
+ "dante_tr": {
+  "sus": [
+   [
+    8,
+    [
+     120,
+     16,
+     120
+    ],
+    15
+   ],
+   [
+    9,
+    [
+     56,
+     120,
+     72
+    ],
+    722
+   ],
+   [
+    13,
+    [
+     64,
+     8,
+     64
+    ],
+    97
+   ]
+  ],
+  "per": {
+   "8": {
+    "HURT": 1,
+    "AURA0": 1,
+    "AURA1": 2,
+    "AURA2": 1,
+    "AURA3": 2,
+    "AURA4": 1,
+    "AURA5": 2,
+    "KNOCK": 1,
+    "KO": 1,
+    "DIZZY": 1,
+    "KICK0": 1,
+    "SWEEP1": 1
+   },
+   "9": {
+    "IDLE0": 17,
+    "IDLE1": 17,
+    "RUN0": 17,
+    "RUN1": 7,
+    "RUN2": 16,
+    "RUN3": 22,
+    "JUMP": 17,
+    "JAB": 30,
+    "HURT": 29,
+    "AURA0": 25,
+    "AURA1": 25,
+    "AURA2": 25,
+    "AURA3": 25,
+    "AURA4": 25,
+    "AURA5": 25,
+    "DANCE": 17,
+    "MED": 20,
+    "BIG": 16,
+    "DASH": 7,
+    "SLIDE": 16,
+    "FLIP": 17,
+    "KNOCK": 29,
+    "KO": 29,
+    "DIZZY": 29,
+    "PHONE": 17,
+    "ANGRYPH": 17,
+    "KICK0": 27,
+    "KICK1": 31,
+    "SWEEP0": 17,
+    "SWEEP1": 19,
+    "AIRK": 24,
+    "SIT0": 17,
+    "SIT1": 17,
+    "SITUP": 17,
+    "SITFEAR": 17
+   },
+   "13": {
+    "IDLE0": 5,
+    "IDLE1": 5,
+    "RUN0": 2,
+    "RUN1": 1,
+    "RUN2": 1,
+    "RUN3": 2,
+    "JUMP": 1,
+    "JAB": 5,
+    "HURT": 4,
+    "AURA0": 2,
+    "AURA1": 2,
+    "AURA2": 2,
+    "AURA3": 2,
+    "AURA4": 2,
+    "AURA5": 2,
+    "DANCE": 1,
+    "MED": 2,
+    "BIG": 2,
+    "DASH": 1,
+    "SLIDE": 1,
+    "FLIP": 1,
+    "KNOCK": 4,
+    "KO": 4,
+    "DIZZY": 4,
+    "PHONE": 5,
+    "ANGRYPH": 5,
+    "KICK0": 1,
+    "KICK1": 2,
+    "SWEEP0": 3,
+    "SWEEP1": 2,
+    "AIRK": 1,
+    "SIT0": 5,
+    "SIT1": 5,
+    "SITUP": 5,
+    "SITFEAR": 5
+   }
+  }
+ },
+ "dante_pi": {
+  "sus": [
+   [
+    5,
+    [
+     184,
+     24,
+     184
+    ],
+    59
+   ],
+   [
+    9,
+    [
+     112,
+     16,
+     96
+    ],
+    12
+   ]
+  ],
+  "per": {
+   "5": {
+    "IDLE0": 3,
+    "IDLE1": 3,
+    "RUN1": 3,
+    "JAB": 1,
+    "MED": 13,
+    "DASH": 3,
+    "PHONE": 3,
+    "ANGRYPH": 3,
+    "KICK1": 15,
+    "SIT0": 3,
+    "SIT1": 3,
+    "SITUP": 3,
+    "SITFEAR": 3
+   },
+   "9": {
+    "MED": 3,
+    "BIG": 1,
+    "KICK0": 1,
+    "KICK1": 3,
+    "SWEEP1": 1,
+    "AIRK": 3
+   }
+  }
+ },
+ "dante_mm": {
+  "sus": [
+   [
+    6,
+    [
+     176,
+     32,
+     184
+    ],
+    49
+   ],
+   [
+    7,
+    [
+     96,
+     176,
+     80
+    ],
+    295
+   ],
+   [
+    13,
+    [
+     72,
+     16,
+     72
+    ],
+    464
+   ]
+  ],
+  "per": {
+   "6": {
+    "IDLE0": 3,
+    "IDLE1": 3,
+    "RUN1": 3,
+    "RUN3": 3,
+    "BIG": 4,
+    "DASH": 3,
+    "PHONE": 3,
+    "ANGRYPH": 3,
+    "KICK0": 1,
+    "KICK1": 2,
+    "SWEEP0": 3,
+    "SWEEP1": 1,
+    "AIRK": 5,
+    "SIT0": 3,
+    "SIT1": 3,
+    "SITUP": 3,
+    "SITFEAR": 3
+   },
+   "7": {
+    "IDLE0": 17,
+    "IDLE1": 17,
+    "JAB": 19,
+    "AURA0": 15,
+    "AURA1": 15,
+    "AURA2": 15,
+    "AURA3": 15,
+    "AURA4": 15,
+    "AURA5": 15,
+    "DANCE": 15,
+    "MED": 18,
+    "BIG": 17,
+    "PHONE": 17,
+    "ANGRYPH": 17,
+    "SIT0": 17,
+    "SIT1": 17,
+    "SITUP": 17,
+    "SITFEAR": 17
+   },
+   "13": {
+    "IDLE0": 6,
+    "IDLE1": 6,
+    "RUN0": 11,
+    "RUN1": 13,
+    "RUN2": 14,
+    "RUN3": 13,
+    "JUMP": 18,
+    "JAB": 8,
+    "HURT": 16,
+    "AURA0": 11,
+    "AURA1": 11,
+    "AURA2": 11,
+    "AURA3": 11,
+    "AURA4": 11,
+    "AURA5": 11,
+    "DANCE": 11,
+    "MED": 13,
+    "BIG": 8,
+    "DASH": 13,
+    "SLIDE": 14,
+    "FLIP": 18,
+    "KNOCK": 16,
+    "KO": 16,
+    "DIZZY": 16,
+    "PHONE": 6,
+    "ANGRYPH": 6,
+    "KICK0": 24,
+    "KICK1": 26,
+    "SWEEP0": 30,
+    "SWEEP1": 26,
+    "AIRK": 26,
+    "SIT0": 6,
+    "SIT1": 6,
+    "SITUP": 6,
+    "SITFEAR": 6
+   }
+  }
+ },
+ "dante_db": {
+  "sus": [
+   [
+    4,
+    [
+     184,
+     40,
+     200
+    ],
+    23
+   ],
+   [
+    8,
+    [
+     152,
+     24,
+     152
+    ],
+    20
+   ]
+  ],
+  "per": {
+   "4": {
+    "RUN0": 1,
+    "RUN2": 1,
+    "RUN3": 2,
+    "JAB": 2,
+    "AURA0": 1,
+    "AURA1": 1,
+    "AURA2": 1,
+    "AURA3": 1,
+    "AURA4": 1,
+    "AURA5": 1,
+    "DANCE": 1,
+    "MED": 1,
+    "BIG": 3,
+    "SLIDE": 1,
+    "KICK0": 1,
+    "KICK1": 3,
+    "SWEEP1": 1
+   },
+   "8": {
+    "RUN0": 2,
+    "RUN1": 1,
+    "RUN3": 1,
+    "JUMP": 1,
+    "JAB": 1,
+    "BIG": 1,
+    "DASH": 1,
+    "FLIP": 1,
+    "KICK0": 1,
+    "KICK1": 4,
+    "SWEEP0": 3,
+    "SWEEP1": 2,
+    "AIRK": 1
+   }
+  }
+ },
+ "dante_ssj": {
+  "sus": [
+   [
+    7,
+    [
+     184,
+     24,
+     136
+    ],
+    170
+   ],
+   [
+    13,
+    [
+     72,
+     0,
+     72
+    ],
+    43
+   ]
+  ],
+  "per": {
+   "7": {
+    "IDLE0": 2,
+    "IDLE1": 2,
+    "RUN0": 4,
+    "RUN1": 7,
+    "RUN2": 3,
+    "RUN3": 6,
+    "JUMP": 4,
+    "JAB": 3,
+    "HURT": 4,
+    "AURA0": 8,
+    "AURA1": 8,
+    "AURA2": 8,
+    "AURA3": 8,
+    "AURA4": 8,
+    "AURA5": 8,
+    "DANCE": 8,
+    "MED": 2,
+    "BIG": 11,
+    "DASH": 3,
+    "SLIDE": 6,
+    "FLIP": 4,
+    "KNOCK": 4,
+    "KO": 4,
+    "DIZZY": 4,
+    "PHONE": 2,
+    "ANGRYPH": 2,
+    "KICK0": 3,
+    "KICK1": 6,
+    "SWEEP0": 7,
+    "SWEEP1": 6,
+    "AIRK": 7,
+    "SIT0": 2,
+    "SIT1": 2,
+    "SITUP": 2,
+    "SITFEAR": 2
+   },
+   "13": {
+    "RUN1": 1,
+    "RUN3": 1,
+    "HURT": 1,
+    "BIG": 1,
+    "SLIDE": 7,
+    "KNOCK": 1,
+    "KO": 1,
+    "DIZZY": 1,
+    "KICK0": 7,
+    "KICK1": 8,
+    "SWEEP0": 3,
+    "SWEEP1": 7,
+    "AIRK": 4
+   }
+  }
+ },
+ "dante_ch": {
+  "sus": [
+   [
+    5,
+    [
+     184,
+     24,
+     176
+    ],
+    2
+   ],
+   [
+    9,
+    [
+     96,
+     8,
+     80
+    ],
+    8
+   ],
+   [
+    14,
+    [
+     8,
+     48,
+     0
+    ],
+    16
+   ]
+  ],
+  "per": {
+   "5": {
+    "PHONE": 1,
+    "SWEEP1": 1
+   },
+   "9": {
+    "PHONE": 3,
+    "KICK0": 2,
+    "KICK1": 1,
+    "SWEEP1": 1,
+    "AIRK": 1
+   },
+   "14": {
+    "IDLE0": 2,
+    "IDLE1": 2,
+    "JUMP": 1,
+    "JAB": 2,
+    "FLIP": 1,
+    "SIT0": 2,
+    "SIT1": 2,
+    "SITUP": 2,
+    "SITFEAR": 2
+   }
+  }
+ },
+ "dante_mae": {
+  "sus": [],
+  "per": {}
+ },
+ "dante_pai": {
+  "sus": [],
+  "per": {}
+ }
+}

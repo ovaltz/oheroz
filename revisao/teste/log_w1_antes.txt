@@ -1,0 +1,13 @@
+apos abertura 924 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 640, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 1, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f925 {'phase': 1, 'cur_stage': 1, 'cur_area': 1, 'px': 640, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 14, 'et_state': 6, 'say_on': 1, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== fase 1 em 925
+== fase 2 em 2633
+== fase 3 em 2826
+  f3925 {'phase': 3, 'cur_stage': 1, 'cur_area': 1, 'px': 28160, 'py': 1258, 'p_hp': 10, 'p_lives': 3, 'et_hp': 7, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== fase 4 em 4938
+== fase 5 em 5142
+== fase 6 em 5538
+== fase 7 em 5924
+== fase 8 em 6036
+== fase 9 em 6596
+fim True 6596 {'phase': 9, 'cur_stage': 1, 'cur_area': 1, 'px': 26808, 'py': 2048, 'p_hp': 1, 'p_lives': 3, 'et_hp': 0, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}

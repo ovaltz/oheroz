@@ -1,0 +1,10 @@
+dante 4.0s
+pirata 2.5s
+megaman 2.9s
+dragonball 3.0s
+loiro 3.4s
+chapolin 3.2s
+treinador 2.1s
+mae 3.9s
+pai 3.9s
+retratos 0.6s

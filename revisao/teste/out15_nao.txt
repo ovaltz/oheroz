@@ -1,0 +1,3 @@
+fase acabou {'beaten': 63, 'ph_seen': 0, 'fin_unl': 0}
+nao fim: {'kid_mode': 0, 'fin_unl': 0, 'beaten': 63, 'ph_seen': 0} viu sequestro 0
+Map_LoROMMap

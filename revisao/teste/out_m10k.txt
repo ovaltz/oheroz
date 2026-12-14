@@ -1,0 +1,12 @@
+  f889 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== area 14 f 889 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== phase None -> 1 f 889 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 800, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f1489 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 10352, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 535, 'checkpoint': 0}
+  f2089 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 19568, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1111, 'checkpoint': 0}
+  f2689 {'phase': 1, 'cur_stage': 5, 'cur_area': 14, 'px': 27808, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+== area 15 f 2708 {'phase': 1, 'cur_stage': 5, 'cur_area': 15, 'px': 27840, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+  f3289 {'phase': 1, 'cur_stage': 5, 'cur_area': 15, 'px': 10592, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 478, 'checkpoint': 0}
+  f3889 {'phase': 1, 'cur_stage': 5, 'cur_area': 15, 'px': 20192, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1078, 'checkpoint': 0}
+stage_done=1 (fase encerrada) em 4364
+fim 4604 {'phase': 1, 'cur_stage': 5, 'cur_area': 15, 'px': 27520, 'py': 2048, 'p_hp': 22, 'p_lives': 3, 'et_hp': 44, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0} freezes []
+Map_LoROMMap

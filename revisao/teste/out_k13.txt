@@ -1,0 +1,27 @@
+  f865 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 800, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== area 22 f 865 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 800, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== phase None -> 1 f 865 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 800, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+  f1465 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 10080, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 518, 'checkpoint': 0}
+  f2065 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 18416, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1039, 'checkpoint': 0}
+  f2665 {'phase': 1, 'cur_stage': 7, 'cur_area': 22, 'px': 27600, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+== area 23 f 2698 {'phase': 1, 'cur_stage': 7, 'cur_area': 23, 'px': 27856, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0}
+  f3265 {'phase': 1, 'cur_stage': 7, 'cur_area': 23, 'px': 8792, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 437, 'checkpoint': 0}
+  f3865 {'phase': 1, 'cur_stage': 7, 'cur_area': 23, 'px': 17520, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 983, 'checkpoint': 0}
+  f4465 {'phase': 1, 'cur_stage': 7, 'cur_area': 23, 'px': 26280, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1530, 'checkpoint': 0}
+== area 24 f 4581 {'phase': 1, 'cur_stage': 7, 'cur_area': 24, 'px': 27848, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== phase 1 -> 0 f 4644 {'phase': 0, 'cur_stage': 7, 'cur_area': 24, 'px': 768, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== phase 0 -> 1 f 4645 {'phase': 1, 'cur_stage': 7, 'cur_area': 24, 'px': 26368, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== phase 1 -> 2 f 4663 {'phase': 2, 'cur_stage': 7, 'cur_area': 24, 'px': 26368, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 6, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== phase 2 -> 3 f 4751 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 26368, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 60, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f5065 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 25056, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 58, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f5665 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 24768, 'py': 2018, 'p_hp': 26, 'p_lives': 3, 'et_hp': 43, 'et_state': 12, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f6265 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 25728, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 35, 'et_state': 1, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f6865 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 26688, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 28, 'et_state': 12, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f7465 {'phase': 3, 'cur_stage': 7, 'cur_area': 24, 'px': 24624, 'py': 1847, 'p_hp': 26, 'p_lives': 3, 'et_hp': 8, 'et_state': 12, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+== phase 3 -> 14 f 8060 {'phase': 14, 'cur_stage': 7, 'cur_area': 24, 'px': 26464, 'py': 1950, 'p_hp': 26, 'p_lives': 3, 'et_hp': 0, 'et_state': 5, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f8065 {'phase': 14, 'cur_stage': 7, 'cur_area': 24, 'px': 26464, 'py': 1950, 'p_hp': 26, 'p_lives': 3, 'et_hp': 0, 'et_state': 5, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f8665 {'phase': 14, 'cur_stage': 7, 'cur_area': 24, 'px': 26112, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 0, 'et_state': 5, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+  f9265 {'phase': 14, 'cur_stage': 7, 'cur_area': 24, 'px': 26112, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 0, 'et_state': 5, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 2}
+stage_done=1 (fase encerrada) em 9526
+fim 9766 {'phase': 14, 'cur_stage': 7, 'cur_area': 24, 'px': 26112, 'py': 2048, 'p_hp': 26, 'p_lives': 3, 'et_hp': 0, 'et_state': 5, 'say_on': 0, 'in_room': 0, 'cam_x': 1536, 'checkpoint': 0} freezes []
+Map_LoROMMap

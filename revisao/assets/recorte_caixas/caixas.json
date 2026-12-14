@@ -1,0 +1,15638 @@
+[
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   40,
+   200,
+   290,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1021,
+    "fora": 34175,
+    "bbox": [
+     268,
+     475,
+     290,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      280,
+      200,
+      470,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   280,
+   200,
+   470,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 33653,
+    "fora": 1543,
+    "bbox": [
+     280,
+     231,
+     470,
+     532
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 12,
+     "dir": 21,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 49,
+     "dir": 72
+    },
+    "comp_inteiro": [
+     268,
+     231,
+     491,
+     532
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   470,
+   200,
+   700,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 39306,
+    "fora": 6119,
+    "bbox": [
+     472,
+     227,
+     700,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 54,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 151
+    },
+    "comp_inteiro": [
+     472,
+     227,
+     754,
+     531
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1055,
+    "fora": 34141,
+    "bbox": [
+     470,
+     335,
+     491,
+     406
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      280,
+      200,
+      470,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   720,
+   240,
+   950,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 31013,
+    "fora": 975,
+    "bbox": [
+     720,
+     263,
+     950,
+     531
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 3,
+     "dir": 20,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 3,
+     "dir": 78
+    },
+    "comp_inteiro": [
+     717,
+     263,
+     970,
+     531
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3259,
+    "fora": 42166,
+    "bbox": [
+     720,
+     295,
+     754,
+     429
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      470,
+      200,
+      700,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 485,
+    "fora": 33874,
+    "bbox": [
+     929,
+     495,
+     950,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      905,
+      280,
+      1210,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   905,
+   280,
+   1210,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 5970,
+    "fora": 25010,
+    "bbox": [
+     905,
+     280,
+     970,
+     400
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "passa": {
+     "esq": 188,
+     "dir": 0,
+     "topo": 17,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 119,
+     "topo": 42
+    },
+    "comp_inteiro": [
+     717,
+     263,
+     970,
+     531
+    ],
+    "de_outra_caixa": [
+     [
+      720,
+      240,
+      950,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2300,
+    "fora": 27793,
+    "bbox": [
+     1169,
+     280,
+     1210,
+     367
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      1140,
+      120,
+      1340,
+      420
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1008,
+    "fora": 25010,
+    "bbox": [
+     905,
+     403,
+     936,
+     442
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      720,
+      240,
+      950,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_combate_b.jpg",
+  "caixa": [
+   1140,
+   120,
+   1340,
+   420
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 305,
+    "fora": 1091,
+    "bbox": [
+     1236,
+     398,
+     1267,
+     420
+    ],
+    "borda": [
+     "base"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/dante_derrotado_a.jpg",
+  "caixa": [
+   250,
+   200,
+   490,
+   500
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    201
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 30886,
+    "fora": 457,
+    "bbox": [
+     250,
+     231,
+     479,
+     500
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 1,
+     "dir": 0,
+     "topo": 0,
+     "base": 17
+    },
+    "corte_px": {
+     "esq": 18,
+     "base": 35
+    },
+    "comp_inteiro": [
+     249,
+     231,
+     479,
+     517
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3973,
+    "fora": 14052,
+    "bbox": [
+     424,
+     426,
+     490,
+     500
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      410,
+      410,
+      690,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote3/dante_chutes.jpg",
+  "caixa": [
+   505,
+   280,
+   738,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    190
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 950,
+    "fora": 30819,
+    "bbox": [
+     716,
+     328,
+     738,
+     396
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      738,
+      280,
+      932,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote3/dante_chutes.jpg",
+  "caixa": [
+   738,
+   280,
+   932,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    190
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 30805,
+    "fora": 976,
+    "bbox": [
+     738,
+     297,
+     932,
+     537
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 22,
+     "dir": 1,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 76,
+     "dir": 16
+    },
+    "comp_inteiro": [
+     716,
+     297,
+     933,
+     537
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote3/dante_chutes.jpg",
+  "caixa": [
+   932,
+   180,
+   1160,
+   560
+  ],
+  "excl": [
+   [
+    1095,
+    180,
+    1160,
+    355
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1380
+   ],
+   [
+    "build_snes.py",
+    190
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 32380,
+    "fora": 77,
+    "bbox": [
+     932,
+     217,
+     1145,
+     503
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 4,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 18
+    },
+    "comp_inteiro": [
+     928,
+     217,
+     1145,
+     503
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/itens_a.jpg",
+  "caixa": [
+   784,
+   41,
+   963,
+   316
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1388
+   ],
+   [
+    "build_snes.py",
+    506
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 29884,
+    "fora": 155,
+    "bbox": [
+     785,
+     42,
+     941,
+     316
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 3
+    },
+    "corte_px": {
+     "base": 54
+    },
+    "comp_inteiro": [
+     785,
+     42,
+     941,
+     319
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/itens_guarana_vidaextra.jpg",
+  "caixa": [
+   770,
+   124,
+   1266,
+   716
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1388
+   ],
+   [
+    "build_snes.py",
+    506
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 605,
+    "fora": 252,
+    "bbox": [
+     1157,
+     124,
+     1194,
+     148
+    ],
+    "borda": [
+     "topo"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 3346,
+    "fora": 625,
+    "bbox": [
+     1203,
+     124,
+     1266,
+     216
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 2051,
+    "fora": 1265,
+    "bbox": [
+     770,
+     512,
+     816,
+     606
+    ],
+    "borda": [
+     "esq"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1214,
+    "fora": 263,
+    "bbox": [
+     1226,
+     546,
+     1266,
+     606
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/icones_roupas.jpg",
+  "caixa": [
+   1142,
+   295,
+   1320,
+   485
+  ],
+  "excl": [],
+  "fn": "cut_boxes",
+  "chamador": [
+   [
+    "build_snes.py",
+    1516
+   ],
+   [
+    "outfits.py",
+    52
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 33037,
+    "fora": 332,
+    "bbox": [
+     1142,
+     295,
+     1320,
+     485
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo",
+     "base"
+    ],
+    "passa": {
+     "esq": 2,
+     "dir": 0,
+     "topo": 2,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 162,
+     "dir": 149,
+     "topo": 15,
+     "base": 144
+    },
+    "comp_inteiro": [
+     1140,
+     293,
+     1320,
+     485
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/valtz_caido.jpg",
+  "caixa": [
+   14,
+   14,
+   330,
+   385
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1815
+   ],
+   [
+    "stage8.py",
+    519
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 52776,
+    "fora": 301,
+    "bbox": [
+     30,
+     45,
+     330,
+     375
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 13,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 30
+    },
+    "comp_inteiro": [
+     30,
+     45,
+     343,
+     375
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f2/fachadas_a.jpg",
+  "caixa": [
+   0,
+   262,
+   442,
+   672
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage2.py",
+    107
+   ],
+   [
+    "stage2.py",
+    88
+   ],
+   [
+    "stage2.py",
+    67
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 169428,
+    "fora": 103888,
+    "bbox": [
+     0,
+     263,
+     442,
+     672
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 310,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "dir": 37,
+     "base": 442
+    },
+    "comp_inteiro": [
+     0,
+     263,
+     752,
+     673
+    ],
+    "de_outra_caixa": [
+     [
+      452,
+      316,
+      752,
+      672
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f2/fachadas_a.jpg",
+  "caixa": [
+   758,
+   316,
+   1054,
+   674
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage2.py",
+    107
+   ],
+   [
+    "stage2.py",
+    88
+   ],
+   [
+    "stage2.py",
+    67
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 96870,
+    "fora": 74,
+    "bbox": [
+     758,
+     317,
+     1053,
+     674
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 4,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 27,
+     "base": 279
+    },
+    "comp_inteiro": [
+     754,
+     317,
+     1053,
+     674
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f2/fachadas_a.jpg",
+  "caixa": [
+   452,
+   316,
+   752,
+   672
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage2.py",
+    107
+   ],
+   [
+    "stage2.py",
+    88
+   ],
+   [
+    "stage2.py",
+    67
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 102978,
+    "fora": 170338,
+    "bbox": [
+     452,
+     316,
+     752,
+     672
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo",
+     "base"
+    ],
+    "passa": {
+     "esq": 452,
+     "dir": 0,
+     "topo": 53,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 37,
+     "dir": 18,
+     "topo": 297,
+     "base": 292
+    },
+    "comp_inteiro": [
+     0,
+     263,
+     752,
+     673
+    ],
+    "de_outra_caixa": [
+     [
+      0,
+      262,
+      442,
+      672
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f2/boss67_extra_b.jpg",
+  "caixa": [
+   15,
+   190,
+   232,
+   550
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1491
+   ],
+   [
+    "stage2.py",
+    168
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 42603,
+    "fora": 859,
+    "bbox": [
+     20,
+     195,
+     232,
+     545
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 20,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 71
+    },
+    "comp_inteiro": [
+     20,
+     195,
+     252,
+     545
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f2/boss67_extra_b.jpg",
+  "caixa": [
+   240,
+   190,
+   478,
+   550
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1491
+   ],
+   [
+    "stage2.py",
+    168
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 383,
+    "fora": 43077,
+    "bbox": [
+     240,
+     255,
+     252,
+     299
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      15,
+      190,
+      232,
+      550
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/roupa_onepiece.jpg",
+  "caixa": [
+   595,
+   10,
+   780,
+   300
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 262,
+    "fora": 24653,
+    "bbox": [
+     770,
+     223,
+     780,
+     259
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      780,
+      10,
+      958,
+      300
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/roupa_onepiece.jpg",
+  "caixa": [
+   780,
+   10,
+   958,
+   300
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 24653,
+    "fora": 262,
+    "bbox": [
+     780,
+     19,
+     944,
+     290
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 37
+    },
+    "comp_inteiro": [
+     770,
+     19,
+     944,
+     290
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/roupa_onepiece.jpg",
+  "caixa": [
+   300,
+   430,
+   645,
+   768
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 164,
+    "fora": 36839,
+    "bbox": [
+     636,
+     533,
+     645,
+     559
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/pirata_extra_b.jpg",
+  "caixa": [
+   262,
+   255,
+   495,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 395,
+    "fora": 36878,
+    "bbox": [
+     483,
+     487,
+     495,
+     533
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      488,
+      215,
+      706,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/pirata_extra_b.jpg",
+  "caixa": [
+   488,
+   215,
+   706,
+   545
+  ],
+  "excl": [
+   [
+    680,
+    110,
+    720,
+    400
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 668,
+    "fora": 133248,
+    "bbox": [
+     645,
+     215,
+     680,
+     236
+    ],
+    "borda": [
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      642,
+      105,
+      905,
+      408
+     ],
+     [
+      858,
+      210,
+      1138,
+      545
+     ],
+     [
+      1118,
+      130,
+      1350,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 36965,
+    "fora": 341,
+    "bbox": [
+     488,
+     220,
+     706,
+     534
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 5,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 34,
+     "dir": 44
+    },
+    "comp_inteiro": [
+     483,
+     220,
+     714,
+     534
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/pirata_extra_b.jpg",
+  "caixa": [
+   642,
+   105,
+   905,
+   408
+  ],
+  "excl": [
+   [
+    636,
+    212,
+    692,
+    345
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 35990,
+    "fora": 97926,
+    "bbox": [
+     649,
+     119,
+     905,
+     404
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 417,
+     "topo": 0,
+     "base": 129
+    },
+    "corte_px": {
+     "dir": 84
+    },
+    "comp_inteiro": [
+     645,
+     119,
+     1322,
+     537
+    ],
+    "de_outra_caixa": [
+     [
+      858,
+      210,
+      1138,
+      545
+     ],
+     [
+      1118,
+      130,
+      1350,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 188,
+    "fora": 37033,
+    "bbox": [
+     673,
+     392,
+     701,
+     408
+    ],
+    "borda": [
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      488,
+      215,
+      706,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/pirata_extra_b.jpg",
+  "caixa": [
+   858,
+   210,
+   1138,
+   545
+  ],
+  "excl": [
+   [
+    1112,
+    120,
+    1140,
+    548
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 49649,
+    "fora": 84267,
+    "bbox": [
+     858,
+     217,
+     1112,
+     536
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 213,
+     "dir": 184,
+     "topo": 91,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 50
+    },
+    "comp_inteiro": [
+     645,
+     119,
+     1322,
+     537
+    ],
+    "de_outra_caixa": [
+     [
+      642,
+      105,
+      905,
+      408
+     ],
+     [
+      1118,
+      130,
+      1350,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/lote2/org/pirata_extra_b.jpg",
+  "caixa": [
+   1118,
+   130,
+   1350,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1535
+   ],
+   [
+    "outfits.py",
+    123
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 50044,
+    "fora": 83770,
+    "bbox": [
+     1118,
+     169,
+     1322,
+     537
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 473,
+     "dir": 0,
+     "topo": 11,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 39
+    },
+    "comp_inteiro": [
+     645,
+     119,
+     1322,
+     537
+    ],
+    "de_outra_caixa": [
+     [
+      642,
+      105,
+      905,
+      408
+     ],
+     [
+      858,
+      210,
+      1138,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/roupa_megaman.jpg",
+  "caixa": [
+   470,
+   463,
+   722,
+   768
+  ],
+  "excl": [
+   [
+    700,
+    430,
+    740,
+    560
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1544
+   ],
+   [
+    "outfits.py",
+    252
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 295,
+    "fora": 33072,
+    "bbox": [
+     470,
+     593,
+     487,
+     614
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      266,
+      463,
+      470,
+      768
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1071,
+    "fora": 75343,
+    "bbox": [
+     701,
+     667,
+     722,
+     724
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      698,
+      428,
+      908,
+      728
+     ],
+     [
+      884,
+      493,
+      1168,
+      768
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/roupa_megaman.jpg",
+  "caixa": [
+   698,
+   428,
+   908,
+   728
+  ],
+  "excl": [
+   [
+    885,
+    495,
+    910,
+    560
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1544
+   ],
+   [
+    "outfits.py",
+    252
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 33958,
+    "fora": 42295,
+    "bbox": [
+     701,
+     432,
+     908,
+     726
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 252,
+     "topo": 0,
+     "base": 40
+    },
+    "corte_px": {
+     "dir": 41
+    },
+    "comp_inteiro": [
+     701,
+     432,
+     1160,
+     768
+    ],
+    "de_outra_caixa": [
+     [
+      884,
+      493,
+      1168,
+      768
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 336,
+    "fora": 34056,
+    "bbox": [
+     698,
+     591,
+     725,
+     621
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      470,
+      463,
+      722,
+      768
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 161,
+    "fora": 42295,
+    "bbox": [
+     886,
+     716,
+     908,
+     728
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      884,
+      493,
+      1168,
+      768
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/roupa_megaman.jpg",
+  "caixa": [
+   884,
+   493,
+   1168,
+   768
+  ],
+  "excl": [
+   [
+    884,
+    430,
+    908,
+    545
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1544
+   ],
+   [
+    "outfits.py",
+    252
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 42820,
+    "fora": 33594,
+    "bbox": [
+     884,
+     497,
+     1160,
+     768
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 183,
+     "dir": 0,
+     "topo": 61,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 42
+    },
+    "comp_inteiro": [
+     701,
+     432,
+     1160,
+     768
+    ],
+    "de_outra_caixa": [
+     [
+      698,
+      428,
+      908,
+      728
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 780,
+    "fora": 33822,
+    "bbox": [
+     1147,
+     526,
+     1168,
+     601
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1143,
+      462,
+      1350,
+      768
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/roupa_megaman.jpg",
+  "caixa": [
+   1143,
+   462,
+   1350,
+   768
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1544
+   ],
+   [
+    "outfits.py",
+    252
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1332,
+    "fora": 75082,
+    "bbox": [
+     1143,
+     581,
+     1160,
+     689
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      698,
+      428,
+      908,
+      728
+     ],
+     [
+      884,
+      493,
+      1168,
+      768
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/roupa_dragonball.jpg",
+  "caixa": [
+   241,
+   446,
+   412,
+   753
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1553
+   ],
+   [
+    "outfits.py",
+    320
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 30391,
+    "fora": 8319,
+    "bbox": [
+     246,
+     452,
+     412,
+     746
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 103,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 123
+    },
+    "comp_inteiro": [
+     246,
+     452,
+     515,
+     746
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/roupa_dragonball.jpg",
+  "caixa": [
+   477,
+   446,
+   650,
+   753
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1553
+   ],
+   [
+    "outfits.py",
+    320
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 30314,
+    "fora": 74012,
+    "bbox": [
+     483,
+     452,
+     650,
+     747
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 441,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 107
+    },
+    "comp_inteiro": [
+     483,
+     452,
+     1091,
+     747
+    ],
+    "de_outra_caixa": [
+     [
+      850,
+      446,
+      1095,
+      753
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1358,
+    "fora": 37279,
+    "bbox": [
+     477,
+     566,
+     515,
+     638
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      241,
+      446,
+      412,
+      753
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/roupa_dragonball.jpg",
+  "caixa": [
+   850,
+   446,
+   1095,
+   753
+  ],
+  "excl": [
+   [
+    800,
+    430,
+    900,
+    600
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1553
+   ],
+   [
+    "outfits.py",
+    320
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 46447,
+    "fora": 57879,
+    "bbox": [
+     850,
+     453,
+     1091,
+     730
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 367,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 120
+    },
+    "comp_inteiro": [
+     483,
+     452,
+     1091,
+     747
+    ],
+    "de_outra_caixa": [
+     [
+      477,
+      446,
+      650,
+      753
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f9/ssj_base.jpg",
+  "caixa": [
+   245,
+   445,
+   420,
+   750
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1562
+   ],
+   [
+    "outfits.py",
+    366
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 32491,
+    "fora": 7801,
+    "bbox": [
+     245,
+     445,
+     420,
+     747
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 97,
+     "topo": 1,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 1,
+     "dir": 127,
+     "topo": 7
+    },
+    "comp_inteiro": [
+     245,
+     444,
+     517,
+     747
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f9/ssj_base.jpg",
+  "caixa": [
+   880,
+   470,
+   1085,
+   748
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1562
+   ],
+   [
+    "outfits.py",
+    366
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 43851,
+    "fora": 66168,
+    "bbox": [
+     880,
+     470,
+     1085,
+     731
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 397,
+     "dir": 6,
+     "topo": 27,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 239,
+     "dir": 69,
+     "topo": 129
+    },
+    "comp_inteiro": [
+     483,
+     443,
+     1091,
+     747
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f9/ssj_base.jpg",
+  "caixa": [
+   1130,
+   430,
+   1350,
+   752
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1562
+   ],
+   [
+    "outfits.py",
+    366
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 61101,
+    "fora": 7948,
+    "bbox": [
+     1130,
+     430,
+     1350,
+     748
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 43,
+     "dir": 6,
+     "topo": 56,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 206,
+     "dir": 10,
+     "topo": 155
+    },
+    "comp_inteiro": [
+     1087,
+     374,
+     1356,
+     748
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f9/ssj_base.jpg",
+  "caixa": [
+   53,
+   42,
+   194,
+   180
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1562
+   ],
+   [
+    "outfits.py",
+    379
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 14123,
+    "fora": 12316,
+    "bbox": [
+     53,
+     42,
+     193,
+     180
+    ],
+    "borda": [
+     "esq",
+     "topo",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 148
+    },
+    "corte_px": {
+     "esq": 6,
+     "topo": 3,
+     "base": 77
+    },
+    "comp_inteiro": [
+     53,
+     42,
+     193,
+     328
+    ],
+    "de_outra_caixa": [
+     [
+      53,
+      42,
+      194,
+      328
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/roupa_chapolin.jpg",
+  "caixa": [
+   537,
+   406,
+   807,
+   759
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1569
+   ],
+   [
+    "outfits.py",
+    403
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 185,
+    "fora": 69,
+    "bbox": [
+     778,
+     639,
+     807,
+     649
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   43,
+   543,
+   468,
+   740
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 82925,
+    "fora": 1995,
+    "bbox": [
+     43,
+     544,
+     468,
+     740
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 26,
+     "dir": 19,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 194,
+     "dir": 56,
+     "base": 425
+    },
+    "comp_inteiro": [
+     17,
+     544,
+     487,
+     741
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   12,
+   69,
+   466,
+   438
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 109494,
+    "fora": 1692,
+    "bbox": [
+     13,
+     72,
+     465,
+     438
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 4
+    },
+    "corte_px": {
+     "base": 388
+    },
+    "comp_inteiro": [
+     13,
+     72,
+     465,
+     442
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   482,
+   173,
+   812,
+   440
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 75828,
+    "fora": 711,
+    "bbox": [
+     482,
+     174,
+     812,
+     440
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 8,
+     "dir": 2,
+     "topo": 0,
+     "base": 2
+    },
+    "corte_px": {
+     "esq": 11,
+     "dir": 6,
+     "base": 330
+    },
+    "comp_inteiro": [
+     474,
+     174,
+     814,
+     442
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   963,
+   543,
+   1363,
+   740
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 74500,
+    "fora": 648,
+    "bbox": [
+     963,
+     546,
+     1362,
+     740
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 0,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 53,
+     "base": 398
+    },
+    "comp_inteiro": [
+     953,
+     546,
+     1362,
+     741
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   830,
+   168,
+   1100,
+   440
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 62590,
+    "fora": 585,
+    "bbox": [
+     830,
+     171,
+     1100,
+     440
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 2,
+     "dir": 6,
+     "topo": 0,
+     "base": 2
+    },
+    "corte_px": {
+     "esq": 18,
+     "dir": 3,
+     "base": 267
+    },
+    "comp_inteiro": [
+     828,
+     171,
+     1106,
+     442
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/predios_b.jpg",
+  "caixa": [
+   1119,
+   66,
+   1370,
+   440
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 59637,
+    "fora": 667,
+    "bbox": [
+     1119,
+     66,
+     1362,
+     440
+    ],
+    "borda": [
+     "esq",
+     "topo",
+     "base"
+    ],
+    "passa": {
+     "esq": 5,
+     "dir": 0,
+     "topo": 21,
+     "base": 2
+    },
+    "corte_px": {
+     "esq": 3,
+     "topo": 8,
+     "base": 243
+    },
+    "comp_inteiro": [
+     1114,
+     45,
+     1362,
+     442
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/silh_a.jpg",
+  "caixa": [
+   28,
+   34,
+   515,
+   700
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 930,
+    "fora": 54047,
+    "bbox": [
+     494,
+     305,
+     515,
+     362
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_c.jpg",
+  "caixa": [
+   140,
+   26,
+   280,
+   384
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 23122,
+    "fora": 463,
+    "bbox": [
+     144,
+     28,
+     275,
+     384
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 6
+    },
+    "corte_px": {
+     "base": 113
+    },
+    "comp_inteiro": [
+     144,
+     28,
+     275,
+     390
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_c.jpg",
+  "caixa": [
+   1066,
+   432,
+   1318,
+   698
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 41567,
+    "fora": 1401,
+    "bbox": [
+     1071,
+     435,
+     1317,
+     698
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 10
+    },
+    "corte_px": {
+     "base": 187
+    },
+    "comp_inteiro": [
+     1071,
+     435,
+     1317,
+     708
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_c.jpg",
+  "caixa": [
+   50,
+   440,
+   365,
+   694
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 38250,
+    "fora": 3723,
+    "bbox": [
+     56,
+     440,
+     364,
+     694
+    ],
+    "borda": [
+     "topo",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 17
+    },
+    "corte_px": {
+     "topo": 4,
+     "base": 288
+    },
+    "comp_inteiro": [
+     56,
+     440,
+     364,
+     711
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_c.jpg",
+  "caixa": [
+   418,
+   462,
+   676,
+   698
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 38022,
+    "fora": 1548,
+    "bbox": [
+     424,
+     470,
+     674,
+     698
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 10
+    },
+    "corte_px": {
+     "base": 208
+    },
+    "comp_inteiro": [
+     424,
+     470,
+     674,
+     708
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_c.jpg",
+  "caixa": [
+   440,
+   100,
+   630,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 30781,
+    "fora": 528,
+    "bbox": [
+     446,
+     106,
+     630,
+     330
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 2,
+     "topo": 0,
+     "base": 5
+    },
+    "corte_px": {
+     "dir": 48,
+     "base": 126
+    },
+    "comp_inteiro": [
+     446,
+     106,
+     632,
+     335
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   352,
+   470,
+   532,
+   670
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 34382,
+    "fora": 332595,
+    "bbox": [
+     352,
+     472,
+     532,
+     669
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 318,
+     "dir": 816,
+     "topo": 396,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 154,
+     "dir": 5
+    },
+    "comp_inteiro": [
+     34,
+     74,
+     1348,
+     669
+    ],
+    "de_outra_caixa": [
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      668,
+      168,
+      1030,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   546,
+   536,
+   728,
+   670
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 23198,
+    "fora": 343779,
+    "bbox": [
+     546,
+     538,
+     728,
+     669
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 512,
+     "dir": 620,
+     "topo": 462,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 54,
+     "dir": 58
+    },
+    "comp_inteiro": [
+     34,
+     74,
+     1348,
+     669
+    ],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      668,
+      168,
+      1030,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   979,
+   474,
+   1146,
+   670
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 27342,
+    "fora": 339635,
+    "bbox": [
+     979,
+     477,
+     1146,
+     669
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 945,
+     "dir": 202,
+     "topo": 400,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 44,
+     "dir": 5
+    },
+    "comp_inteiro": [
+     34,
+     74,
+     1348,
+     669
+    ],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      668,
+      168,
+      1030,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   38,
+   70,
+   330,
+   670
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 119019,
+    "fora": 247958,
+    "bbox": [
+     38,
+     74,
+     330,
+     669
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 4,
+     "dir": 1018,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 12,
+     "dir": 450
+    },
+    "comp_inteiro": [
+     34,
+     74,
+     1348,
+     669
+    ],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      668,
+      168,
+      1030,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   668,
+   168,
+   1030,
+   670
+  ],
+  "excl": [
+   [
+    660,
+    528,
+    724,
+    672
+   ],
+   [
+    984,
+    466,
+    1032,
+    672
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 494,
+    "fora": 280454,
+    "bbox": [
+     974,
+     498,
+     984,
+     599
+    ],
+    "borda": [],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 334,
+    "fora": 280454,
+    "bbox": [
+     724,
+     544,
+     729,
+     632
+    ],
+    "borda": [],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      1147,
+      176,
+      1348,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/props_a.jpg",
+  "caixa": [
+   1147,
+   176,
+   1348,
+   670
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage3.py",
+    134
+   ],
+   [
+    "stage3.py",
+    117
+   ],
+   [
+    "stage3.py",
+    54
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 76485,
+    "fora": 290492,
+    "bbox": [
+     1147,
+     182,
+     1348,
+     669
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 1113,
+     "dir": 0,
+     "topo": 102,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 93,
+     "dir": 2
+    },
+    "comp_inteiro": [
+     34,
+     74,
+     1348,
+     669
+    ],
+    "de_outra_caixa": [
+     [
+      352,
+      470,
+      532,
+      670
+     ],
+     [
+      546,
+      536,
+      728,
+      670
+     ],
+     [
+      979,
+      474,
+      1146,
+      670
+     ],
+     [
+      38,
+      70,
+      330,
+      670
+     ],
+     [
+      668,
+      168,
+      1030,
+      670
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_normal.jpg",
+  "caixa": [
+   40,
+   160,
+   480,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    279
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 184606,
+    "fora": 42,
+    "bbox": [
+     58,
+     178,
+     480,
+     1085
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 2,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 24
+    },
+    "comp_inteiro": [
+     58,
+     178,
+     482,
+     1085
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_normal.jpg",
+  "caixa": [
+   470,
+   160,
+   945,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    279
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 456,
+    "fora": 184192,
+    "bbox": [
+     470,
+     410,
+     482,
+     468
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      40,
+      160,
+      480,
+      1095
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_normal.jpg",
+  "caixa": [
+   1340,
+   230,
+   2110,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    279
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 37913,
+    "fora": 229768,
+    "bbox": [
+     1851,
+     673,
+     2110,
+     1079
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 602,
+     "topo": 0,
+     "base": 36
+    },
+    "corte_px": {
+     "dir": 210
+    },
+    "comp_inteiro": [
+     1851,
+     240,
+     2712,
+     1131
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 7359,
+    "fora": 229768,
+    "bbox": [
+     2035,
+     939,
+     2110,
+     1079
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_normal.jpg",
+  "caixa": [
+   1825,
+   1165,
+   2650,
+   1490
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    279
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 127952,
+    "fora": 76,
+    "bbox": [
+     1834,
+     1174,
+     2632,
+     1490
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 2
+    },
+    "corte_px": {
+     "base": 52
+    },
+    "comp_inteiro": [
+     1834,
+     1174,
+     2632,
+     1492
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_raiva.jpg",
+  "caixa": [
+   40,
+   160,
+   480,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    280
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 182492,
+    "fora": 61,
+    "bbox": [
+     56,
+     176,
+     480,
+     1085
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 3,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 30
+    },
+    "comp_inteiro": [
+     56,
+     176,
+     483,
+     1085
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_raiva.jpg",
+  "caixa": [
+   470,
+   160,
+   945,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    280
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 466,
+    "fora": 182087,
+    "bbox": [
+     470,
+     416,
+     483,
+     467
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      40,
+      160,
+      480,
+      1095
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_raiva.jpg",
+  "caixa": [
+   1340,
+   230,
+   2110,
+   1095
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    280
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 38704,
+    "fora": 231582,
+    "bbox": [
+     1851,
+     667,
+     2110,
+     1079
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 602,
+     "topo": 0,
+     "base": 35
+    },
+    "corte_px": {
+     "dir": 216
+    },
+    "comp_inteiro": [
+     1851,
+     240,
+     2712,
+     1130
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 7463,
+    "fora": 231582,
+    "bbox": [
+     2034,
+     939,
+     2110,
+     1079
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_raiva.jpg",
+  "caixa": [
+   1825,
+   1165,
+   2650,
+   1490
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    280
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 128527,
+    "fora": 102,
+    "bbox": [
+     1834,
+     1174,
+     2633,
+     1490
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 2
+    },
+    "corte_px": {
+     "base": 52
+    },
+    "comp_inteiro": [
+     1834,
+     1174,
+     2633,
+     1492
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_extra_b.jpg",
+  "caixa": [
+   598,
+   130,
+   1012,
+   548
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    281
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 357,
+    "fora": 69,
+    "bbox": [
+     982,
+     226,
+     1012,
+     253
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 219,
+    "fora": 0,
+    "bbox": [
+     981,
+     314,
+     1012,
+     328
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1343,
+    "fora": 53238,
+    "bbox": [
+     982,
+     406,
+     1012,
+     468
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      975,
+      125,
+      1312,
+      548
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_extra_b.jpg",
+  "caixa": [
+   975,
+   125,
+   1312,
+   548
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    281
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 268,
+    "fora": 45473,
+    "bbox": [
+     975,
+     200,
+     992,
+     224
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      598,
+      130,
+      1012,
+      548
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_ataques_b.jpg",
+  "caixa": [
+   232,
+   66,
+   602,
+   505
+  ],
+  "excl": [
+   [
+    452,
+    318,
+    612,
+    512
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    283
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 229,
+    "fora": 46140,
+    "bbox": [
+     232,
+     206,
+     242,
+     237
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      25,
+      80,
+      242,
+      548
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f3/bluey_ataques_b.jpg",
+  "caixa": [
+   448,
+   228,
+   772,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1582
+   ],
+   [
+    "stage3.py",
+    283
+   ],
+   [
+    "stage3.py",
+    268
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 6973,
+    "fora": 43758,
+    "bbox": [
+     448,
+     228,
+     594,
+     313
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "passa": {
+     "esq": 211,
+     "dir": 0,
+     "topo": 156,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 56,
+     "topo": 122
+    },
+    "comp_inteiro": [
+     237,
+     72,
+     594,
+     500
+    ],
+    "de_outra_caixa": [
+     [
+      232,
+      66,
+      602,
+      505
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/fachadas_b.jpg",
+  "caixa": [
+   14,
+   168,
+   352,
+   646
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage4.py",
+    125
+   ],
+   [
+    "stage4.py",
+    105
+   ],
+   [
+    "stage4.py",
+    63
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 154239,
+    "fora": 306253,
+    "bbox": [
+     17,
+     172,
+     352,
+     642
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 707,
+     "topo": 34,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 37
+    },
+    "comp_inteiro": [
+     17,
+     134,
+     1059,
+     642
+    ],
+    "de_outra_caixa": [
+     [
+      352,
+      128,
+      686,
+      646
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/fachadas_b.jpg",
+  "caixa": [
+   352,
+   128,
+   686,
+   646
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage4.py",
+    125
+   ],
+   [
+    "stage4.py",
+    105
+   ],
+   [
+    "stage4.py",
+    63
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 152459,
+    "fora": 308033,
+    "bbox": [
+     352,
+     134,
+     686,
+     642
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 335,
+     "dir": 373,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 43,
+     "dir": 412
+    },
+    "comp_inteiro": [
+     17,
+     134,
+     1059,
+     642
+    ],
+    "de_outra_caixa": [
+     [
+      14,
+      168,
+      352,
+      646
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/props_c.jpg",
+  "caixa": [
+   448,
+   336,
+   1143,
+   501
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage4.py",
+    125
+   ],
+   [
+    "stage4.py",
+    105
+   ],
+   [
+    "stage4.py",
+    63
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 279,
+    "fora": 19838,
+    "bbox": [
+     547,
+     492,
+     589,
+     501
+    ],
+    "borda": [
+     "base"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/fachadas_c.jpg",
+  "caixa": [
+   1026,
+   166,
+   1364,
+   615
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage4.py",
+    125
+   ],
+   [
+    "stage4.py",
+    105
+   ],
+   [
+    "stage4.py",
+    63
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 880,
+    "fora": 147289,
+    "bbox": [
+     1026,
+     171,
+     1029,
+     610
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/shin.jpg",
+  "caixa": [
+   631,
+   406,
+   961,
+   742
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1606
+   ],
+   [
+    "stage4.py",
+    239
+   ],
+   [
+    "stage4.py",
+    229
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 324,
+    "fora": 21001,
+    "bbox": [
+     948,
+     694,
+     961,
+     724
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      944,
+      628,
+      1358,
+      748
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/shin.jpg",
+  "caixa": [
+   944,
+   628,
+   1358,
+   748
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1606
+   ],
+   [
+    "stage4.py",
+    239
+   ],
+   [
+    "stage4.py",
+    229
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 283,
+    "fora": 117,
+    "bbox": [
+     1278,
+     628,
+     1303,
+     642
+    ],
+    "borda": [
+     "topo"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 253,
+    "fora": 33575,
+    "bbox": [
+     944,
+     630,
+     957,
+     658
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      631,
+      406,
+      961,
+      742
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/shopping_inimigos_b.jpg",
+  "caixa": [
+   953,
+   38,
+   1109,
+   349
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1608
+   ],
+   [
+    "stage4.py",
+    255
+   ],
+   [
+    "stage4.py",
+    229
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 272,
+    "fora": 1,
+    "bbox": [
+     953,
+     60,
+     982,
+     92
+    ],
+    "borda": [
+     "esq"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 268,
+    "fora": 0,
+    "bbox": [
+     1078,
+     86,
+     1109,
+     115
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 177,
+    "fora": 75,
+    "bbox": [
+     1095,
+     123,
+     1109,
+     144
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 197,
+    "fora": 0,
+    "bbox": [
+     1086,
+     152,
+     1109,
+     175
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 242,
+    "fora": 19507,
+    "bbox": [
+     1094,
+     322,
+     1109,
+     342
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f4/shopping_inimigos_b.jpg",
+  "caixa": [
+   592,
+   462,
+   860,
+   686
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1608
+   ],
+   [
+    "stage4.py",
+    255
+   ],
+   [
+    "stage4.py",
+    229
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 36319,
+    "fora": 125,
+    "bbox": [
+     592,
+     467,
+     856,
+     682
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 25,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 16
+    },
+    "comp_inteiro": [
+     567,
+     467,
+     856,
+     682
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/silh_a.jpg",
+  "caixa": [
+   677,
+   142,
+   854,
+   754
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage5.py",
+    129
+   ],
+   [
+    "stage5.py",
+    112
+   ],
+   [
+    "stage5.py",
+    58
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 591,
+    "fora": 129171,
+    "bbox": [
+     825,
+     713,
+     854,
+     749
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      821,
+      336,
+      1364,
+      754
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/silh_a.jpg",
+  "caixa": [
+   821,
+   336,
+   1364,
+   754
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage5.py",
+    129
+   ],
+   [
+    "stage5.py",
+    112
+   ],
+   [
+    "stage5.py",
+    58
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 442,
+    "fora": 59078,
+    "bbox": [
+     977,
+     336,
+     1007,
+     364
+    ],
+    "borda": [
+     "topo"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2402,
+    "fora": 59078,
+    "bbox": [
+     1077,
+     336,
+     1122,
+     436
+    ],
+    "borda": [
+     "topo"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2578,
+    "fora": 33645,
+    "bbox": [
+     821,
+     400,
+     850,
+     531
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      677,
+      142,
+      854,
+      754
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_a.jpg",
+  "caixa": [
+   19,
+   380,
+   545,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 171492,
+    "fora": 2225,
+    "bbox": [
+     22,
+     395,
+     545,
+     1050
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 23,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 141
+    },
+    "comp_inteiro": [
+     22,
+     395,
+     568,
+     1050
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2293,
+    "fora": 161838,
+    "bbox": [
+     520,
+     775,
+     545,
+     905
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      545,
+      490,
+      1100,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_a.jpg",
+  "caixa": [
+   545,
+   490,
+   1100,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 157696,
+    "fora": 6435,
+    "bbox": [
+     545,
+     509,
+     1100,
+     1051
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 25,
+     "dir": 36,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 132,
+     "dir": 162
+    },
+    "comp_inteiro": [
+     520,
+     509,
+     1136,
+     1051
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2225,
+    "fora": 171492,
+    "bbox": [
+     545,
+     512,
+     568,
+     648
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      19,
+      380,
+      545,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2497,
+    "fora": 157475,
+    "bbox": [
+     1071,
+     868,
+     1100,
+     987
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1100,
+      490,
+      1640,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_a.jpg",
+  "caixa": [
+   1100,
+   490,
+   1640,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 151443,
+    "fora": 8529,
+    "bbox": [
+     1100,
+     515,
+     1640,
+     1051
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 29,
+     "dir": 47,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 126,
+     "dir": 175
+    },
+    "comp_inteiro": [
+     1071,
+     515,
+     1687,
+     1051
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 4142,
+    "fora": 159989,
+    "bbox": [
+     1100,
+     636,
+     1136,
+     797
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      545,
+      490,
+      1100,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3759,
+    "fora": 217523,
+    "bbox": [
+     1604,
+     923,
+     1640,
+     1060
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      1640,
+      440,
+      2150,
+      1330
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_a.jpg",
+  "caixa": [
+   1640,
+   440,
+   2150,
+   1330
+  ],
+  "excl": [
+   [
+    2140,
+    540,
+    2160,
+    760
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 215939,
+    "fora": 5343,
+    "bbox": [
+     1640,
+     457,
+     2128,
+     1320
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 36,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 208
+    },
+    "comp_inteiro": [
+     1604,
+     457,
+     2128,
+     1320
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 6032,
+    "fora": 153940,
+    "bbox": [
+     1640,
+     642,
+     1687,
+     815
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      1100,
+      490,
+      1640,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_b.jpg",
+  "caixa": [
+   1660,
+   500,
+   2290,
+   1060
+  ],
+  "excl": [
+   [
+    1660,
+    540,
+    1910,
+    730
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 140294,
+    "fora": 13113,
+    "bbox": [
+     1660,
+     561,
+     2290,
+     1046
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 67,
+     "dir": 102,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 53,
+     "dir": 25
+    },
+    "comp_inteiro": [
+     1593,
+     561,
+     2392,
+     1046
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 21355,
+    "fora": 93394,
+    "bbox": [
+     2110,
+     830,
+     2290,
+     1049
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 451,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 193
+    },
+    "comp_inteiro": [
+     2110,
+     756,
+     2741,
+     1050
+    ],
+    "de_outra_caixa": [
+     [
+      2100,
+      740,
+      2745,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_b.jpg",
+  "caixa": [
+   513,
+   400,
+   1024,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 8132,
+    "fora": 171161,
+    "bbox": [
+     513,
+     423,
+     580,
+     585
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      19,
+      380,
+      548,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 175718,
+    "fora": 217,
+    "bbox": [
+     516,
+     423,
+     1024,
+     1051
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 35
+    },
+    "comp_inteiro": [
+     516,
+     423,
+     1032,
+     1051
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 407,
+    "fora": 171161,
+    "bbox": [
+     513,
+     658,
+     522,
+     712
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      19,
+      380,
+      548,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 273,
+    "fora": 167673,
+    "bbox": [
+     1014,
+     836,
+     1024,
+     871
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1024,
+      400,
+      1660,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 338,
+    "fora": 826,
+    "bbox": [
+     513,
+     853,
+     545,
+     883
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_b.jpg",
+  "caixa": [
+   1024,
+   400,
+   1660,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 165041,
+    "fora": 2905,
+    "bbox": [
+     1024,
+     419,
+     1660,
+     1051
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 27,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 35,
+     "dir": 133
+    },
+    "comp_inteiro": [
+     1014,
+     419,
+     1687,
+     1051
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2470,
+    "fora": 150937,
+    "bbox": [
+     1593,
+     773,
+     1660,
+     826
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1660,
+      500,
+      2290,
+      1060
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 217,
+    "fora": 175718,
+    "bbox": [
+     1024,
+     780,
+     1032,
+     814
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      513,
+      400,
+      1024,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_b.jpg",
+  "caixa": [
+   19,
+   380,
+   548,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 176728,
+    "fora": 2972,
+    "bbox": [
+     21,
+     396,
+     548,
+     1050
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 32,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 132
+    },
+    "comp_inteiro": [
+     21,
+     396,
+     580,
+     1050
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3692,
+    "fora": 172243,
+    "bbox": [
+     516,
+     704,
+     548,
+     861
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      513,
+      400,
+      1024,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/trex_b.jpg",
+  "caixa": [
+   2100,
+   740,
+   2745,
+   1060
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1630
+   ],
+   [
+    "stage5.py",
+    296
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 9692,
+    "fora": 143701,
+    "bbox": [
+     2100,
+     740,
+     2242,
+     821
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      1660,
+      500,
+      2290,
+      1060
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   9,
+   229,
+   257,
+   535
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 458,
+    "fora": 87463,
+    "bbox": [
+     245,
+     348,
+     257,
+     396
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      241,
+      223,
+      472,
+      535
+     ],
+     [
+      466,
+      223,
+      696,
+      535
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   241,
+   223,
+   472,
+   535
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 43833,
+    "fora": 44088,
+    "bbox": [
+     245,
+     230,
+     472,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 220,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 65
+    },
+    "comp_inteiro": [
+     245,
+     227,
+     692,
+     531
+    ],
+    "de_outra_caixa": [
+     [
+      466,
+      223,
+      696,
+      535
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 217,
+    "fora": 1,
+    "bbox": [
+     455,
+     353,
+     472,
+     370
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   466,
+   223,
+   696,
+   535
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 44458,
+    "fora": 43463,
+    "bbox": [
+     466,
+     227,
+     692,
+     531
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 221,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 56
+    },
+    "comp_inteiro": [
+     245,
+     227,
+     692,
+     531
+    ],
+    "de_outra_caixa": [
+     [
+      241,
+      223,
+      472,
+      535
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1005,
+    "fora": 42152,
+    "bbox": [
+     664,
+     285,
+     696,
+     334
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      660,
+      130,
+      911,
+      452
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 228,
+    "fora": 10,
+    "bbox": [
+     466,
+     335,
+     482,
+     353
+    ],
+    "borda": [
+     "esq"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   660,
+   130,
+   911,
+   452
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 237,
+    "fora": 87563,
+    "bbox": [
+     660,
+     423,
+     677,
+     452
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      241,
+      223,
+      472,
+      535
+     ],
+     [
+      466,
+      223,
+      696,
+      535
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   912,
+   210,
+   1140,
+   538
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 46777,
+    "fora": 46588,
+    "bbox": [
+     916,
+     231,
+     1140,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 226,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 89
+    },
+    "comp_inteiro": [
+     916,
+     214,
+     1366,
+     533
+    ],
+    "de_outra_caixa": [
+     [
+      1136,
+      210,
+      1371,
+      538
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 725,
+    "fora": 176,
+    "bbox": [
+     1111,
+     297,
+     1140,
+     331
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 179,
+    "fora": 245,
+    "bbox": [
+     1128,
+     469,
+     1140,
+     491
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/triciclo_b.jpg",
+  "caixa": [
+   1136,
+   210,
+   1371,
+   538
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1632
+   ],
+   [
+    "stage5.py",
+    267
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 45445,
+    "fora": 46422,
+    "bbox": [
+     1136,
+     214,
+     1366,
+     533
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 220,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 27
+    },
+    "comp_inteiro": [
+     916,
+     214,
+     1366,
+     533
+    ],
+    "de_outra_caixa": [
+     [
+      912,
+      210,
+      1140,
+      538
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 278,
+    "fora": 623,
+    "bbox": [
+     1136,
+     303,
+     1150,
+     331
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 398,
+    "fora": 0,
+    "bbox": [
+     1346,
+     386,
+     1371,
+     411
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1498,
+    "fora": 46422,
+    "bbox": [
+     1136,
+     401,
+     1179,
+     475
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      912,
+      210,
+      1140,
+      538
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 330,
+    "fora": 94,
+    "bbox": [
+     1136,
+     469,
+     1156,
+     497
+    ],
+    "borda": [
+     "esq"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/raptor.jpg",
+  "caixa": [
+   20,
+   580,
+   508,
+   1040
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    310
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 76260,
+    "fora": 2663,
+    "bbox": [
+     20,
+     596,
+     508,
+     1027
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 44,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 3,
+     "dir": 75
+    },
+    "comp_inteiro": [
+     20,
+     596,
+     552,
+     1027
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 893,
+    "fora": 78948,
+    "bbox": [
+     465,
+     756,
+     508,
+     792
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      508,
+      580,
+      966,
+      1040
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/raptor.jpg",
+  "caixa": [
+   508,
+   580,
+   966,
+   1040
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    310
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 76293,
+    "fora": 3548,
+    "bbox": [
+     508,
+     596,
+     966,
+     1027
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 43,
+     "dir": 44,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 24,
+     "dir": 75
+    },
+    "comp_inteiro": [
+     465,
+     596,
+     1010,
+     1027
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2663,
+    "fora": 76260,
+    "bbox": [
+     508,
+     619,
+     552,
+     694
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      20,
+      580,
+      508,
+      1040
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 951,
+    "fora": 74304,
+    "bbox": [
+     922,
+     722,
+     966,
+     751
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      966,
+      570,
+      1376,
+      1040
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/raptor.jpg",
+  "caixa": [
+   966,
+   570,
+   1376,
+   1040
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    310
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 71423,
+    "fora": 3832,
+    "bbox": [
+     966,
+     584,
+     1376,
+     1027
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 44,
+     "dir": 47,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 29,
+     "dir": 80
+    },
+    "comp_inteiro": [
+     922,
+     584,
+     1423,
+     1027
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2655,
+    "fora": 77186,
+    "bbox": [
+     966,
+     619,
+     1010,
+     694
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      508,
+      580,
+      966,
+      1040
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1044,
+    "fora": 77088,
+    "bbox": [
+     1329,
+     740,
+     1376,
+     780
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1376,
+      580,
+      1804,
+      1040
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/raptor.jpg",
+  "caixa": [
+   1376,
+   580,
+   1804,
+   1040
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    310
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 74454,
+    "fora": 3678,
+    "bbox": [
+     1376,
+     601,
+     1804,
+     1016
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 47,
+     "dir": 43,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 29,
+     "dir": 75
+    },
+    "comp_inteiro": [
+     1329,
+     601,
+     1847,
+     1016
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2881,
+    "fora": 72374,
+    "bbox": [
+     1376,
+     605,
+     1423,
+     683
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      966,
+      570,
+      1376,
+      1040
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1001,
+    "fora": 82563,
+    "bbox": [
+     1760,
+     820,
+     1804,
+     849
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/ptero.jpg",
+  "caixa": [
+   505,
+   560,
+   1075,
+   950
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    313
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 83174,
+    "fora": 1288,
+    "bbox": [
+     505,
+     572,
+     1075,
+     942
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 35,
+     "dir": 26,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 36,
+     "dir": 30
+    },
+    "comp_inteiro": [
+     470,
+     572,
+     1101,
+     942
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1405,
+    "fora": 108018,
+    "bbox": [
+     505,
+     721,
+     540,
+     774
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 523,
+    "fora": 93403,
+    "bbox": [
+     1047,
+     790,
+     1075,
+     820
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 369,
+    "fora": 93403,
+    "bbox": [
+     1054,
+     865,
+     1075,
+     889
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f5/ptero.jpg",
+  "caixa": [
+   1823,
+   540,
+   2310,
+   940
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1634
+   ],
+   [
+    "stage5.py",
+    313
+   ],
+   [
+    "stage5.py",
+    243
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 78555,
+    "fora": 1680,
+    "bbox": [
+     1823,
+     550,
+     2310,
+     924
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 55,
+     "dir": 25,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 41,
+     "dir": 19
+    },
+    "comp_inteiro": [
+     1768,
+     550,
+     2335,
+     924
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3625,
+    "fora": 72814,
+    "bbox": [
+     1823,
+     807,
+     1876,
+     940
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/arvores.jpg",
+  "caixa": [
+   17,
+   227,
+   338,
+   748
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage6.py",
+    135
+   ],
+   [
+    "stage6.py",
+    84
+   ],
+   [
+    "stage6.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 758,
+    "fora": 103701,
+    "bbox": [
+     325,
+     575,
+     338,
+     640
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      321,
+      26,
+      647,
+      748
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/arvores.jpg",
+  "caixa": [
+   321,
+   26,
+   647,
+   748
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage6.py",
+    135
+   ],
+   [
+    "stage6.py",
+    84
+   ],
+   [
+    "stage6.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2715,
+    "fora": 80930,
+    "bbox": [
+     618,
+     237,
+     647,
+     331
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      614,
+      78,
+      883,
+      748
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 925,
+    "fora": 89612,
+    "bbox": [
+     321,
+     404,
+     334,
+     513
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      17,
+      227,
+      338,
+      748
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/arvores.jpg",
+  "caixa": [
+   614,
+   78,
+   883,
+   748
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage6.py",
+    135
+   ],
+   [
+    "stage6.py",
+    84
+   ],
+   [
+    "stage6.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1884,
+    "fora": 102545,
+    "bbox": [
+     614,
+     569,
+     643,
+     640
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      321,
+      26,
+      647,
+      748
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 5723,
+    "fora": 32835,
+    "bbox": [
+     830,
+     611,
+     883,
+     743
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      826,
+      571,
+      1123,
+      748
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/silh_a.jpg",
+  "caixa": [
+   683,
+   0,
+   1324,
+   507
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage6.py",
+    135
+   ],
+   [
+    "stage6.py",
+    84
+   ],
+   [
+    "stage6.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 46281,
+    "fora": 45164,
+    "bbox": [
+     916,
+     369,
+     1324,
+     507
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 29,
+     "topo": 0,
+     "base": 236
+    },
+    "corte_px": {
+     "dir": 138,
+     "base": 216
+    },
+    "comp_inteiro": [
+     916,
+     369,
+     1353,
+     743
+    ],
+    "de_outra_caixa": [
+     [
+      912,
+      364,
+      1358,
+      748
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/silh_a.jpg",
+  "caixa": [
+   511,
+   0,
+   676,
+   673
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage6.py",
+    135
+   ],
+   [
+    "stage6.py",
+    84
+   ],
+   [
+    "stage6.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 371,
+    "fora": 197907,
+    "bbox": [
+     511,
+     212,
+     515,
+     307
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/skibidi.jpg",
+  "caixa": [
+   535,
+   400,
+   965,
+   1070
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1652
+   ],
+   [
+    "stage6.py",
+    286
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 151,
+    "fora": 172,
+    "bbox": [
+     755,
+     400,
+     780,
+     412
+    ],
+    "borda": [
+     "topo"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 5395,
+    "fora": 198,
+    "bbox": [
+     795,
+     400,
+     945,
+     562
+    ],
+    "borda": [
+     "topo"
+    ]
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 185522,
+    "fora": 387305,
+    "bbox": [
+     538,
+     435,
+     965,
+     1062
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 871,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 40
+    },
+    "comp_inteiro": [
+     538,
+     435,
+     1836,
+     1062
+    ],
+    "de_outra_caixa": [
+     [
+      965,
+      380,
+      1400,
+      1070
+     ],
+     [
+      1400,
+      380,
+      1840,
+      1070
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 385,
+    "fora": 387305,
+    "bbox": [
+     956,
+     457,
+     965,
+     510
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      965,
+      380,
+      1400,
+      1070
+     ],
+     [
+      1400,
+      380,
+      1840,
+      1070
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 383,
+    "fora": 387305,
+    "bbox": [
+     951,
+     839,
+     965,
+     884
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      965,
+      380,
+      1400,
+      1070
+     ],
+     [
+      1400,
+      380,
+      1840,
+      1070
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/skibidi.jpg",
+  "caixa": [
+   965,
+   380,
+   1400,
+   1070
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1652
+   ],
+   [
+    "stage6.py",
+    286
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 204185,
+    "fora": 369321,
+    "bbox": [
+     965,
+     452,
+     1400,
+     1062
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 427,
+     "dir": 436,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 120,
+     "dir": 232
+    },
+    "comp_inteiro": [
+     538,
+     435,
+     1836,
+     1062
+    ],
+    "de_outra_caixa": [
+     [
+      535,
+      400,
+      965,
+      1070
+     ],
+     [
+      1400,
+      380,
+      1840,
+      1070
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/skibidi.jpg",
+  "caixa": [
+   1400,
+   380,
+   1840,
+   1070
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1652
+   ],
+   [
+    "stage6.py",
+    286
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 183031,
+    "fora": 390564,
+    "bbox": [
+     1400,
+     456,
+     1836,
+     1062
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 862,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 232
+    },
+    "comp_inteiro": [
+     538,
+     435,
+     1836,
+     1062
+    ],
+    "de_outra_caixa": [
+     [
+      535,
+      400,
+      965,
+      1070
+     ],
+     [
+      965,
+      380,
+      1400,
+      1070
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/skibidi.jpg",
+  "caixa": [
+   1850,
+   330,
+   2240,
+   1070
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1652
+   ],
+   [
+    "stage6.py",
+    286
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 187326,
+    "fora": 5998,
+    "bbox": [
+     1857,
+     342,
+     2240,
+     1062
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 83,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 216
+    },
+    "comp_inteiro": [
+     1857,
+     342,
+     2323,
+     1062
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2624,
+    "fora": 160612,
+    "bbox": [
+     2189,
+     979,
+     2240,
+     1062
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      2240,
+      550,
+      2752,
+      1075
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/skibidi.jpg",
+  "caixa": [
+   2240,
+   550,
+   2752,
+   1075
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1652
+   ],
+   [
+    "stage6.py",
+    286
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 160612,
+    "fora": 2624,
+    "bbox": [
+     2240,
+     555,
+     2752,
+     1067
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 51,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 77
+    },
+    "comp_inteiro": [
+     2189,
+     555,
+     2752,
+     1067
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1926,
+    "fora": 188587,
+    "bbox": [
+     2240,
+     561,
+     2277,
+     643
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      1850,
+      330,
+      2240,
+      1070
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 493,
+    "fora": 188587,
+    "bbox": [
+     2240,
+     658,
+     2266,
+     682
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      1850,
+      330,
+      2240,
+      1070
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2248,
+    "fora": 188587,
+    "bbox": [
+     2240,
+     692,
+     2323,
+     746
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      1850,
+      330,
+      2240,
+      1070
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/bomba.jpg",
+  "caixa": [
+   1843,
+   908,
+   2096,
+   1070
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1654
+   ],
+   [
+    "stage6.py",
+    328
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 4126,
+    "fora": 105057,
+    "bbox": [
+     1937,
+     908,
+     2096,
+     947
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 158,
+     "topo": 336,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 39,
+     "topo": 159
+    },
+    "comp_inteiro": [
+     1873,
+     572,
+     2254,
+     947
+    ],
+    "de_outra_caixa": [
+     [
+      1870,
+      569,
+      2258,
+      950
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f6/bomba.jpg",
+  "caixa": [
+   1870,
+   569,
+   2258,
+   950
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1654
+   ],
+   [
+    "stage6.py",
+    328
+   ],
+   [
+    "stage6.py",
+    296
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1247,
+    "fora": 102,
+    "bbox": [
+     1879,
+     569,
+     1916,
+     603
+    ],
+    "borda": [
+     "topo"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1387,
+    "fora": 442,
+    "bbox": [
+     2217,
+     569,
+     2258,
+     603
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2170,
+    "fora": 17574,
+    "bbox": [
+     1870,
+     911,
+     1962,
+     950
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      1843,
+      908,
+      2096,
+      1070
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1217,
+    "fora": 66,
+    "bbox": [
+     2224,
+     911,
+     2258,
+     947
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f7/props_d.jpg",
+  "caixa": [
+   1181,
+   32,
+   1335,
+   547
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage7.py",
+    131
+   ],
+   [
+    "stage7.py",
+    102
+   ],
+   [
+    "stage7.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2547,
+    "fora": 48315,
+    "bbox": [
+     1181,
+     359,
+     1211,
+     524
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f7/base_b.jpg",
+  "caixa": [
+   1000,
+   473,
+   1345,
+   713
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage7.py",
+    131
+   ],
+   [
+    "stage7.py",
+    102
+   ],
+   [
+    "stage7.py",
+    93
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 76021,
+    "fora": 65,
+    "bbox": [
+     1000,
+     477,
+     1345,
+     709
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 6,
+     "dir": 9,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 5,
+     "dir": 5
+    },
+    "comp_inteiro": [
+     994,
+     477,
+     1354,
+     709
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f7/croc_b.jpg",
+  "caixa": [
+   978,
+   49,
+   1347,
+   322
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1685
+   ],
+   [
+    "stage7.py",
+    290
+   ],
+   [
+    "stage7.py",
+    260
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 42041,
+    "fora": 206,
+    "bbox": [
+     983,
+     54,
+     1344,
+     322
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 11
+    },
+    "corte_px": {
+     "base": 4
+    },
+    "comp_inteiro": [
+     983,
+     54,
+     1344,
+     333
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 223,
+    "fora": 57,
+    "bbox": [
+     1333,
+     243,
+     1347,
+     295
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f7/croc_b.jpg",
+  "caixa": [
+   519,
+   430,
+   929,
+   743
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1685
+   ],
+   [
+    "stage7.py",
+    290
+   ],
+   [
+    "stage7.py",
+    260
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1857,
+    "fora": 648,
+    "bbox": [
+     743,
+     430,
+     799,
+     484
+    ],
+    "borda": [
+     "topo"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f7/et_verde_a.jpg",
+  "caixa": [
+   1850,
+   450,
+   2274,
+   1069
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1690
+   ],
+   [
+    "stage7.py",
+    317
+   ],
+   [
+    "stage7.py",
+    260
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 7794,
+    "fora": 108975,
+    "bbox": [
+     2235,
+     825,
+     2274,
+     1061
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   15,
+   36,
+   486,
+   356
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 98671,
+    "fora": 125,
+    "bbox": [
+     15,
+     51,
+     486,
+     356
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 2,
+     "dir": 3,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 16,
+     "dir": 16,
+     "base": 471
+    },
+    "comp_inteiro": [
+     13,
+     51,
+     489,
+     357
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   924,
+   388,
+   1336,
+   730
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 41850,
+    "fora": 703,
+    "bbox": [
+     1139,
+     446,
+     1336,
+     730
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 11,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 103,
+     "base": 41
+    },
+    "comp_inteiro": [
+     1139,
+     446,
+     1347,
+     730
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   522,
+   50,
+   886,
+   356
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 77223,
+    "fora": 59,
+    "bbox": [
+     529,
+     65,
+     886,
+     356
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 4,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "dir": 16,
+     "base": 355
+    },
+    "comp_inteiro": [
+     529,
+     65,
+     890,
+     357
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 332,
+    "fora": 32,
+    "bbox": [
+     859,
+     121,
+     886,
+     136
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   934,
+   50,
+   1336,
+   356
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 99140,
+    "fora": 248,
+    "bbox": [
+     942,
+     68,
+     1336,
+     356
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 13,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "dir": 17,
+     "base": 393
+    },
+    "comp_inteiro": [
+     942,
+     68,
+     1349,
+     357
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   48,
+   392,
+   456,
+   726
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 55367,
+    "fora": 456,
+    "bbox": [
+     56,
+     401,
+     456,
+     726
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 4,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "dir": 15,
+     "base": 399
+    },
+    "comp_inteiro": [
+     56,
+     401,
+     460,
+     727
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/matrix_props.jpg",
+  "caixa": [
+   494,
+   408,
+   886,
+   726
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    108
+   ],
+   [
+    "stage8.py",
+    91
+   ],
+   [
+    "stage8.py",
+    72
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 86645,
+    "fora": 623,
+    "bbox": [
+     497,
+     426,
+     886,
+     726
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 15,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "dir": 15,
+     "base": 388
+    },
+    "comp_inteiro": [
+     497,
+     426,
+     901,
+     727
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   6,
+   130,
+   230,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 52105,
+    "fora": 49,
+    "bbox": [
+     14,
+     165,
+     230,
+     546
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 3,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 25
+    },
+    "comp_inteiro": [
+     14,
+     165,
+     233,
+     546
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   230,
+   130,
+   466,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 52973,
+    "fora": 94,
+    "bbox": [
+     231,
+     165,
+     466,
+     546
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 6,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 25
+    },
+    "comp_inteiro": [
+     231,
+     165,
+     472,
+     546
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   466,
+   130,
+   690,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 53129,
+    "fora": 143237,
+    "bbox": [
+     474,
+     166,
+     690,
+     546
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 673,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 42
+    },
+    "comp_inteiro": [
+     474,
+     166,
+     1363,
+     546
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      130,
+      908,
+      565
+     ],
+     [
+      908,
+      130,
+      1132,
+      565
+     ],
+     [
+      1132,
+      130,
+      1376,
+      565
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 209,
+    "fora": 143237,
+    "bbox": [
+     670,
+     396,
+     690,
+     420
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      130,
+      908,
+      565
+     ],
+     [
+      908,
+      130,
+      1132,
+      565
+     ],
+     [
+      1132,
+      130,
+      1376,
+      565
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   690,
+   130,
+   908,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 47552,
+    "fora": 148862,
+    "bbox": [
+     690,
+     203,
+     908,
+     540
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 216,
+     "dir": 455,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 21,
+     "dir": 63
+    },
+    "comp_inteiro": [
+     474,
+     166,
+     1363,
+     546
+    ],
+    "de_outra_caixa": [
+     [
+      466,
+      130,
+      690,
+      565
+     ],
+     [
+      908,
+      130,
+      1132,
+      565
+     ],
+     [
+      1132,
+      130,
+      1376,
+      565
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   908,
+   130,
+   1132,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 45618,
+    "fora": 150618,
+    "bbox": [
+     908,
+     195,
+     1132,
+     537
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 434,
+     "dir": 231,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 62,
+     "dir": 58
+    },
+    "comp_inteiro": [
+     474,
+     166,
+     1363,
+     546
+    ],
+    "de_outra_caixa": [
+     [
+      466,
+      130,
+      690,
+      565
+     ],
+     [
+      690,
+      130,
+      908,
+      565
+     ],
+     [
+      1132,
+      130,
+      1376,
+      565
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 291,
+    "fora": 150618,
+    "bbox": [
+     1118,
+     430,
+     1132,
+     470
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      466,
+      130,
+      690,
+      565
+     ],
+     [
+      690,
+      130,
+      908,
+      565
+     ],
+     [
+      1132,
+      130,
+      1376,
+      565
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67.jpg",
+  "caixa": [
+   1132,
+   130,
+   1376,
+   565
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    387
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 49510,
+    "fora": 147008,
+    "bbox": [
+     1132,
+     229,
+     1363,
+     543
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 658,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 54
+    },
+    "comp_inteiro": [
+     474,
+     166,
+     1363,
+     546
+    ],
+    "de_outra_caixa": [
+     [
+      466,
+      130,
+      690,
+      565
+     ],
+     [
+      690,
+      130,
+      908,
+      565
+     ],
+     [
+      908,
+      130,
+      1132,
+      565
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67_extra.jpg",
+  "caixa": [
+   6,
+   150,
+   232,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    388
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 47943,
+    "fora": 49116,
+    "bbox": [
+     20,
+     184,
+     232,
+     545
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 239,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 72
+    },
+    "comp_inteiro": [
+     20,
+     184,
+     471,
+     545
+    ],
+    "de_outra_caixa": [
+     [
+      232,
+      150,
+      456,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67_extra.jpg",
+  "caixa": [
+   232,
+   150,
+   456,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    388
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 48761,
+    "fora": 48386,
+    "bbox": [
+     232,
+     195,
+     456,
+     545
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 212,
+     "dir": 15,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 75,
+     "dir": 31
+    },
+    "comp_inteiro": [
+     20,
+     184,
+     471,
+     545
+    ],
+    "de_outra_caixa": [
+     [
+      6,
+      150,
+      232,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67_extra.jpg",
+  "caixa": [
+   456,
+   150,
+   702,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    388
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 45466,
+    "fora": 57,
+    "bbox": [
+     456,
+     195,
+     683,
+     539
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 5,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 22
+    },
+    "comp_inteiro": [
+     451,
+     195,
+     683,
+     539
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 266,
+    "fora": 48055,
+    "bbox": [
+     693,
+     304,
+     702,
+     352
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      702,
+      150,
+      900,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 355,
+    "fora": 96792,
+    "bbox": [
+     456,
+     332,
+     471,
+     365
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      6,
+      150,
+      232,
+      560
+     ],
+     [
+      232,
+      150,
+      456,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 201,
+    "fora": 48055,
+    "bbox": [
+     682,
+     366,
+     702,
+     395
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      702,
+      150,
+      900,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67_extra.jpg",
+  "caixa": [
+   702,
+   150,
+   900,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    388
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 47112,
+    "fora": 1585,
+    "bbox": [
+     702,
+     203,
+     900,
+     539
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 20,
+     "dir": 18,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 117,
+     "dir": 79
+    },
+    "comp_inteiro": [
+     682,
+     203,
+     918,
+     539
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_67_extra.jpg",
+  "caixa": [
+   900,
+   150,
+   1196,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    388
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 929,
+    "fora": 47754,
+    "bbox": [
+     900,
+     406,
+     918,
+     478
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      702,
+      150,
+      900,
+      560
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tartaruga.jpg",
+  "caixa": [
+   452,
+   200,
+   700,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    327
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 186,
+    "fora": 28,
+    "bbox": [
+     684,
+     480,
+     700,
+     494
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tartaruga.jpg",
+  "caixa": [
+   700,
+   200,
+   884,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    327
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 21203,
+    "fora": 1443,
+    "bbox": [
+     704,
+     374,
+     884,
+     532
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 20,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 93
+    },
+    "comp_inteiro": [
+     704,
+     374,
+     904,
+     532
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tartaruga.jpg",
+  "caixa": [
+   884,
+   200,
+   1110,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    327
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 41510,
+    "fora": 514,
+    "bbox": [
+     891,
+     233,
+     1110,
+     532
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 23,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 67
+    },
+    "comp_inteiro": [
+     891,
+     233,
+     1133,
+     532
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1443,
+    "fora": 21203,
+    "bbox": [
+     884,
+     425,
+     904,
+     530
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      700,
+      200,
+      884,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tartaruga.jpg",
+  "caixa": [
+   1110,
+   200,
+   1376,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    327
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 335,
+    "fora": 41510,
+    "bbox": [
+     1110,
+     323,
+     1133,
+     348
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      884,
+      200,
+      1110,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   8,
+   180,
+   240,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 47060,
+    "fora": 137,
+    "bbox": [
+     11,
+     211,
+     240,
+     534
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 5,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 34
+    },
+    "comp_inteiro": [
+     11,
+     211,
+     245,
+     534
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   240,
+   180,
+   452,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 45937,
+    "fora": 48398,
+    "bbox": [
+     245,
+     211,
+     452,
+     535
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 226,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 86
+    },
+    "comp_inteiro": [
+     245,
+     211,
+     678,
+     535
+    ],
+    "de_outra_caixa": [
+     [
+      452,
+      180,
+      668,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   452,
+   180,
+   668,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 47389,
+    "fora": 46615,
+    "bbox": [
+     452,
+     211,
+     668,
+     534
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 207,
+     "dir": 10,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 19,
+     "dir": 123
+    },
+    "comp_inteiro": [
+     245,
+     211,
+     678,
+     535
+    ],
+    "de_outra_caixa": [
+     [
+      240,
+      180,
+      452,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 331,
+    "fora": 46615,
+    "bbox": [
+     452,
+     361,
+     460,
+     424
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      240,
+      180,
+      452,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   668,
+   180,
+   882,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 45243,
+    "fora": 348,
+    "bbox": [
+     676,
+     211,
+     882,
+     532
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 11,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 68
+    },
+    "comp_inteiro": [
+     676,
+     211,
+     893,
+     532
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 278,
+    "fora": 93657,
+    "bbox": [
+     668,
+     305,
+     677,
+     355
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      240,
+      180,
+      452,
+      545
+     ],
+     [
+      452,
+      180,
+      668,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 400,
+    "fora": 93657,
+    "bbox": [
+     668,
+     379,
+     678,
+     447
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      240,
+      180,
+      452,
+      545
+     ],
+     [
+      452,
+      180,
+      668,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   882,
+   180,
+   1092,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 43146,
+    "fora": 879,
+    "bbox": [
+     894,
+     214,
+     1092,
+     531
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 15,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 119
+    },
+    "comp_inteiro": [
+     894,
+     214,
+     1107,
+     531
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 306,
+    "fora": 45243,
+    "bbox": [
+     882,
+     386,
+     893,
+     428
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      668,
+      180,
+      882,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_minion.jpg",
+  "caixa": [
+   1092,
+   180,
+   1376,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    321
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 156,
+    "fora": 43146,
+    "bbox": [
+     1092,
+     267,
+     1099,
+     297
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      882,
+      180,
+      1092,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 295,
+    "fora": 43146,
+    "bbox": [
+     1092,
+     308,
+     1102,
+     353
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      882,
+      180,
+      1092,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 428,
+    "fora": 43146,
+    "bbox": [
+     1092,
+     357,
+     1107,
+     411
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      882,
+      180,
+      1092,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 152,
+    "fora": 22,
+    "bbox": [
+     1092,
+     415,
+     1107,
+     431
+    ],
+    "borda": [
+     "esq"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_a.jpg",
+  "caixa": [
+   240,
+   60,
+   460,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    410
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 58630,
+    "fora": 91,
+    "bbox": [
+     240,
+     86,
+     460,
+     543
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 1,
+     "dir": 5,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 14,
+     "dir": 28
+    },
+    "comp_inteiro": [
+     239,
+     86,
+     465,
+     543
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_a.jpg",
+  "caixa": [
+   460,
+   60,
+   676,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    410
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 54361,
+    "fora": 242,
+    "bbox": [
+     460,
+     94,
+     676,
+     543
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 14,
+     "dir": 4,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 30,
+     "dir": 7
+    },
+    "comp_inteiro": [
+     446,
+     94,
+     680,
+     543
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_a.jpg",
+  "caixa": [
+   670,
+   80,
+   1050,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    410
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 9414,
+    "fora": 65122,
+    "bbox": [
+     925,
+     343,
+     1050,
+     540
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      920,
+      100,
+      1316,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1719,
+    "fora": 65122,
+    "bbox": [
+     1017,
+     471,
+     1050,
+     540
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      920,
+      100,
+      1316,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_a.jpg",
+  "caixa": [
+   920,
+   100,
+   1316,
+   545
+  ],
+  "excl": [
+   [
+    1090,
+    412,
+    1316,
+    545
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    410
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 11440,
+    "fora": 53708,
+    "bbox": [
+     920,
+     140,
+     1042,
+     362
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 245,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 165
+    },
+    "comp_inteiro": [
+     675,
+     102,
+     1042,
+     540
+    ],
+    "de_outra_caixa": [
+     [
+      670,
+      80,
+      1050,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 746,
+    "fora": 28593,
+    "bbox": [
+     1209,
+     383,
+     1262,
+     412
+    ],
+    "borda": [],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_b.jpg",
+  "caixa": [
+   0,
+   60,
+   228,
+   560
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    413
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 54347,
+    "fora": 438,
+    "bbox": [
+     17,
+     88,
+     228,
+     543
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 14,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 53
+    },
+    "comp_inteiro": [
+     17,
+     88,
+     242,
+     543
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_b.jpg",
+  "caixa": [
+   230,
+   60,
+   600,
+   500
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    413
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 312,
+    "fora": 54447,
+    "bbox": [
+     230,
+     205,
+     242,
+     240
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      0,
+      60,
+      228,
+      560
+     ]
+    ]
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 16560,
+    "fora": 35880,
+    "bbox": [
+     453,
+     279,
+     600,
+     500
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 170,
+     "topo": 0,
+     "base": 43
+    },
+    "corte_px": {
+     "dir": 202,
+     "base": 121
+    },
+    "comp_inteiro": [
+     444,
+     211,
+     770,
+     543
+    ],
+    "de_outra_caixa": [
+     [
+      440,
+      230,
+      780,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_b.jpg",
+  "caixa": [
+   440,
+   230,
+   780,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    413
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 7290,
+    "fora": 56565,
+    "bbox": [
+     440,
+     230,
+     594,
+     314
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      230,
+      60,
+      600,
+      500
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 52113,
+    "fora": 351,
+    "bbox": [
+     444,
+     230,
+     770,
+     543
+    ],
+    "borda": [
+     "topo"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 19,
+     "base": 0
+    },
+    "corte_px": {
+     "topo": 17
+    },
+    "comp_inteiro": [
+     444,
+     211,
+     770,
+     543
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 482,
+    "fora": 56565,
+    "bbox": [
+     440,
+     334,
+     451,
+     411
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      230,
+      60,
+      600,
+      500
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bluey_b.jpg",
+  "caixa": [
+   990,
+   110,
+   1316,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1751
+   ],
+   [
+    "stage8.py",
+    413
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 86646,
+    "fora": 2121,
+    "bbox": [
+     994,
+     122,
+     1316,
+     537
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 41,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 78
+    },
+    "comp_inteiro": [
+     994,
+     122,
+     1357,
+     537
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 172,
+    "fora": 15337,
+    "bbox": [
+     990,
+     501,
+     1004,
+     520
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      782,
+      370,
+      1002,
+      552
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   0,
+   0,
+   228,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    339
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 34658,
+    "fora": 173,
+    "bbox": [
+     28,
+     55,
+     228,
+     317
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 9,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 44
+    },
+    "comp_inteiro": [
+     28,
+     55,
+     237,
+     317
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   452,
+   0,
+   690,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    339
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 34230,
+    "fora": 38681,
+    "bbox": [
+     463,
+     59,
+     690,
+     317
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 227,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 57
+    },
+    "comp_inteiro": [
+     463,
+     36,
+     917,
+     317
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      0,
+      902,
+      330
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   690,
+   0,
+   902,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    339
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 38019,
+    "fora": 34941,
+    "bbox": [
+     690,
+     36,
+     902,
+     317
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 227,
+     "dir": 15,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 78,
+     "dir": 62
+    },
+    "comp_inteiro": [
+     463,
+     36,
+     917,
+     317
+    ],
+    "de_outra_caixa": [
+     [
+      452,
+      0,
+      690,
+      330
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   902,
+   0,
+   1108,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    339
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 31547,
+    "fora": 122,
+    "bbox": [
+     919,
+     56,
+     1108,
+     317
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 5,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 32
+    },
+    "comp_inteiro": [
+     919,
+     56,
+     1113,
+     317
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 662,
+    "fora": 72298,
+    "bbox": [
+     902,
+     66,
+     917,
+     126
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      452,
+      0,
+      690,
+      330
+     ],
+     [
+      690,
+      0,
+      902,
+      330
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   1108,
+   0,
+   1376,
+   330
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    339
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 22489,
+    "fora": 90,
+    "bbox": [
+     1108,
+     154,
+     1349,
+     314
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 8,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 14
+    },
+    "comp_inteiro": [
+     1100,
+     154,
+     1349,
+     314
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_tubarao_caranguejo_a.jpg",
+  "caixa": [
+   738,
+   505,
+   942,
+   735
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1754
+   ],
+   [
+    "stage8.py",
+    341
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 244,
+    "fora": 24903,
+    "bbox": [
+     738,
+     601,
+     747,
+     648
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_shin.jpg",
+  "caixa": [
+   620,
+   386,
+   962,
+   760
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1765
+   ],
+   [
+    "stage8.py",
+    429
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 355,
+    "fora": 30016,
+    "bbox": [
+     948,
+     693,
+     962,
+     724
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      930,
+      560,
+      1370,
+      760
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_shin.jpg",
+  "caixa": [
+   930,
+   560,
+   1370,
+   760
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1765
+   ],
+   [
+    "stage8.py",
+    429
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 709,
+    "fora": 36117,
+    "bbox": [
+     930,
+     630,
+     957,
+     668
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      620,
+      386,
+      962,
+      760
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ballerina_carrinho.jpg",
+  "caixa": [
+   240,
+   20,
+   432,
+   360
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    350
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 26110,
+    "fora": 124,
+    "bbox": [
+     245,
+     71,
+     432,
+     351
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 26
+    },
+    "comp_inteiro": [
+     245,
+     71,
+     440,
+     351
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ballerina_carrinho.jpg",
+  "caixa": [
+   432,
+   20,
+   680,
+   360
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    350
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 33850,
+    "fora": 152,
+    "bbox": [
+     452,
+     59,
+     680,
+     351
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 30
+    },
+    "comp_inteiro": [
+     452,
+     59,
+     688,
+     351
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ballerina_carrinho.jpg",
+  "caixa": [
+   680,
+   20,
+   900,
+   360
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    350
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 23843,
+    "fora": 26866,
+    "bbox": [
+     699,
+     99,
+     900,
+     351
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 193,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 28
+    },
+    "comp_inteiro": [
+     699,
+     61,
+     1093,
+     351
+    ],
+    "de_outra_caixa": [
+     [
+      900,
+      20,
+      1100,
+      360
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 152,
+    "fora": 33850,
+    "bbox": [
+     680,
+     205,
+     688,
+     233
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      432,
+      20,
+      680,
+      360
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ballerina_carrinho.jpg",
+  "caixa": [
+   900,
+   20,
+   1100,
+   360
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    350
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 26866,
+    "fora": 23843,
+    "bbox": [
+     900,
+     61,
+     1093,
+     351
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 201,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 29
+    },
+    "comp_inteiro": [
+     699,
+     61,
+     1093,
+     351
+    ],
+    "de_outra_caixa": [
+     [
+      680,
+      20,
+      900,
+      360
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ballerina_carrinho.jpg",
+  "caixa": [
+   890,
+   420,
+   1180,
+   722
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    352
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 1022,
+    "fora": 81,
+    "bbox": [
+     1035,
+     681,
+     1148,
+     722
+    ],
+    "borda": [
+     "base"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_raptor.jpg",
+  "caixa": [
+   0,
+   250,
+   280,
+   610
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    359
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1325,
+    "fora": 26984,
+    "bbox": [
+     231,
+     364,
+     280,
+     402
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      280,
+      250,
+      498,
+      610
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_raptor.jpg",
+  "caixa": [
+   280,
+   250,
+   498,
+   610
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    359
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 26818,
+    "fora": 1491,
+    "bbox": [
+     280,
+     286,
+     498,
+     514
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 49,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 40,
+     "dir": 30
+    },
+    "comp_inteiro": [
+     231,
+     286,
+     506,
+     514
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1039,
+    "fora": 25883,
+    "bbox": [
+     460,
+     353,
+     498,
+     397
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      498,
+      250,
+      700,
+      610
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_raptor.jpg",
+  "caixa": [
+   498,
+   250,
+   700,
+   610
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    359
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 25575,
+    "fora": 1347,
+    "bbox": [
+     498,
+     279,
+     700,
+     514
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 38,
+     "dir": 12,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 42,
+     "dir": 35
+    },
+    "comp_inteiro": [
+     460,
+     279,
+     712,
+     514
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 166,
+    "fora": 28143,
+    "bbox": [
+     498,
+     316,
+     506,
+     345
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      280,
+      250,
+      498,
+      610
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 709,
+    "fora": 26459,
+    "bbox": [
+     664,
+     364,
+     700,
+     391
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      700,
+      250,
+      890,
+      610
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_raptor.jpg",
+  "caixa": [
+   700,
+   250,
+   890,
+   610
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    359
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 25242,
+    "fora": 1933,
+    "bbox": [
+     700,
+     268,
+     890,
+     508
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 36,
+     "dir": 34,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 35,
+     "dir": 47
+    },
+    "comp_inteiro": [
+     664,
+     268,
+     924,
+     508
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 308,
+    "fora": 26614,
+    "bbox": [
+     700,
+     308,
+     712,
+     342
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      498,
+      250,
+      700,
+      610
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_raptor.jpg",
+  "caixa": [
+   890,
+   250,
+   1130,
+   610
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    359
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 28649,
+    "fora": 838,
+    "bbox": [
+     890,
+     250,
+     1130,
+     479
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 0,
+     "topo": 39,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 19,
+     "dir": 16,
+     "topo": 67
+    },
+    "comp_inteiro": [
+     880,
+     211,
+     1130,
+     479
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1217,
+    "fora": 25958,
+    "bbox": [
+     890,
+     304,
+     924,
+     351
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      700,
+      250,
+      890,
+      610
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2481,
+    "fora": 22829,
+    "bbox": [
+     1028,
+     476,
+     1130,
+     525
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   0,
+   180,
+   262,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 37132,
+    "fora": 143,
+    "bbox": [
+     16,
+     202,
+     262,
+     485
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 8,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 20
+    },
+    "comp_inteiro": [
+     16,
+     202,
+     270,
+     485
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1252,
+    "fora": 32788,
+    "bbox": [
+     231,
+     277,
+     262,
+     342
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      262,
+      180,
+      520,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   262,
+   180,
+   520,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 31979,
+    "fora": 2061,
+    "bbox": [
+     262,
+     249,
+     520,
+     471
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 31,
+     "dir": 31,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 66,
+     "dir": 49
+    },
+    "comp_inteiro": [
+     231,
+     249,
+     551,
+     471
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 387,
+    "fora": 33488,
+    "bbox": [
+     504,
+     466,
+     520,
+     505
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      520,
+      180,
+      752,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   520,
+   180,
+   752,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 243,
+    "fora": 60,
+    "bbox": [
+     730,
+     222,
+     752,
+     241
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1034,
+    "fora": 27679,
+    "bbox": [
+     724,
+     245,
+     752,
+     304
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      752,
+      180,
+      930,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 33488,
+    "fora": 557,
+    "bbox": [
+     520,
+     248,
+     749,
+     540
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 16,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 76
+    },
+    "comp_inteiro": [
+     504,
+     248,
+     749,
+     540
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 809,
+    "fora": 33231,
+    "bbox": [
+     520,
+     326,
+     551,
+     373
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      262,
+      180,
+      520,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   752,
+   180,
+   930,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 27385,
+    "fora": 1454,
+    "bbox": [
+     752,
+     226,
+     930,
+     491
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 28,
+     "dir": 9,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 77,
+     "dir": 57
+    },
+    "comp_inteiro": [
+     724,
+     226,
+     939,
+     491
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1063,
+    "fora": 27868,
+    "bbox": [
+     885,
+     263,
+     930,
+     312
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      930,
+      180,
+      1150,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 202,
+    "fora": 27868,
+    "bbox": [
+     920,
+     320,
+     930,
+     347
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      930,
+      180,
+      1150,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   930,
+   180,
+   1150,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 27515,
+    "fora": 1618,
+    "bbox": [
+     930,
+     232,
+     1150,
+     462
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 45,
+     "dir": 18,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 71,
+     "dir": 53
+    },
+    "comp_inteiro": [
+     885,
+     232,
+     1168,
+     462
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 212,
+    "fora": 8,
+    "bbox": [
+     930,
+     354,
+     959,
+     371
+    ],
+    "borda": [
+     "esq"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 253,
+    "fora": 28545,
+    "bbox": [
+     930,
+     453,
+     939,
+     491
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      752,
+      180,
+      930,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 158,
+    "fora": 25897,
+    "bbox": [
+     1140,
+     484,
+     1150,
+     506
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1150,
+      180,
+      1376,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_ptero.jpg",
+  "caixa": [
+   1150,
+   180,
+   1376,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    361
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 206,
+    "fora": 28780,
+    "bbox": [
+     1150,
+     272,
+     1168,
+     297
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      930,
+      180,
+      1150,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 25897,
+    "fora": 158,
+    "bbox": [
+     1150,
+     286,
+     1362,
+     508
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 22
+    },
+    "comp_inteiro": [
+     1140,
+     286,
+     1362,
+     508
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   0,
+   90,
+   252,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 59773,
+    "fora": 171350,
+    "bbox": [
+     10,
+     145,
+     252,
+     532
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 666,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 112
+    },
+    "comp_inteiro": [
+     10,
+     116,
+     918,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      252,
+      90,
+      470,
+      545
+     ],
+     [
+      470,
+      90,
+      702,
+      545
+     ],
+     [
+      702,
+      90,
+      920,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   252,
+   90,
+   470,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 55204,
+    "fora": 175919,
+    "bbox": [
+     252,
+     151,
+     470,
+     531
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 242,
+     "dir": 448,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 114,
+     "dir": 106
+    },
+    "comp_inteiro": [
+     10,
+     116,
+     918,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      0,
+      90,
+      252,
+      545
+     ],
+     [
+      470,
+      90,
+      702,
+      545
+     ],
+     [
+      702,
+      90,
+      920,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   470,
+   90,
+   702,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 63515,
+    "fora": 167608,
+    "bbox": [
+     470,
+     116,
+     702,
+     532
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 460,
+     "dir": 216,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 100,
+     "dir": 118
+    },
+    "comp_inteiro": [
+     10,
+     116,
+     918,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      0,
+      90,
+      252,
+      545
+     ],
+     [
+      252,
+      90,
+      470,
+      545
+     ],
+     [
+      702,
+      90,
+      920,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   702,
+   90,
+   920,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 52631,
+    "fora": 178492,
+    "bbox": [
+     702,
+     191,
+     918,
+     532
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 692,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 117
+    },
+    "comp_inteiro": [
+     10,
+     116,
+     918,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      0,
+      90,
+      252,
+      545
+     ],
+     [
+      252,
+      90,
+      470,
+      545
+     ],
+     [
+      470,
+      90,
+      702,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 199,
+    "fora": 0,
+    "bbox": [
+     904,
+     213,
+     920,
+     231
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 205,
+    "fora": 63591,
+    "bbox": [
+     905,
+     237,
+     920,
+     267
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      920,
+      90,
+      1150,
+      545
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   920,
+   90,
+   1150,
+   545
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 61583,
+    "fora": 2231,
+    "bbox": [
+     920,
+     108,
+     1150,
+     532
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 15,
+     "dir": 39,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 39,
+     "dir": 60
+    },
+    "comp_inteiro": [
+     905,
+     108,
+     1189,
+     532
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 381,
+    "fora": 44264,
+    "bbox": [
+     1134,
+     423,
+     1150,
+     482
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1100,
+      250,
+      1376,
+      585
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1762,
+    "fora": 44264,
+    "bbox": [
+     1094,
+     486,
+     1150,
+     532
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1100,
+      250,
+      1376,
+      585
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_skibidi.jpg",
+  "caixa": [
+   1100,
+   250,
+   1376,
+   585
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1791
+   ],
+   [
+    "stage8.py",
+    474
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 5272,
+    "fora": 58609,
+    "bbox": [
+     1100,
+     250,
+     1177,
+     422
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      920,
+      90,
+      1150,
+      545
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 46318,
+    "fora": 89,
+    "bbox": [
+     1100,
+     272,
+     1376,
+     566
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 6,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 20
+    },
+    "comp_inteiro": [
+     1094,
+     272,
+     1376,
+     566
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bomba.jpg",
+  "caixa": [
+   0,
+   210,
+   240,
+   495
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    368
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 155,
+    "fora": 31175,
+    "bbox": [
+     231,
+     337,
+     240,
+     362
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      240,
+      210,
+      440,
+      495
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bomba.jpg",
+  "caixa": [
+   240,
+   210,
+   440,
+   495
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    368
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 31175,
+    "fora": 155,
+    "bbox": [
+     240,
+     234,
+     440,
+     488
+    ],
+    "borda": [
+     "esq",
+     "dir"
+    ],
+    "passa": {
+     "esq": 9,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 18,
+     "dir": 70
+    },
+    "comp_inteiro": [
+     231,
+     234,
+     440,
+     488
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bomba.jpg",
+  "caixa": [
+   680,
+   210,
+   880,
+   495
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    368
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 37210,
+    "fora": 3425,
+    "bbox": [
+     681,
+     225,
+     880,
+     488
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 27,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 175
+    },
+    "comp_inteiro": [
+     681,
+     225,
+     907,
+     488
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bomba.jpg",
+  "caixa": [
+   880,
+   210,
+   1130,
+   495
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    368
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 32071,
+    "fora": 293,
+    "bbox": [
+     916,
+     238,
+     1130,
+     491
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 15,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 16
+    },
+    "comp_inteiro": [
+     916,
+     238,
+     1145,
+     491
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3425,
+    "fora": 37210,
+    "bbox": [
+     880,
+     280,
+     907,
+     458
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      680,
+      210,
+      880,
+      495
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 471,
+    "fora": 0,
+    "bbox": [
+     1108,
+     280,
+     1130,
+     302
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 352,
+    "fora": 1,
+    "bbox": [
+     1111,
+     455,
+     1130,
+     474
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bomba.jpg",
+  "caixa": [
+   1130,
+   210,
+   1376,
+   495
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    368
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 293,
+    "fora": 32071,
+    "bbox": [
+     1130,
+     433,
+     1145,
+     467
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      880,
+      210,
+      1130,
+      495
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   18,
+   210,
+   262,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 43050,
+    "fora": 770,
+    "bbox": [
+     30,
+     210,
+     248,
+     535
+    ],
+    "borda": [
+     "topo"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 33,
+     "base": 0
+    },
+    "corte_px": {
+     "topo": 34
+    },
+    "comp_inteiro": [
+     30,
+     177,
+     248,
+     535
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   262,
+   210,
+   470,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 39617,
+    "fora": 666,
+    "bbox": [
+     262,
+     210,
+     470,
+     532
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 11,
+     "dir": 13,
+     "topo": 13,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 39,
+     "dir": 15,
+     "topo": 12
+    },
+    "comp_inteiro": [
+     251,
+     197,
+     483,
+     532
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   470,
+   210,
+   690,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 38340,
+    "fora": 117,
+    "bbox": [
+     470,
+     228,
+     684,
+     532
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 10,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 12
+    },
+    "comp_inteiro": [
+     460,
+     228,
+     684,
+     532
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 205,
+    "fora": 40078,
+    "bbox": [
+     470,
+     313,
+     483,
+     342
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      262,
+      210,
+      470,
+      570
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   690,
+   210,
+   900,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 40548,
+    "fora": 51175,
+    "bbox": [
+     693,
+     210,
+     900,
+     532
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 265,
+     "topo": 45,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 127,
+     "topo": 35
+    },
+    "comp_inteiro": [
+     693,
+     165,
+     1165,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      900,
+      210,
+      1110,
+      570
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   900,
+   210,
+   1110,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 43629,
+    "fora": 47435,
+    "bbox": [
+     900,
+     210,
+     1110,
+     532
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "topo"
+    ],
+    "passa": {
+     "esq": 207,
+     "dir": 55,
+     "topo": 45,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 125,
+     "dir": 67,
+     "topo": 114
+    },
+    "comp_inteiro": [
+     693,
+     165,
+     1165,
+     532
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      210,
+      900,
+      570
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 654,
+    "fora": 47435,
+    "bbox": [
+     1086,
+     421,
+     1110,
+     471
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      210,
+      900,
+      570
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_esqueleto.jpg",
+  "caixa": [
+   1110,
+   210,
+   1376,
+   570
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "stage8.py",
+    370
+   ],
+   [
+    "stage8.py",
+    317
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 4260,
+    "fora": 87463,
+    "bbox": [
+     1110,
+     270,
+     1165,
+     450
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      690,
+      210,
+      900,
+      570
+     ],
+     [
+      900,
+      210,
+      1110,
+      570
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bombardiro.jpg",
+  "caixa": [
+   8,
+   438,
+   492,
+   690
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1804
+   ],
+   [
+    "stage8.py",
+    491
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 56059,
+    "fora": 2744,
+    "bbox": [
+     27,
+     469,
+     477,
+     690
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 62
+    },
+    "corte_px": {
+     "base": 64
+    },
+    "comp_inteiro": [
+     27,
+     469,
+     477,
+     752
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_bombardiro.jpg",
+  "caixa": [
+   496,
+   376,
+   944,
+   700
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1804
+   ],
+   [
+    "stage8.py",
+    491
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 61112,
+    "fora": 183,
+    "bbox": [
+     524,
+     413,
+     924,
+     700
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 6
+    },
+    "corte_px": {
+     "base": 64
+    },
+    "comp_inteiro": [
+     524,
+     413,
+     924,
+     706
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 452,
+    "fora": 1412,
+    "bbox": [
+     653,
+     677,
+     695,
+     700
+    ],
+    "borda": [
+     "base"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_valtz.jpg",
+  "caixa": [
+   300,
+   398,
+   580,
+   756
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1815
+   ],
+   [
+    "stage8.py",
+    517
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 49128,
+    "fora": 17650,
+    "bbox": [
+     320,
+     418,
+     580,
+     739
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 168,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 63
+    },
+    "comp_inteiro": [
+     320,
+     418,
+     748,
+     739
+    ],
+    "de_outra_caixa": [
+     [
+      566,
+      456,
+      760,
+      612
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/pos_valtz.jpg",
+  "caixa": [
+   566,
+   456,
+   760,
+   612
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1815
+   ],
+   [
+    "stage8.py",
+    525
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 391,
+    "fora": 48310,
+    "bbox": [
+     566,
+     456,
+     597,
+     506
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      300,
+      398,
+      580,
+      756
+     ]
+    ]
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 18077,
+    "fora": 48310,
+    "bbox": [
+     566,
+     460,
+     748,
+     612
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 246,
+     "dir": 0,
+     "topo": 38,
+     "base": 127
+    },
+    "corte_px": {
+     "esq": 47,
+     "base": 7
+    },
+    "comp_inteiro": [
+     320,
+     418,
+     748,
+     739
+    ],
+    "de_outra_caixa": [
+     [
+      300,
+      398,
+      580,
+      756
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_a.jpg",
+  "caixa": [
+   232,
+   56,
+   604,
+   400
+  ],
+  "excl": [
+   [
+    290,
+    330,
+    520,
+    400
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1619,
+    "fora": 55211,
+    "bbox": [
+     544,
+     363,
+     604,
+     400
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      196,
+      328,
+      752,
+      704
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_a.jpg",
+  "caixa": [
+   196,
+   328,
+   752,
+   704
+  ],
+  "excl": [
+   [
+    300,
+    320,
+    600,
+    400
+   ]
+  ],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 913,
+    "fora": 42630,
+    "bbox": [
+     196,
+     328,
+     230,
+     388
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      26,
+      44,
+      252,
+      512
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 163,
+    "fora": 42630,
+    "bbox": [
+     196,
+     397,
+     203,
+     431
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      26,
+      44,
+      252,
+      512
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_a.jpg",
+  "caixa": [
+   676,
+   6,
+   934,
+   654
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 152,
+    "fora": 11,
+    "bbox": [
+     922,
+     154,
+     934,
+     167
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 348,
+    "fora": 457,
+    "bbox": [
+     919,
+     312,
+     934,
+     345
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 265,
+    "fora": 54958,
+    "bbox": [
+     676,
+     548,
+     687,
+     588
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      196,
+      328,
+      752,
+      704
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1578,
+    "fora": 54958,
+    "bbox": [
+     676,
+     604,
+     734,
+     654
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      196,
+      328,
+      752,
+      704
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_a.jpg",
+  "caixa": [
+   900,
+   226,
+   1172,
+   624
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 526,
+    "fora": 37197,
+    "bbox": [
+     900,
+     226,
+     912,
+     306
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      676,
+      6,
+      934,
+      654
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 33888,
+    "fora": 46,
+    "bbox": [
+     928,
+     252,
+     1153,
+     624
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 4
+    },
+    "corte_px": {
+     "base": 16
+    },
+    "comp_inteiro": [
+     928,
+     252,
+     1153,
+     628
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 344,
+    "fora": 187,
+    "bbox": [
+     1155,
+     535,
+     1172,
+     562
+    ],
+    "borda": [
+     "dir"
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 837,
+    "fora": 93,
+    "bbox": [
+     1128,
+     595,
+     1164,
+     624
+    ],
+    "borda": [
+     "base"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_a.jpg",
+  "caixa": [
+   1040,
+   336,
+   1366,
+   712
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 13834,
+    "fora": 20100,
+    "bbox": [
+     1040,
+     336,
+     1153,
+     608
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "passa": {
+     "esq": 112,
+     "dir": 0,
+     "topo": 84,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 202,
+     "topo": 42
+    },
+    "comp_inteiro": [
+     928,
+     252,
+     1153,
+     628
+    ],
+    "de_outra_caixa": [
+     [
+      900,
+      226,
+      1172,
+      624
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_b.jpg",
+  "caixa": [
+   236,
+   140,
+   452,
+   602
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 48483,
+    "fora": 3809,
+    "bbox": [
+     236,
+     197,
+     443,
+     602
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 4,
+     "dir": 0,
+     "topo": 0,
+     "base": 23
+    },
+    "corte_px": {
+     "esq": 8,
+     "base": 143
+    },
+    "comp_inteiro": [
+     232,
+     197,
+     443,
+     625
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_b.jpg",
+  "caixa": [
+   448,
+   140,
+   790,
+   602
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 3104,
+    "fora": 52419,
+    "bbox": [
+     753,
+     140,
+     790,
+     276
+    ],
+    "borda": [
+     "dir",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      770,
+      56,
+      972,
+      602
+     ]
+    ]
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 56450,
+    "fora": 52419,
+    "bbox": [
+     455,
+     205,
+     790,
+     602
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 194,
+     "topo": 17,
+     "base": 23
+    },
+    "corte_px": {
+     "dir": 13,
+     "base": 159
+    },
+    "comp_inteiro": [
+     455,
+     123,
+     984,
+     625
+    ],
+    "de_outra_caixa": [
+     [
+      770,
+      56,
+      972,
+      602
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_b.jpg",
+  "caixa": [
+   770,
+   56,
+   972,
+   602
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 46920,
+    "fora": 64722,
+    "bbox": [
+     770,
+     123,
+     972,
+     602
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 315,
+     "dir": 12,
+     "topo": 0,
+     "base": 23
+    },
+    "corte_px": {
+     "esq": 88,
+     "dir": 75,
+     "base": 129
+    },
+    "comp_inteiro": [
+     455,
+     123,
+     984,
+     625
+    ],
+    "de_outra_caixa": [
+     [
+      448,
+      140,
+      790,
+      602
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 196,
+    "fora": 64722,
+    "bbox": [
+     770,
+     289,
+     786,
+     316
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      448,
+      140,
+      790,
+      602
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_b.jpg",
+  "caixa": [
+   958,
+   176,
+   1176,
+   602
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1338,
+    "fora": 110635,
+    "bbox": [
+     958,
+     176,
+     984,
+     296
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      448,
+      140,
+      790,
+      602
+     ],
+     [
+      770,
+      56,
+      972,
+      602
+     ]
+    ]
+   },
+   {
+    "tipo": "corte_reto",
+    "area": 36098,
+    "fora": 2646,
+    "bbox": [
+     970,
+     199,
+     1174,
+     602
+    ],
+    "borda": [
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 23
+    },
+    "corte_px": {
+     "base": 92
+    },
+    "comp_inteiro": [
+     970,
+     199,
+     1174,
+     625
+    ],
+    "de_outra_caixa": []
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 318,
+    "fora": 28908,
+    "bbox": [
+     1142,
+     586,
+     1176,
+     602
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "de_outra_caixa": [
+     [
+      1116,
+      340,
+      1376,
+      640
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/virus_b.jpg",
+  "caixa": [
+   1116,
+   340,
+   1376,
+   640
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1817
+   ],
+   [
+    "stage8.py",
+    541
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 2150,
+    "fora": 35464,
+    "bbox": [
+     1116,
+     340,
+     1174,
+     437
+    ],
+    "borda": [
+     "esq",
+     "topo"
+    ],
+    "de_outra_caixa": [
+     [
+      958,
+      176,
+      1176,
+      602
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1130,
+    "fora": 35464,
+    "bbox": [
+     1116,
+     437,
+     1139,
+     517
+    ],
+    "borda": [
+     "esq"
+    ],
+    "de_outra_caixa": [
+     [
+      958,
+      176,
+      1176,
+      602
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_luta_a.jpg",
+  "caixa": [
+   336,
+   416,
+   586,
+   756
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1821
+   ],
+   [
+    "stage8.py",
+    574
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 33508,
+    "fora": 24627,
+    "bbox": [
+     340,
+     443,
+     586,
+     741
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 192,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 64
+    },
+    "comp_inteiro": [
+     340,
+     443,
+     778,
+     741
+    ],
+    "de_outra_caixa": [
+     [
+      574,
+      446,
+      786,
+      620
+     ]
+    ]
+   },
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 306,
+    "fora": 291,
+    "bbox": [
+     552,
+     448,
+     586,
+     466
+    ],
+    "borda": [
+     "dir"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_luta_a.jpg",
+  "caixa": [
+   574,
+   446,
+   786,
+   620
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1828
+   ],
+   [
+    "stage8.py",
+    585
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_solto_na_borda",
+    "area": 425,
+    "fora": 172,
+    "bbox": [
+     574,
+     451,
+     618,
+     479
+    ],
+    "borda": [
+     "esq"
+    ]
+   },
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 23775,
+    "fora": 34456,
+    "bbox": [
+     574,
+     454,
+     778,
+     620
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 234,
+     "dir": 0,
+     "topo": 3,
+     "base": 121
+    },
+    "corte_px": {
+     "esq": 54,
+     "base": 137
+    },
+    "comp_inteiro": [
+     340,
+     443,
+     778,
+     741
+    ],
+    "de_outra_caixa": [
+     [
+      336,
+      416,
+      586,
+      756
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_luta_d.jpg",
+  "caixa": [
+   640,
+   400,
+   1010,
+   760
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 593,
+    "fora": 26494,
+    "bbox": [
+     988,
+     701,
+     1010,
+     736
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_combo.jpg",
+  "caixa": [
+   740,
+   430,
+   1080,
+   760
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 37187,
+    "fora": 397,
+    "bbox": [
+     771,
+     472,
+     1080,
+     741
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 16,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 31
+    },
+    "comp_inteiro": [
+     771,
+     472,
+     1096,
+     741
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_poses.jpg",
+  "caixa": [
+   1100,
+   20,
+   1376,
+   768
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 93043,
+    "fora": 1037,
+    "bbox": [
+     1100,
+     56,
+     1376,
+     735
+    ],
+    "borda": [
+     "esq"
+    ],
+    "passa": {
+     "esq": 38,
+     "dir": 0,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "esq": 53
+    },
+    "comp_inteiro": [
+     1062,
+     56,
+     1376,
+     735
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_poses.jpg",
+  "caixa": [
+   825,
+   20,
+   1100,
+   768
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "pedaco_vizinho",
+    "area": 1037,
+    "fora": 93043,
+    "bbox": [
+     1062,
+     223,
+     1100,
+     273
+    ],
+    "borda": [
+     "dir"
+    ],
+    "de_outra_caixa": [
+     [
+      1100,
+      20,
+      1376,
+      768
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_poses.jpg",
+  "caixa": [
+   275,
+   20,
+   550,
+   768
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 96627,
+    "fora": 773,
+    "bbox": [
+     300,
+     56,
+     550,
+     735
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 27,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 47
+    },
+    "comp_inteiro": [
+     300,
+     56,
+     577,
+     735
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/mae_poses.jpg",
+  "caixa": [
+   60,
+   40,
+   210,
+   210
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    653
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 20530,
+    "fora": 74449,
+    "bbox": [
+     60,
+     56,
+     210,
+     210
+    ],
+    "borda": [
+     "esq",
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 24,
+     "dir": 29,
+     "topo": 0,
+     "base": 525
+    },
+    "corte_px": {
+     "esq": 34,
+     "dir": 71,
+     "base": 148
+    },
+    "comp_inteiro": [
+     36,
+     56,
+     239,
+     735
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/icones_pais.jpg",
+  "caixa": [
+   60,
+   70,
+   662,
+   694
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    657
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 371223,
+    "fora": 1100,
+    "bbox": [
+     60,
+     71,
+     658,
+     694
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 1,
+     "dir": 0,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 565,
+     "base": 546
+    },
+    "comp_inteiro": [
+     59,
+     71,
+     658,
+     695
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/icones_pais.jpg",
+  "caixa": [
+   718,
+   70,
+   1320,
+   694
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    657
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 371803,
+    "fora": 521,
+    "bbox": [
+     718,
+     71,
+     1317,
+     694
+    ],
+    "borda": [
+     "esq",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 0,
+     "topo": 0,
+     "base": 1
+    },
+    "corte_px": {
+     "esq": 557,
+     "base": 546
+    },
+    "comp_inteiro": [
+     718,
+     71,
+     1317,
+     695
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/../f1/valtz.jpg",
+  "caixa": [
+   300,
+   398,
+   580,
+   756
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    637
+   ],
+   [
+    "stage8.py",
+    237
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "corte_reto",
+    "area": 38647,
+    "fora": 15542,
+    "bbox": [
+     349,
+     418,
+     580,
+     738
+    ],
+    "borda": [
+     "dir"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 168,
+     "topo": 0,
+     "base": 0
+    },
+    "corte_px": {
+     "dir": 47
+    },
+    "comp_inteiro": [
+     349,
+     418,
+     748,
+     738
+    ],
+    "de_outra_caixa": []
+   }
+  ]
+ },
+ {
+  "folha": "ref/f8/../f1/valtz.jpg",
+  "caixa": [
+   80,
+   10,
+   210,
+   120
+  ],
+  "excl": [],
+  "fn": "cut_clip",
+  "chamador": [
+   [
+    "build_snes.py",
+    1844
+   ],
+   [
+    "stage8.py",
+    653
+   ]
+  ],
+  "problemas": [
+   {
+    "tipo": "grudado_em_outra_pose",
+    "area": 5281,
+    "fora": 30052,
+    "bbox": [
+     124,
+     31,
+     210,
+     120
+    ],
+    "borda": [
+     "dir",
+     "base"
+    ],
+    "passa": {
+     "esq": 0,
+     "dir": 46,
+     "topo": 0,
+     "base": 253
+    },
+    "corte_px": {
+     "dir": 51,
+     "base": 68
+    },
+    "comp_inteiro": [
+     85,
+     31,
+     256,
+     373
+    ],
+    "de_outra_caixa": [
+     [
+      14,
+      0,
+      312,
+      392
+     ]
+    ]
+   }
+  ]
+ }
+]

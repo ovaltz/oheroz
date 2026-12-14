@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.obj
+*.ps
+oheroz-snes/linkfile
+revisao/teste/*.bin
+revisao/teste/rom_*/
+revisao/teste/rom_fix/
+revisao/teste/shots/
+revisao/teste/sys/
+*.log
+oheroz_polimento_*.sfc
+oheroz_final_candidata.sfc
+oheroz_v0.34_candidata.sfc
+oheroz_aura.sfc

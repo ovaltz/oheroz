@@ -1,0 +1,13 @@
+area  1 Cidade                 letra    x=1010 y= 72  pulo simples: SIM  pulo duplo: SIM
+area  3 Escola patio           coracao  x= 300 y= 20  pulo simples: nao  pulo duplo: SIM
+area  3 Escola patio           letra    x=1232 y= 26  pulo simples: SIM  pulo duplo: SIM
+area  7 Praia areia            coracao  x=1210 y= 20  pulo simples: SIM  pulo duplo: SIM
+area  7 Praia areia            letra    x= 944 y= 64  pulo simples: SIM  pulo duplo: SIM
+area 11 Shopping praca         coracao  x= 900 y= 20  pulo simples: SIM  pulo duplo: SIM
+area 11 Shopping praca         letra    x= 272 y= 56  pulo simples: SIM  pulo duplo: SIM
+area 14 Parque entrada         coracao  x= 700 y= 20  pulo simples: nao  pulo duplo: SIM
+area 15 Parque trilha triciclo letra    x= 980 y= 80  pulo simples: SIM  pulo duplo: SIM
+area 18 Minecraft superficie   coracao  x=1500 y= 20  pulo simples: SIM  pulo duplo: SIM
+area 18 Minecraft superficie   letra    x= 688 y= 26  pulo simples: SIM  pulo duplo: SIM
+arco simples: pes sobem de 176 ate 99 (77 px), 41 quadros no ar, 82 px de distancia andando
+arco duplo (2o pulo no quadro 20): pes sobem de 176 ate 48 (128 px), 60 quadros no ar, 120 px de distancia andando

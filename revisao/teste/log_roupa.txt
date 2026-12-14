@@ -1,0 +1,13 @@
+na fase {'phase': 1, 'cur_stage': 2, 'cur_area': 2, 'px': 768, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 36, 'et_state': 6, 'say_on': 21845, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0} outfit 0
+R 0 outfit 1 tf_t 0
+R 1 outfit 2 tf_t 0
+R 2 outfit 3 tf_t 0
+R 3 outfit 4 tf_t 0
+R 4 outfit 5 tf_t 0
+R 5 outfit 0 tf_t 0
+R 6 outfit 1 tf_t 0
+L outfit 0
+no ar -> outfit 1
+menu {'phase': 1, 'cur_stage': 2, 'cur_area': 2, 'px': 768, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 36, 'et_state': 6, 'say_on': 21845, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+apos menu outfit 1
+apos voltar {'phase': 1, 'cur_stage': 2, 'cur_area': 2, 'px': 768, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 36, 'et_state': 6, 'say_on': 21845, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}

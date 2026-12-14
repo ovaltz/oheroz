@@ -1,0 +1,3 @@
+  f1 {'phase': 40, 'cur_stage': 1, 'cur_area': 1, 'px': 640, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 0, 'et_state': -200, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+== fase mudou para 40 em 1 {'phase': 40, 'cur_stage': 1, 'cur_area': 1, 'px': 640, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 0, 'et_state': -200, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0}
+fim 1 {'phase': 40, 'cur_stage': 1, 'cur_area': 1, 'px': 640, 'py': 2048, 'p_hp': 16, 'p_lives': 3, 'et_hp': 0, 'et_state': -200, 'say_on': 0, 'in_room': 0, 'cam_x': 0, 'checkpoint': 0} freezes []

@@ -1,0 +1,3 @@
+codigo 2268252156 beaten 0xb outfits 0x17 fin_done 0
+sel_outfit 1 (2 = pirata)
+Map_LoROMMap
