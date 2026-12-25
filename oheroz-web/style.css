@@ -51,7 +51,7 @@ b,h1,h2,strong{font-weight:400}
 #ui .back{justify-self:start;background:#2a1a52;border-radius:.4em;padding:.4em 1.2em;font-size:1.15em}
 #res{text-align:center;justify-items:center}#res .big{font-size:3em;color:var(--or)}
 /* toque */
-#pad{position:absolute;inset:0;display:none}.touch #pad{display:block}.cine #pad,.menuon #pad,.falando #pad,.menuon #dlg,.menuon #prompt,.menuon #zone{display:none}#pad .nao{opacity:.35}
+#pad{position:absolute;inset:0;display:none}.touch #pad{display:block}.cine #pad,.menuon #pad,.falando #pad,.menuon #dlg,.menuon #prompt,.menuon #zone{display:none}#pad .nao{display:none}
 #ui #pad button{position:absolute;border-radius:50%;background:#1a103099;border:.14em solid #ffffff3d;display:grid;place-items:center;font-size:1.15em;touch-action:none}#ui #pad button.on{background:#ff4f86b0;border-color:#fff}
 #pad svg{width:46%;height:46%;fill:#fff}
 @media (max-height:520px){html,body{font-size:calc(var(--u)*1.95)}#dlg{top:1em}#tip{bottom:auto;top:24%}}

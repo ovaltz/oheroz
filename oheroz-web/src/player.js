@@ -56,9 +56,9 @@ export class Player {
       this.anims(dt); return;
     }
     // carregar o soco (segurando)
-    if (dn('attack') && !this.wl) { if (this.ch > 0 || this.held > .16) { const o = this.ch; this.ch += dt; if (o < .5 && this.ch >= .5) this.chFx(1); if (o < 1.15 && this.ch >= 1.15) this.chFx(2); } this.held = (this.held || 0) + dt; }
+    if (dn('attack') && !this.wl && this.has('charge')) { if (this.ch > 0 || this.held > .16) { const o = this.ch; this.ch += dt; if (o < .5 && this.ch >= .5) this.chFx(1); if (o < 1.15 && this.ch >= 1.15) this.chFx(2); } this.held = (this.held || 0) + dt; }
     else { if (this.ch >= .5) { this.blast(this.ch >= 1.15 ? 2 : 1); this.ch = 0; this.held = 0; this.anims(dt); return; } this.ch = 0; this.held = 0; }
-    if (hit('attack')) { this.held = 0; if (!this.ground && dn('down')) { this.set('pound'); this.wl = 0; g.audio.sfx('pulo', { rate: .7 }); this.anims(dt); return; } if (this.wl) { this.face = -this.wl; } this.next(ax); this.anims(dt); return; }
+    if (hit('attack')) { this.held = 0; if (!this.ground && dn('down') && this.has('pound')) { this.set('pound'); this.wl = 0; g.audio.sfx('pulo', { rate: .7 }); this.anims(dt); return; } if (this.wl) { this.face = -this.wl; } this.next(ax); this.anims(dt); return; }
     // andar
     const sp = this.ch > .1 ? RUN * .62 : RUN; const pushing = this.lock > 0;
     if (!pushing) { const acc = this.ground ? (ax && sign(ax) !== sign(this.vx) && Math.abs(this.vx) > 60 ? 4200 : 2700) : 2100; if (ax) this.vx = approach(this.vx, ax * sp, (Math.abs(this.vx) > sp && sign(this.vx) === ax ? 700 : acc) * dt); else this.vx = approach(this.vx, 0, (this.ground ? 3300 : 1100) * dt); }
@@ -73,7 +73,7 @@ export class Player {
     }
     if (ctl && I.up('jump') && this.vy < -260 && this.st !== 'hurt') this.vy *= .48;
     // parede
-    const wl = !this.ground && this.vy > -80 && this.wall && ax === this.wall && !this.wq?.one && this.wq?.h > 90 ? this.wall : 0;
+    const wl = this.has('wall') && !this.ground && this.vy > -80 && this.wall && ax === this.wall && !this.wq?.one && this.wq?.h > 90 ? this.wall : 0;
     if (wl && !this.wl) { this.vy = Math.min(this.vy, 60); this.dj = 0; this.ad = 1; } this.wl = wl;
     this.vy += (this.vy < 0 ? GUP : GDN) * (Math.abs(this.vy) < 90 && dn('jump') ? .55 : 1) * dt; this.vy = Math.min(this.vy, wl ? 165 : VMAX);
     if (wl && Math.random() < dt * 24) g.fx.dust(this.x + wl * 20, this.y - 20, 1, -wl);
@@ -122,7 +122,7 @@ export class Player {
       case 'run': return 'run' + ((this.ph | 0) % 4); case 'jump': return this.t < .06 ? 'kneel' : 'jump'; case 'leap': return 'leap'; case 'spin': return 'tuck'; case 'fall': return this.vy > 700 ? 'knock' : 'jump'; case 'land': return 'kneel'; case 'land2': return 'sweep0'; case 'wall': return 'leap'; case 'dash': return 'dash'; case 'pound': return this.t < .16 ? 'tuck' : 'sweep0'; case 'hurt': return t < .12 ? 'hurt' : 'knock';
       case 'dead': return this.ground ? 'ko' : 'knock'; case 'dance': { const s = [0, 1, 2, 1][(t * 3.3 | 0) % 4]; return 'dance' + s; } case 'atk': { const A = this.atk; if (!A) return 'idle'; return A.f.length > 1 && this.at < A.a ? A.f[0] : A.f[A.f.length - 1]; }
     }
-    if (this.ch > .12) return 'aura' + Math.min(5, this.ch * 7 | 0); if (this.idle > 9 && this.idle % 9 < 2.2) return 'aura' + [2, 3, 4, 5, 5, 4, 3, 2][this.idle % 9 / 2.2 * 8 | 0]; return 'idle';
+    if (this.ch > .12) return 'aura' + Math.min(5, this.ch * 7 | 0); if (this.has('charge') && this.idle > 9 && this.idle % 9 < 2.2) return 'aura' + [2, 3, 4, 5, 5, 4, 3, 2][this.idle % 9 / 2.2 * 8 | 0]; return 'idle';
   }
   drawOpt() {
     const o = { flip: this.face < 0, sx: this.sqx, sy: this.sqy, skew: this.lean, bend: this.bend, rim: .9 }; const t = this.g.time;

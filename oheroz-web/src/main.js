@@ -10,14 +10,14 @@ import { UI } from './ui.js';
 import { clamp, lerp, damp, rnd, sign } from './util.js';
 
 const SAVE = 'oheroz-web-1', VH = 720, DT = 1 / 120;
-const fresh = () => ({ got: {}, ab: { dash: 0, djump: 0 }, cp: null, seen: {}, max: 10, cups: 0, cats: 0, time: 0, deaths: 0, map: {}, opt: { mus: .7, sfx: .85, shake: 1, q: 'auto' } });
+const fresh = () => ({ got: {}, v: 2, ab: { charge: 0, dash: 0, djump: 0, wall: 0, pound: 0 }, cp: null, seen: {}, max: 10, cups: 0, cats: 0, time: 0, deaths: 0, map: {}, opt: { mus: .7, sfx: .85, shake: 1, q: 'auto' } });
 
 class Game {
   constructor(cv) {
     this.G = new GL(cv); this.input = new Input(); this.audio = new Audio2(); this.fx = new FX(); this.save = this.load(); this.ui = new UI(this); this.time = 0; this.acc = 0; this.shots = []; this.foes = []; this.ents = []; this.actors = []; this.scene = null; this.state = 'title'; this.stopT = 0; this.slow = 1; this.sh = 0; this.fade = 1; this.fl = 0; this.hurtFx = 0; this.kills = 0; this.amb = [1, .9, 1.05]; this.cam = new Cam(this); this.rain = []; this.q = 1; this.fps = 60;
     this.audio.volumes(this.save.opt.mus, this.save.opt.sfx);
   }
-  load() { try { const s = JSON.parse(localStorage.getItem(SAVE)); if (s) return { ...fresh(), ...s, opt: { ...fresh().opt, ...s.opt } }; } catch {} return fresh(); }
+  load() { try { const s = JSON.parse(localStorage.getItem(SAVE)); if (s) { if (s.v !== 2) { s.v = 2; s.ab = {}; if (s.got) delete s.got.bau_dash; } return { ...fresh(), ...s, ab: { ...fresh().ab, ...s.ab }, opt: { ...fresh().opt, ...s.opt } }; } } catch {} return fresh(); }
   store() { try { localStorage.setItem(SAVE, JSON.stringify(this.save)); } catch {} }
   get hasSave() { return !!this.save.got.intro; }
   // ---------------------------------------------------------------- começo
@@ -45,6 +45,7 @@ class Game {
     const set = h.set || new Set(); let any = false;
     for (const f of this.foes) { if (f.dead || set.has(f) || f.st === 'ko') continue; const fb = { x: f.x - f.hw - 6, y: (f instanceof Object && f.ph !== undefined && f.sc === .5 ? f.y - 60 : f.y - f.h), w: f.hw * 2 + 12, h: f.h }; if (!overlap(b, fb)) continue; set.add(f); const kx = h.kx || (h.from ? sign(f.x - h.from.x) * 260 : rnd(-1, 1) * 200); const hh = { ...h, kx: h.from && h.kx > 0 && !h.atk ? Math.abs(h.kx) * sign(f.x - h.from.x) : kx }; if (f.onHit(hh)) { any = true; const hx = clamp((b.x + b.w / 2 + f.x) / 2, fb.x, fb.x + fb.w), hy = clamp(b.y + b.h / 2, fb.y + 10, fb.y + fb.h - 6); this.fx.hit(hx, hy, h.big ? 1.25 : .85); this.input.rumble(h.big ? .5 : .25, .3, 90); if (h.from && !h.from.ground && h.atk) { h.from.vy = Math.min(h.from.vy, -240); h.from.ad = 1; } } }
     for (const s of this.shots) if (!s.mine && (s.kind === 'ray' || s.kind === 'bomb') && !s.dead && h.atk && overlap(b, { x: s.x - s.r, y: s.y - s.r, w: s.r * 2, h: s.r * 2 })) { s.mine = true; s.set = new Set(); s.vx = h.from.face * (s.kind === 'ray' ? 760 : 620); s.vy = s.kind === 'bomb' ? -260 : 0; s.t = 0; s.d = 3; s.life = 2; any = true; this.stop(.07); this.shake(6, .15); this.fx.shock(s.x, s.y, 90); this.audio.sfx('checkpoint', { rate: 1.6, vol: .6 }); }   // rebater
+    if (h.from && h.atk) for (const q of this.world.near(b.x, b.x + b.w)) if (q.punch && !q.gone && !set.has(q) && overlap(b, q)) { set.add(q); any = true; const hx = this.player.face > 0 ? q.x : q.x + q.w, hy = this.player.y - 62; if (--q.punch <= 0) { this.breakWall(q, this.player.face); continue; } this.fx.hit(hx, hy, .9); this.fx.debris(hx, hy, 9, [.36, .32, .34], 380); this.fx.smoke(hx, hy, 2, [.35, .3, .4], 22); this.stop(.05); this.shake(6, .16); this.audio.sfx('acerta_inimigo', { rate: .7 }); this.input.rumble(.4, .3, 90); }   // parede fraca: quebra na pancada
     if (h.from && set.size === 0 && h.atk) for (const q of this.world.near(b.x, b.x + b.w)) if (q.crack && overlap(b, q) && !q.tk) { q.tk = .4; this.fx.anim(['ic_tink'], clamp(this.player.x + this.player.face * 40, q.x, q.x + q.w), this.player.y - 60, { l: .18, s: .7 }); this.audio.sfx('texto_bipe', { rate: 1.7 }); setTimeout(() => q.tk = 0, 400); }
     return any;
   }

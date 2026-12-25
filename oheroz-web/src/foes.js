@@ -85,8 +85,8 @@ export class Alien extends Foe {
 
 // ------------------------------------------------------------------ chefe
 export class BossET extends Foe {
-  constructor(g, x, y, arena) { super(g, x, y, { hp: 46, sc: 1.32, h: 160, hw: 34, dmg: 1, heavy: true, boss: true, arena }); this.set('wait'); this.name = 'ET LADRÃO'; this.q = []; this.ph2 = false; }
-  onHit(h) { if (this.st === 'wait' || this.st === 'intro') return false; if (this.st === 'roar') { this.g.fx.anim(['ic_tink'], this.x, this.y - 100, { l: .2, s: .8 }); this.g.audio.sfx('texto_bipe', { rate: 1.8 }); return true; } const ok = super.onHit({ ...h, kx: h.kx * .22, ky: 0 }); this.g.ui.boss(this); if (this.hp > 0 && !this.ph2 && this.hp <= this.max * .5) { this.ph2 = true; this.set('roar'); this.vx = 0; this.g.shake(14, .6); this.g.audio.sfx('glitch'); } return ok; }
+  constructor(g, x, y, arena) { super(g, x, y, { hp: 36, sc: 1.32, h: 160, hw: 34, dmg: 1, heavy: true, boss: true, arena }); this.set('wait'); this.name = 'ET LADRÃO'; this.q = []; this.ph2 = false; }
+  onHit(h) { if (this.st === 'wait' || this.st === 'intro') return false; if (this.st === 'roar') { this.g.fx.anim(['ic_tink'], this.x, this.y - 100, { l: .2, s: .8 }); this.g.audio.sfx('texto_bipe', { rate: 1.8 }); return true; } const ok = super.onHit({ ...h, kx: h.kx * .22, ky: 0 }); this.g.ui.boss(this); if (this.hp > 0 && !this.ph2 && this.hp <= this.max * .5) { this.ph2 = true; this.set('roar'); this.g.drop(this.x, this.y - 120, 'choco'); this.vx = 0; this.g.shake(14, .6); this.g.audio.sfx('glitch'); } return ok; }
   kill(h) { this.set('ko'); this.vx = sign(h.kx) * 260; this.vy = -640; this.ground = false; this.hp = 0; this.g.bossDown(this); }
   next() { const g = this.g; if (!this.q.length) { this.q = this.ph2 ? ['shoot3', 'jump', 'beam', 'dash', 'jump', 'shoot3', 'bombs'] : ['shoot', 'jump', 'dash', 'shoot', 'bombs']; if (Math.random() < .5) this.q.reverse(); } this.set(this.q.shift()); this.n = 0; this.face = sign(g.player.x - this.x); }
   update(dt) {
@@ -100,7 +100,7 @@ export class BossET extends Foe {
     else if (this.st === 'stun') { this.vx = damp(this.vx, 0, 3, dt); if (this.t > 1.3) this.set('rest'); }
     else if (this.st === 'bombs') { this.vx = damp(this.vx, 0, 9, dt); if (t > .5 + this.n * .2 && this.n < (this.ph2 ? 7 : 5)) { const k = this.n++, w = A.x1 - A.x0; g.shots.push({ kind: 'bomb', x: clamp(k % 2 ? p.x + rnd(-60, 60) : A.x0 + 60 + rnd(w - 120), A.x0 + 40, A.x1 - 40), y: A.top, vx: 0, vy: 160, r: 18, d: 1, t: 0, life: 5, mark: 1 }); } if (t > 2.4) this.set('rest'); }
     else if (this.st === 'beam') { this.vx = damp(this.vx, 0, 9, dt); if (!this.n && this.t > .4) { this.n = 1; const s = p.x > (A.x0 + A.x1) / 2 ? 1 : -1; g.shots.push({ kind: 'beam', x: s > 0 ? A.x0 - 30 : A.x1 + 30, y: 0, vx: s * 330, vy: 0, r: 52, d: 1, t: 0, life: (A.x1 - A.x0 + 60) / 330, y0: A.top - 160 }); g.audio.sfx('holograma', { rate: .7 }); } if (this.t > 2.2) this.set('rest'); }
-    W.move(this, dt); this.x = clamp(this.x, A.x0 + 40, A.x1 - 40); if (this.st !== 'ko' && this.st !== 'wait' && this.st !== 'stun') this.touch(); this.stepA = (this.stepA || 0) + Math.abs(this.vx) * dt / 60;
+    W.move(this, dt); this.x = clamp(this.x, A.x0 + 40, A.x1 - 40); if (!['ko', 'wait', 'stun', 'rest', 'roar'].includes(this.st)) this.touch(); this.stepA = (this.stepA || 0) + Math.abs(this.vx) * dt / 60;
   }
   light(L) { if (this.st === 'roar' || this.ph2) L.push({ x: this.x, y: this.y - 80, r: 260, c: [1, .35, .3], i: .5 }); }
   draw(G, a) {

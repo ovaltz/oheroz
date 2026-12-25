@@ -51,11 +51,11 @@ export function buildCity(g) {
   prop('ponto', 2480, { y: -4 }); top(2345, 2622, -192); L(2480, -120, 200, COOL, .35);
   const p2 = predio(2640, 1, 2, { f: 1, c: [1, .92, .86] });
   rope(2016, 2330, p1.top + 250); rope(2350, 2630, p2.top + 30); cups(2110, p1.top + 200, 2230, p1.top + 200, 2490, p2.top - 20);
-  brick(1772, p1.top - 210, 74, 210, { cap: 1 }); brick(1940, p1.top - 330, 60, 250, { cap: 1, legs: 80 }); cups(1806, p1.top - 246, 1970, p1.top - 366); D('varal', 1890, p1.top - 2, { sc: .62 });
+  brick(1772, p1.top - 160, 74, 160, { cap: 1 }); brick(1940, p1.top - 310, 60, 230, { cap: 1, legs: 80 }); cups(1806, p1.top - 196, 1970, p1.top - 346); D('varal', 1890, p1.top - 2, { sc: .62 });
   // ================================================= C. Pracinha e bueiro
   add(new Totem(g, CPS.praca.x + 60, 0, 'praca', CPS.praca.n)); prop('carrinho', 3130); L(3130, -150, 180, WARM, .5);
   D('mural', 3330, B, {}); poste(3010); D('arvore', 3800, -14, { z: 0 }); D('arvore', 2790 + 280, -20, { z: -1, sc: .8, c: [.8, .8, 1] });
-  add(new Npc(g, 3240, 0, 'kid0', [[['menino', 'Dante! Um ET passou correndo com um pote de macarrão na cabeça!'], ['dante_bravo', 'Esse macarrão é MEU!'], ['menino', 'Ele foi pra lá do buraco da obra. Mas pular aquilo... só se você fosse muito rápido.'], ['menino', 'Dizem que tem um baú brilhando lá embaixo, no bueiro.']], [['menino', 'O bueiro é logo ali. Eu que não desço!']]], { flip: false }));
+  add(new Npc(g, 3240, 0, 'kid0', [[['menino', 'Dante! Um ET passou correndo com um pote de macarrão na cabeça!'], ['dante_bravo', 'Esse macarrão é MEU!'], ['menino', 'Ele voou por cima do muro da obra. Por ali ninguém passa!'], ['menino', 'Mas dizem que o bueiro sai do outro lado...']], [['menino', 'O bueiro é logo ali. Eu que não desço!']]], { flip: false }));
   D('muro_tijolo', 3950, B, {}); const p3 = predio(4090, 1, 3, { off: '01,0g', c: [.9, .95, 1.1] }); poste(4040); D('sobrado', 4478, B, { e: 1.9 }); L(4400, -330, 200, WARM, .6); L(4540, -120, 200, WARM, .5); top(4418, 4600, -190 - 24 - 17);
   prop('caixotes', 4010); W.solid(3952, -150, 116, 150, { prop: 1 }); cups(3800, -330, 4210, -260, 4210, p3.top - 40, 4500, -270);
   // galeria: x 2560..4930, teto 330, piso 640
@@ -63,24 +63,25 @@ export function buildCity(g) {
   stone(2300, 300, 1170, 34); stone(3610, 300, 1090, 34); stone(2300, 334, 240, 520); stone(3440, 0, 30, 334, { shaft: 1 }); stone(3610, 0, 30, 334, { shaft: 1 });
   W.back.push([3470, 0, 140, 334, 't_tijolo', [.34, .38, .55]]);
   stone(2540, 560, 330, 300); stone(2870, 600, 130, 260); stone(3000, 640, 700, 220); stone(3700, 760, 220, 100); stone(3920, 640, 380, 220); stone(4300, 640, 720, 220); stone(5020, 0, 72, 860); stone(4632, 170, 258, 164);
-  W.plat(3480, 470, 70, { plank: 1 }); W.plat(3545, 330, 56, { plank: 1 }); W.plat(3478, 180, 60, { plank: 1 });
+  W.plat(3478, 480, 70, { plank: 1 }); W.plat(3536, 325, 74, { plank: 1 }); W.plat(3470, 165, 74, { plank: 1 });
   D('espinho', 3765, 764, { sx: .62 }); D('espinho', 3860, 764, { sx: .62 }); W.solid(3706, 742, 208, 20, { haz: 1, hid: 1 }); W.plat(3780, 580, 66, { plank: 1, move: (q, t) => { q.y = 590 + Math.sin(t * 1.3) * 34; } });
-  add(new Chest(g, 2640, 560, 'bau_dash', 'dash')); L(2640, 480, 260, [.3, .85, 1], .5); add(new Cat(g, 2900, 600, 'preto', 'cat2'));
+  if (!S.got.heart1) add(new Item(g, 2640, 520, 'heart', { id: 'heart1' })); L(2640, 480, 240, [1, .45, .4], .45); add(new Cat(g, 2900, 600, 'preto', 'cat2'));
   for (const x of [2760, 3080, 3380, 3700, 4080, 4560, 4840]) { L(x, 430, 380, [1, .74, .42], .95); L(x, 352, 420, [1, .8, .5], .7, { cone: 170 }); L(x, 360, 34, [1, .9, .7], 1.5); D('px', x, 352, { lamp: 1 }); }
   add(new Totem(g, 3330, 640, 'galeria', CPS.galeria.n));
-  if (!S.got.wall1) stone(4300, 334, 62, 306, { crack: 1, id: 'wall1', c: [.85, .8, .86] });
-  if (!S.got.heart1) add(new Item(g, 4480, 600, 'heart', { id: 'heart1' })); cups(4400, 600, 4560, 600, 2960, 570, 3100, 600);
+  if (!S.got.wall1) stone(4300, 334, 62, 306, { crack: 1, punch: 3, id: 'wall1', c: [.85, .8, .86] });
+  cups(4400, 600, 4560, 600, 2960, 570, 3100, 600);
   W.solid(4700, 640, 320, 10); W.plat(4900, 520, 110, { plank: 1 }); W.plat(4892, 390, 60, { plank: 1 }); W.plat(4960, 270, 60, { plank: 1 }); W.plat(4892, 150, 60, { plank: 1 });
   W.back.push([4890, 170, 130, 170, 't_tijolo', [.34, .38, .55]]);
   // ================================================= D. A obra
-  W.fill.push([4632, 170, 460, 200]); D('espinho', 4692, 174, { sx: .62 }); D('espinho', 4792, 174, { sx: .62 }); D('espinho', 4852, 174, { sx: .4 }); W.solid(4636, 150, 252, 22, { haz: 1, hid: 1 });
+  W.fill.push([4632, 170, 460, 200]); D('espinho', 4692, 174, { sx: .62 }); D('espinho', 4776, 174, { sx: .62 }); W.solid(4636, 150, 252, 22, { haz: 1, hid: 1 });
+  brick(4826, -400, 64, 734, { cap: 1 });                       // muro da obra: fecha o caminho por cima, a passagem é pela galeria
   W.back.push([4632, 0, 460, 172, 't_pedra', [.34, .3, .42]]); D('mureta', 4560, -14, { sc: .5, z: 0 }); L(4895, 40, 300, [1, .4, .25], .35);
   add(new Totem(g, CPS.obra.x, 0, 'obra', CPS.obra.n)); poste(5130);
   const p4 = predio(5300, 2, 5, { off: '01,13,04,', c: [1.02, .95, .9] });
   W.plat(5240, -60, 92, { plank: 1, lift: 1, move: (q, t) => { q.y = lerp(-20, p4.top, .5 - .5 * Math.cos(t * .42)); } });
   add(new Cat(g, 5420, p4.top, 'cinza', 'cat3')); cups(5480, -520, 5700, -360, 5560, p4.top - 30, 5640, p4.top - 30);
   const p5 = predio(5900, 1, 6, { f: 1, off: '00,03,', c: [.92, .98, 1.08] });
-  brick(5906, p5.top - 430, 66, 330, { cap: 1, legs: 100 }); brick(6084, p5.top - 400, 66, 400, { cap: 1 });
+  brick(5906, p5.top - 430, 66, 330, { cap: 1, legs: 100 }); brick(6084, p5.top - 400, 66, 400, { cap: 1 }); W.plat(5972, p5.top - 150, 56, { plank: 1 }); W.plat(6028, p5.top - 285, 56, { plank: 1 });
   if (!S.got.letterO) add(new Item(g, 6117, p5.top - 440, 'letter', { id: 'letterO' })); cups(6028, p5.top - 200, 6028, p5.top - 320);
   const p6 = predio(6340, 2, 3, { off: '10,', c: [1, .97, .9] }); rope(6160, 6330, p6.top - 120); prop('banca', 6240, { e: 1.8 }); top(6112, 6372, -258); L(6230, -110, 230, WARM, .8);
   box('cacamba', 6910, 0, 172, 122); poste(6880); cups(6500, p6.top - 30, 6620, p6.top - 30, 6910, -160);
@@ -104,9 +105,9 @@ export function buildCity(g) {
     [Minion, 7440, 0], [Alien, 7740, 0], [Minion, 7940, 0, { big: 1 }], [Alien, 8180, 0], [Drone, 7600, -640], [Alien, 8240, -372], [Minion, 8420, 0]];
   // ------------------------------------------------------------ dicas
   const tip = (x, y, w, h, f) => add(new Sign(g, x, y, w, h, (G, on) => G.ui.tip(on ? f(LABEL[G.input.mode]) : null)));
-  tip(420, -160, 200, 160, l => `<b>${l.move}</b> anda   <b>${l.jump}</b> pula (segure para pular mais alto)`); tip(1000, -160, 260, 160, l => `<b>${l.attack}</b> bate. Aperte 3 vezes para o combo. Segure para carregar o soco`);
-  tip(1290, -260, 110, 260, l => `Suba pelos toldos, sacadas e telhados: tem coisa escondida lá em cima`); tip(3400, -200, 90, 200, l => `Dá para descer pelo bueiro`); tip(3440, 340, 200, 300, l => `Encoste na parede e aperte <b>${l.jump}</b> para saltar de parede em parede`);
-  tip(4500, -200, 130, 200, l => S.ab.dash ? `<b>${l.dash}</b> no ar atravessa o buraco` : `Longe demais para um pulo comum. Deve ter algum jeito...`); tip(4180, 440, 120, 200, l => S.ab.dash ? (S.got.wall1 ? null : `Parede rachada: use o dash (<b>${l.dash}</b>)`) : `Essa parede está rachada...`);
+  tip(420, -160, 200, 160, l => `<b>${l.move}</b> anda   <b>${l.jump}</b> pula (segure para pular mais alto)`); tip(1000, -160, 260, 160, l => `<b>${l.attack}</b> bate. Aperte 3 vezes para o combo`);
+  tip(1290, -260, 110, 260, l => `Suba pelos toldos, sacadas e telhados: tem coisa escondida lá em cima`); tip(3400, -200, 90, 200, l => `Dá para descer pelo bueiro`);
+  tip(4500, -200, 130, 200, () => `O muro da obra é alto demais. Deve ter um caminho por baixo...`); tip(4180, 440, 120, 200, l => S.got.wall1 ? null : `Essa parede está rachada. Bata nela com <b>${l.attack}</b>`);
   add(new Sign(g, 1700, -900, 60, 900, G => G.tease(2450), true)); add(new Sign(g, 6950, -400, 60, 400, G => G.tease(7700), true)); add(new Sign(g, W.arena.x0 + 60, -500, 60, 500, G => { if (!S.got.boss) G.play(bossIntro); }, true));
   W.index(); return { W, ents };
 }
